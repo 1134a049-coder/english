@@ -456,12 +456,20 @@
         btn.classList.add('selected');
       }
 
-      if (currentMode === 'practice' && chosen) {
-        if (showAnswerInPractice) {
+      let badgeHtml = '';
+      if (currentMode === 'practice' && showAnswerInPractice) {
+        if (chosen) {
           if (optKey === q.answer) {
             btn.classList.add('correct-choice');
+            badgeHtml = `<span class="ans-mark-badge correct">✓ 正解</span>`;
           } else if (chosen === optKey) {
             btn.classList.add('wrong-choice');
+            badgeHtml = `<span class="ans-mark-badge wrong">✕ 你的選擇</span>`;
+          }
+        } else {
+          if (optKey === q.answer) {
+            btn.classList.add('correct-choice');
+            badgeHtml = `<span class="ans-mark-badge correct-hint">✓ 正解</span>`;
           }
         }
       }
@@ -469,6 +477,7 @@
       btn.innerHTML = `
         <span class="opt-badge">${optKey}</span>
         <span class="opt-text">${escapeHtml(optVal)}</span>
+        ${badgeHtml}
       `;
 
       btn.addEventListener('click', () => {
@@ -479,25 +488,31 @@
     });
 
     // Feedback Card (Practice Mode)
-    if (currentMode === 'practice' && chosen && showExplainInPractice) {
-      feedbackCard.style.display = 'block';
+    if (currentMode === 'practice' && (chosen || showExplainInPractice)) {
+      const isAnswered = Boolean(chosen);
       const isCorrect = (chosen === q.answer);
+      feedbackCard.style.display = 'block';
       if (feedbackHeader) {
-        feedbackHeader.className = `feedback-header ${isCorrect ? 'correct' : 'wrong'}`;
+        feedbackHeader.className = `feedback-header ${isAnswered ? (isCorrect ? 'correct' : 'wrong') : ''}`;
       }
 
       if (showAnswerInPractice) {
-        feedbackStatus.textContent = isCorrect ? '🎉 作答正確！' : '❌ 作答錯誤！';
-        feedbackCorrectOpt.innerHTML = `(${q.answer}) ${escapeHtml(q.options[q.answer] || '')}`;
+        if (isAnswered) {
+          feedbackStatus.textContent = isCorrect ? '🎉 作答正確！' : '❌ 作答錯誤！';
+          feedbackCorrectOpt.innerHTML = `(${q.answer}) ${escapeHtml(q.options[q.answer] || '')}`;
+        } else {
+          feedbackStatus.textContent = '💡 參考正解';
+          feedbackCorrectOpt.innerHTML = `(${q.answer}) ${escapeHtml(q.options[q.answer] || '')}`;
+        }
       } else {
-        feedbackStatus.textContent = '📝 已完成作答';
+        feedbackStatus.textContent = isAnswered ? '📝 已完成作答' : '🔒 答案已隱藏';
         feedbackCorrectOpt.innerHTML = `已隱藏答案 <button class="btn-peek-ans" id="btnPeekAns">點擊揭曉</button>`;
         setTimeout(() => {
           const btnPeek = document.getElementById('btnPeekAns');
           if (btnPeek) {
             btnPeek.onclick = (e) => {
               e.stopPropagation();
-              feedbackStatus.textContent = isCorrect ? '🎉 作答正確！' : '❌ 作答錯誤！';
+              feedbackStatus.textContent = isAnswered ? (isCorrect ? '🎉 作答正確！' : '❌ 作答錯誤！') : '💡 正確解答';
               feedbackCorrectOpt.innerHTML = `(${q.answer}) ${escapeHtml(q.options[q.answer] || '')}`;
               const optBtns = optionsContainer.querySelectorAll('.opt-btn');
               optBtns.forEach(b => {
@@ -509,7 +524,13 @@
         }, 0);
       }
 
-      feedbackNotes.innerHTML = generateMentorCard(q, isCorrect);
+      if (showExplainInPractice) {
+        feedbackNotes.style.display = 'block';
+        feedbackNotes.innerHTML = generateMentorCard(q, isCorrect, isAnswered);
+      } else {
+        feedbackNotes.style.display = 'none';
+        feedbackNotes.innerHTML = '';
+      }
     } else {
       feedbackCard.style.display = 'none';
     }
@@ -530,39 +551,165 @@
     }
   }
 
-  // 局部即時更新小題作答狀態與解析（不刷新整頁）
-  function updateSingleSubQCardInDOM(subQ) {
-    const cardEl = document.getElementById(`subqCard_${subQ.id}`);
-    if (!cardEl) return;
+  // 渲染小題選項按鈕 HTML（支援正解與錯題反饋標籤）
+  function renderSubqOptionsHtml(subQ) {
+    const chosen = userAnswers[subQ.id];
+    const optionKeys = ['A', 'B', 'C', 'D'];
+    let html = '';
 
+    optionKeys.forEach(optKey => {
+      const optVal = subQ.options[optKey];
+      if (!optVal && optVal !== '') return;
+
+      let optClass = 'opt-btn';
+      let badgeHtml = '';
+
+      if (chosen === optKey) {
+        optClass += ' selected';
+      }
+
+      if (currentMode === 'practice' && showAnswerInPractice) {
+        if (chosen) {
+          if (optKey === subQ.answer) {
+            optClass += ' correct-choice';
+            badgeHtml = `<span class="ans-mark-badge correct">✓ 正解</span>`;
+          } else if (chosen === optKey) {
+            optClass += ' wrong-choice';
+            badgeHtml = `<span class="ans-mark-badge wrong">✕ 你的選擇</span>`;
+          }
+        } else {
+          // 未作答但開啟答案顯示
+          if (optKey === subQ.answer) {
+            optClass += ' correct-choice';
+            badgeHtml = `<span class="ans-mark-badge correct-hint">✓ 正解</span>`;
+          }
+        }
+      }
+
+      html += `
+        <button class="${optClass}" data-subqid="${subQ.id}" data-opt="${optKey}" type="button">
+          <span class="opt-badge">${optKey}</span>
+          <span class="opt-text">${escapeHtml(optVal)}</span>
+          ${badgeHtml}
+        </button>
+      `;
+    });
+
+    return html;
+  }
+
+  // 渲染小題答案與錯題反饋條
+  function renderSubqAnsBarHtml(subQ) {
+    if (currentMode !== 'practice' || !showAnswerInPractice) {
+      return '';
+    }
+
+    const chosen = userAnswers[subQ.id];
+    const ansVal = subQ.options[subQ.answer] || '';
+
+    if (chosen) {
+      const isCorrect = (chosen === subQ.answer);
+      if (isCorrect) {
+        return `
+          <div class="subq-ans-bar correct">
+            <span class="ans-bar-icon">🎉</span>
+            <div class="ans-bar-text">
+              <strong>作答正確！</strong> 正解：<strong>(${subQ.answer}) ${escapeHtml(ansVal)}</strong>
+            </div>
+          </div>
+        `;
+      } else {
+        const chosenVal = subQ.options[chosen] || '';
+        return `
+          <div class="subq-ans-bar wrong">
+            <span class="ans-bar-icon">❌</span>
+            <div class="ans-bar-text">
+              <strong>作答錯誤！</strong> 你的選擇：<span class="ans-bar-user">(${chosen}) ${escapeHtml(chosenVal)}</span> ｜ 正確解答：<span class="ans-bar-correct">(${subQ.answer}) ${escapeHtml(ansVal)}</span>
+            </div>
+          </div>
+        `;
+      }
+    } else {
+      return `
+        <div class="subq-ans-bar hint">
+          <span class="ans-bar-icon">💡</span>
+          <div class="ans-bar-text">
+            <strong>參考正解：</strong><strong>(${subQ.answer}) ${escapeHtml(ansVal)}</strong>
+          </div>
+        </div>
+      `;
+    }
+  }
+
+  // 渲染小題右手側解析內容 (放置於題目右手側位置解釋每一個題目)
+  function renderSubqExplanation(subQ) {
     const chosen = userAnswers[subQ.id];
     const isAnswered = Boolean(chosen);
     const isCorrect = (chosen === subQ.answer);
 
-    // 更新選項按鈕
-    const optBtns = cardEl.querySelectorAll('.subq-options button');
-    optBtns.forEach(btn => {
-      const optKey = btn.dataset.opt;
-      btn.className = 'opt-btn';
-      if (chosen === optKey) btn.classList.add('selected');
-      if (currentMode === 'practice' && chosen && showAnswerInPractice) {
-        if (optKey === subQ.answer) btn.classList.add('correct-choice');
-        else if (chosen === optKey) btn.classList.add('wrong-choice');
+    let statusBadgeHtml = '';
+    if (isAnswered) {
+      if (isCorrect) {
+        statusBadgeHtml = `<span class="explain-status-badge correct">🎉 作答正確</span>`;
+      } else {
+        statusBadgeHtml = `<span class="explain-status-badge wrong">❌ 答錯檢討</span>`;
       }
-    });
+    } else {
+      statusBadgeHtml = `<span class="explain-status-badge hint">📖 核心考點提示</span>`;
+    }
 
-    // 刷題模式下若已作答且開啟解析，即時注入導師解析卡片
-    let mentorCard = cardEl.querySelector('.mentor-pedagogy-card');
-    if (currentMode === 'practice' && isAnswered && showExplainInPractice) {
-      if (!mentorCard) {
-        const wrap = document.createElement('div');
-        wrap.innerHTML = generateMentorCard(subQ, isCorrect);
-        if (wrap.firstElementChild) {
-          cardEl.appendChild(wrap.firstElementChild);
-        }
+    const expBody = generateMentorCard(subQ, isCorrect, isAnswered);
+
+    return `
+      <div class="subq-explain-inner">
+        <div class="subq-explain-header">
+          <div class="subq-explain-title">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <span>Question ${subQ.id} 題目解析</span>
+          </div>
+          ${statusBadgeHtml}
+        </div>
+        <div class="subq-explain-body">
+          ${expBody}
+        </div>
+      </div>
+    `;
+  }
+
+  // 局部即時更新小題作答狀態與右手側解析（不刷新整頁）
+  function updateSingleSubQCardInDOM(subQ) {
+    const cardEl = document.getElementById(`subqCard_${subQ.id}`);
+    if (!cardEl) return;
+
+    // 1. 更新選項按鈕
+    const optContainer = document.getElementById(`subqOptions_${subQ.id}`);
+    if (optContainer) {
+      optContainer.innerHTML = renderSubqOptionsHtml(subQ);
+    }
+
+    // 2. 更新答案與錯題反饋條
+    const ansBarWrapper = document.getElementById(`subqAnsBar_${subQ.id}`);
+    if (ansBarWrapper) {
+      ansBarWrapper.innerHTML = renderSubqAnsBarHtml(subQ);
+    }
+
+    // 3. 更新右手側題目解析欄位
+    const showExplain = (currentMode === 'practice' && showExplainInPractice);
+    const explainPanel = document.getElementById(`subqExplainPanel_${subQ.id}`);
+    const layoutRow = document.getElementById(`subqLayoutRow_${subQ.id}`);
+
+    if (layoutRow) {
+      layoutRow.classList.toggle('with-explain', showExplain);
+    }
+
+    if (explainPanel) {
+      if (showExplain) {
+        explainPanel.style.display = 'block';
+        explainPanel.innerHTML = renderSubqExplanation(subQ);
+      } else {
+        explainPanel.style.display = 'none';
+        explainPanel.innerHTML = '';
       }
-    } else if (mentorCard) {
-      mentorCard.remove();
     }
   }
 
@@ -656,100 +803,49 @@
 
     passageHtml += `</div>`; // 結束 passage-pane
 
-    // 2. 組裝右側小題面板 (Subquestions Pane - 同文章全部小題列出)
+    // 2. 組裝右側小題面板 (Subquestions Pane - 左右兩欄：左側小題題目選項，右手側放置該小題題目解析)
     let subqHtml = `<div class="subquestions-pane">`;
 
     groupQuestions.forEach(subQ => {
       const isCurrentActive = (subQ.id === currentQ.id);
-      const chosen = userAnswers[subQ.id];
-      const isAnswered = Boolean(chosen);
-      const isCorrect = (chosen === subQ.answer);
+      const showExplain = (currentMode === 'practice' && showExplainInPractice);
 
       subqHtml += `
         <div class="subquestion-card ${isCurrentActive ? 'active-subq' : ''}" id="subqCard_${subQ.id}">
-          <div class="subq-header">
-            <span class="subq-num-badge">Question ${subQ.id}</span>
-            <button class="btn-flag ${flaggedQuestions.has(subQ.id) ? 'flagged' : ''}" data-subqid="${subQ.id}" title="標記稍後檢查">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-              <span>${flaggedQuestions.has(subQ.id) ? '已標記' : '標記'}</span>
-            </button>
+          <div class="subq-layout-row ${showExplain ? 'with-explain' : ''}" id="subqLayoutRow_${subQ.id}">
+            <!-- 左側欄位：題目與選項區 -->
+            <div class="subq-left-panel">
+              <div class="subq-header">
+                <span class="subq-num-badge">Question ${subQ.id}</span>
+                <button class="btn-flag ${flaggedQuestions.has(subQ.id) ? 'flagged' : ''}" data-subqid="${subQ.id}" title="標記稍後檢查" type="button">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <span>${flaggedQuestions.has(subQ.id) ? '已標記' : '標記'}</span>
+                </button>
+              </div>
+
+              <div class="subq-prompt">${escapeHtml(subQ.question)}</div>
+
+              <div class="subq-options" id="subqOptions_${subQ.id}">
+                ${renderSubqOptionsHtml(subQ)}
+              </div>
+
+              <div class="subq-ans-bar-wrapper" id="subqAnsBar_${subQ.id}">
+                ${renderSubqAnsBarHtml(subQ)}
+              </div>
+            </div>
+
+            <!-- 右手側欄位：題目解釋區 (放置於題目右手側位置解釋每一個題目) -->
+            <div class="subq-right-panel" id="subqExplainPanel_${subQ.id}" style="${showExplain ? '' : 'display: none;'}">
+              ${showExplain ? renderSubqExplanation(subQ) : ''}
+            </div>
           </div>
-
-          <div class="subq-prompt">${escapeHtml(subQ.question)}</div>
-
-          <div class="subq-options">
+        </div>
       `;
-
-      const optionKeys = ['A', 'B', 'C', 'D'];
-      optionKeys.forEach(optKey => {
-        const optVal = subQ.options[optKey];
-        if (!optVal && optVal !== '') return;
-
-        let optClass = 'opt-btn';
-        if (chosen === optKey) optClass += ' selected';
-
-        if (currentMode === 'practice' && chosen && showAnswerInPractice) {
-          if (optKey === subQ.answer) optClass += ' correct-choice';
-          else if (chosen === optKey) optClass += ' wrong-choice';
-        }
-
-        subqHtml += `
-          <button class="${optClass}" data-subqid="${subQ.id}" data-opt="${optKey}">
-            <span class="opt-badge">${optKey}</span>
-            <span class="opt-text">${escapeHtml(optVal)}</span>
-          </button>
-        `;
-      });
-
-      subqHtml += `</div>`; // 結束 subq-options
-
-      if (currentMode === 'practice' && isAnswered && showExplainInPractice) {
-        subqHtml += generateMentorCard(subQ, isCorrect);
-      }
-
-      subqHtml += `</div>`; // 結束 subquestion-card
     });
 
     subqHtml += `</div>`; // 結束 subquestions-pane
 
     readingGroupStage.innerHTML = passageHtml + subqHtml;
-
-    // 綁定小題卡片按鈕事件（支援在同一頁內點選切換與焦點轉移）
-    readingGroupStage.querySelectorAll('.subq-options button').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        const targetSubQId = parseInt(btn.dataset.subqid, 10);
-        const optKey = btn.dataset.opt;
-        const targetQ = questions.find(item => item.id === targetSubQId);
-        if (targetQ) {
-          const targetIdx = questions.findIndex(item => item.id === targetSubQId);
-          if (targetIdx !== -1) {
-            currentIndex = targetIdx;
-            cardQNum.textContent = `Question ${targetQ.id}`;
-            cardQPart.textContent = getQuestionPartLabel(targetQ);
-            saveCurrentState();
-            updateReadingGroupSubQActive(targetQ);
-          }
-          selectOption(targetQ, optKey);
-        }
-      });
-    });
-
-    readingGroupStage.querySelectorAll('.subq-header .btn-flag').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const targetSubQId = parseInt(btn.dataset.subqid, 10);
-        if (flaggedQuestions.has(targetSubQId)) {
-          flaggedQuestions.delete(targetSubQId);
-          btn.classList.remove('flagged');
-          btn.querySelector('span').textContent = '標記';
-        } else {
-          flaggedQuestions.add(targetSubQId);
-          btn.classList.add('flagged');
-          btn.querySelector('span').textContent = '已標記';
-        }
-        saveCurrentState();
-        updatePaletteStatus();
-      });
-    });
 
     // 聚焦捲動至當前子題
     updateReadingGroupSubQActive(currentQ);
@@ -1112,6 +1208,7 @@
         showAnswerInPractice = !showAnswerInPractice;
         localStorage.setItem('toeic_show_answer', showAnswerInPractice);
         updateToggleButtonsUI();
+        currentRenderedGroupId = null; // 強制清空快取，確保題組即時重繪反應
         renderQuestion(currentIndex);
         updatePaletteStatus();
         showToast(showAnswerInPractice ? '👁️ 已開啟答案顯示' : '🔒 已關閉答案顯示');
@@ -1124,8 +1221,54 @@
         showExplainInPractice = !showExplainInPractice;
         localStorage.setItem('toeic_show_explain', showExplainInPractice);
         updateToggleButtonsUI();
+        currentRenderedGroupId = null; // 強制清空快取，確保題組即時重繪反應
         renderQuestion(currentIndex);
         showToast(showExplainInPractice ? '📖 已開啟題目解釋' : '🚫 已關閉題目解釋');
+      });
+    }
+
+    // Reading Group Stage Click Delegation (小題選項點選與標記切換)
+    if (readingGroupStage) {
+      readingGroupStage.addEventListener('click', (e) => {
+        // 1. 小題選項按鈕點擊
+        const optBtn = e.target.closest('.subq-options .opt-btn');
+        if (optBtn) {
+          const targetSubQId = parseInt(optBtn.dataset.subqid, 10);
+          const optKey = optBtn.dataset.opt;
+          const targetQ = questions.find(item => item.id === targetSubQId);
+          if (targetQ) {
+            const targetIdx = questions.findIndex(item => item.id === targetSubQId);
+            if (targetIdx !== -1) {
+              currentIndex = targetIdx;
+              cardQNum.textContent = `Question ${targetQ.id}`;
+              cardQPart.textContent = getQuestionPartLabel(targetQ);
+              saveCurrentState();
+              updateReadingGroupSubQActive(targetQ);
+            }
+            selectOption(targetQ, optKey);
+          }
+          return;
+        }
+
+        // 2. 小題標記按鈕點擊
+        const flagBtn = e.target.closest('.subq-header .btn-flag');
+        if (flagBtn) {
+          const targetSubQId = parseInt(flagBtn.dataset.subqid, 10);
+          if (flaggedQuestions.has(targetSubQId)) {
+            flaggedQuestions.delete(targetSubQId);
+            flagBtn.classList.remove('flagged');
+            const span = flagBtn.querySelector('span');
+            if (span) span.textContent = '標記';
+          } else {
+            flaggedQuestions.add(targetSubQId);
+            flagBtn.classList.add('flagged');
+            const span = flagBtn.querySelector('span');
+            if (span) span.textContent = '已標記';
+          }
+          saveCurrentState();
+          updatePaletteStatus();
+          return;
+        }
       });
     }
 
@@ -1224,7 +1367,7 @@
   // Generate Rich Explanation
   
   // Generate High-Pedagogy Mentor Card (專業導師生活化譬喻解析)
-  function generateMentorCard(q, isCorrect) {
+  function generateMentorCard(q, isCorrect, isAnswered = true) {
     const exp = q.explanation || {};
     const takeaway = exp.mentor_takeaway || exp.focus || '💡 掌握多益核心考點與上下文關鍵線索';
     const analogy = exp.mentor_analogy || '';
@@ -1313,10 +1456,10 @@
     }
 
     // 舊版回退相容渲染
-    return generateExplanation(q, isCorrect);
+    return generateExplanation(q, isCorrect, isAnswered);
   }
 
-  function generateExplanation(q, isCorrect) {
+  function generateExplanation(q, isCorrect, isAnswered = true) {
     const exp = q.explanation || {};
     const focus = exp.focus || '多益核心文法與語意測驗';
     const type = exp.type || '句型結構與詞彙運用';
@@ -1400,7 +1543,7 @@
         </div>
 
         <div class="explain-tip">
-          ${isCorrect ? '🌟 觀念清晰，作答精準！請繼續保持！' : '💡 已為您將此題自動收錄至「錯題複習專區」，建議針對上述 4 個選項的詞性與時態重點加強複習。'}
+          ${!isAnswered ? '💡 建議先仔細研讀上述核心考點與四大選項剖析，掌握破題得分關鍵。' : (isCorrect ? '🌟 觀念清晰，作答精準！請繼續保持！' : '💡 已為您將此題自動收錄至「錯題複習專區」，建議針對上述 4 個選項的詞性與時態重點加強複習。')}
         </div>
       </div>
     `;
