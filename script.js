@@ -23,14 +23,28 @@
   let examTimeLeft = examDuration;
   let examTimerInterval = null;
 
-  // LocalStorage Keys
-  const STORAGE_MISTAKES_KEY = 'toeic_pro_mistakes_v1';
-  const STORAGE_ANSWERS_PREFIX = 'toeic_pro_answers_v1_';
-  const STORAGE_FLAGS_PREFIX = 'toeic_pro_flags_v1_';
-  const STORAGE_INDEX_PREFIX = 'toeic_pro_index_v1_';
-  const STORAGE_CURRENT_TEST_KEY = 'toeic_pro_current_test_v1';
-  const STORAGE_FILTER_KEY = 'toeic_pro_filter_v1';
-  const STORAGE_MODE_KEY = 'toeic_pro_mode_v1';
+  // LocalStorage Keys (v2: 題庫清洗完成升版，自動清除舊版殘留作答與錯題快照)
+  const STORAGE_MISTAKES_KEY = 'toeic_pro_mistakes_v2';
+  const STORAGE_ANSWERS_PREFIX = 'toeic_pro_answers_v2_';
+  const STORAGE_FLAGS_PREFIX = 'toeic_pro_flags_v2_';
+  const STORAGE_INDEX_PREFIX = 'toeic_pro_index_v2_';
+  const STORAGE_CURRENT_TEST_KEY = 'toeic_pro_current_test_v2';
+  const STORAGE_FILTER_KEY = 'toeic_pro_filter_v2';
+  const STORAGE_MODE_KEY = 'toeic_pro_mode_v2';
+
+  // Auto-clean legacy v1 keys once
+  (function cleanupLegacyV1Storage() {
+    try {
+      const legacyKeys = [];
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith('toeic_pro_') && k.includes('_v1')) {
+          legacyKeys.push(k);
+        }
+      }
+      legacyKeys.forEach(k => localStorage.removeItem(k));
+    } catch (e) {}
+  })();
 
   // State Persistence Helpers
   function saveCurrentState() {
@@ -1384,13 +1398,24 @@
         const itemText = trapAnalysis[optKey];
         if (!itemText) return;
         const isOptCorrect = (optKey === q.answer);
+        const optVal = (q.options && q.options[optKey]) ? q.options[optKey] : '';
         trapsHtml += `
-          <div class="trap-item">
-            <span class="trap-opt-badge ${isOptCorrect ? 'correct' : 'wrong'}">選項 (${optKey})</span>
-            ${escapeHtml(itemText)}
+          <div class="trap-item ${isOptCorrect ? 'trap-item-correct' : 'trap-item-wrong'}">
+            <div class="trap-item-header">
+              <span class="trap-opt-badge ${isOptCorrect ? 'correct' : 'wrong'}">選項 (${optKey})</span>
+              ${optVal ? `<span class="trap-opt-text">${escapeHtml(optVal)}</span>` : ''}
+            </div>
+            <div class="trap-item-body">${escapeHtml(itemText)}</div>
           </div>
         `;
       });
+
+      const questionBlockHtml = q.question ? `
+        <div class="mentor-question-box">
+          <div class="mentor-question-title">📝 原題內容對照（Question ${escapeHtml(String(q.id || ''))}）</div>
+          <div class="mentor-question-content">${escapeHtml(q.question)}</div>
+        </div>
+      ` : '';
 
       let vocabHtml = '';
       if (keyVocab && keyVocab.length > 0) {
@@ -1412,6 +1437,9 @@
 
       return `
         <div class="mentor-pedagogy-card">
+          <!-- 0. 原題內容對照區塊 -->
+          ${questionBlockHtml}
+
           <!-- 1. 秒懂核心 -->
           <div class="takeaway-box">
             <div class="takeaway-text">${escapeHtml(takeaway)}</div>
