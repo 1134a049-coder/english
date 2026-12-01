@@ -2498,7 +2498,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  47,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "47-48",
                                             "page":  5,
                                             "question":  "What is implied about Doris May?",
                                             "options":  {
@@ -2508,45 +2508,16 @@ const TOEIC_DATA = {
                                                             "D":  "Her projects are very difficult."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_g47_48",
+                                            "group_id":  "test1_p7_g47_48",
                                             "group_range":  "Questions 47 - 48",
-                                            "group_part":  "Part 7 閱讀理解（即時通訊對話）",
-                                            "passages":  {
-                                                             "type":  "chat",
-                                                             "title":  "📱 專案管理即時通訊群組 (Project Management Chat)",
-                                                             "messages":  [
-                                                                              {
-                                                                                  "sender":  "Doris May",
-                                                                                  "time":  "18:56 Saturday, April 6",
-                                                                                  "text":  "I need some advice on managing my team. No matter what project I give them, they seem to have a lot of difficulty finishing it on time. What can I do?"
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Susan Reynolds",
-                                                                                  "time":  "10:01 Sunday, April 7",
-                                                                                  "text":  "It sounds like you\u0027re not giving them enough structure. Break the project into smaller pieces."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Mike Hays",
-                                                                                  "time":  "13:15 Sunday, April 7",
-                                                                                  "text":  "I agree with Susan. I\u0027d also add that you should make sure you avoid leaving larger tasks towards the end. Your team will run out of time."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Doris May",
-                                                                                  "time":  "14:07 Sunday, April 7",
-                                                                                  "text":  "@Mike I hear you. How do I set hard limits without babysitting them?"
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Patricia Wells",
-                                                                                  "time":  "18:54 Sunday, April 7",
-                                                                                  "text":  "@Doris Some employees will underperform no matter what. I would suggest praising/rewarding the most productive team member. Soon others will follow suit."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Doris May",
-                                                                                  "time":  "19:17 Sunday, April 7",
-                                                                                  "text":  "@Patricia Great, thanks!"
-                                                                              }
-                                                                          ]
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 47 - 48)",
+                                                                 "src":  "./passage_images/t1_p7_g47_48.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】新手主管剛上路，遇到專案老是拖延，趕緊上線向老前輩們求救！",
                                                                 "mentor_analogy":  "就像剛拿到駕照的新手司機第一次上高速公路，遇到狀況趕緊打電話向老司機求救「方向盤該怎麼握才穩？」朵莉絲頻頻向同事請教帶團隊與控管時程的基本做法，處處顯露她是剛上任的管理新手！",
@@ -2583,7 +2554,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  48,
                                             "type":  "group",
-                                            "range":  "47.48",
+                                            "range":  "47-48",
                                             "page":  5,
                                             "question":  "On April 7 at 14:07, what does Doris May mean when she writes, \"I hear you\"?",
                                             "options":  {
@@ -2593,45 +2564,16 @@ const TOEIC_DATA = {
                                                             "D":  "She wants them to explain further."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_g47_48",
+                                            "group_id":  "test1_p7_g47_48",
                                             "group_range":  "Questions 47 - 48",
-                                            "group_part":  "Part 7 閱讀理解（即時通訊對話）",
-                                            "passages":  {
-                                                             "type":  "chat",
-                                                             "title":  "📱 專案管理即時通訊群組 (Project Management Chat)",
-                                                             "messages":  [
-                                                                              {
-                                                                                  "sender":  "Doris May",
-                                                                                  "time":  "18:56 Saturday, April 6",
-                                                                                  "text":  "I need some advice on managing my team. No matter what project I give them, they seem to have a lot of difficulty finishing it on time. What can I do?"
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Susan Reynolds",
-                                                                                  "time":  "10:01 Sunday, April 7",
-                                                                                  "text":  "It sounds like you\u0027re not giving them enough structure. Break the project into smaller pieces."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Mike Hays",
-                                                                                  "time":  "13:15 Sunday, April 7",
-                                                                                  "text":  "I agree with Susan. I\u0027d also add that you should make sure you avoid leaving larger tasks towards the end. Your team will run out of time."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Doris May",
-                                                                                  "time":  "14:07 Sunday, April 7",
-                                                                                  "text":  "@Mike I hear you. How do I set hard limits without babysitting them?"
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Patricia Wells",
-                                                                                  "time":  "18:54 Sunday, April 7",
-                                                                                  "text":  "@Doris Some employees will underperform no matter what. I would suggest praising/rewarding the most productive team member. Soon others will follow suit."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Doris May",
-                                                                                  "time":  "19:17 Sunday, April 7",
-                                                                                  "text":  "@Patricia Great, thanks!"
-                                                                              }
-                                                                          ]
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 47 - 48)",
+                                                                 "src":  "./passage_images/t1_p7_g47_48.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】母語者日常口頭禪：\u0027I hear you\u0027 意思不是耳朵聽到聲音，而是『我懂你的意思、我領會了』！",
                                                                 "mentor_analogy":  "朋友苦口婆心跟你分享過來人經驗，你在聊天室回一句「我懂、我完全明白你在說什麼！」在英文口語與訊息裡，I hear you 不是指「耳朵聽到聲音」，而是「我懂你的意思、我能理解你的觀點」！",
@@ -2668,7 +2610,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  49,
                                             "type":  "group",
-                                            "range":  "49 ",
+                                            "range":  "49-50",
                                             "page":  5,
                                             "question":  "What is one method the recipe does NOT suggest could be used to check if the muffins are done?",
                                             "options":  {
@@ -2678,36 +2620,16 @@ const TOEIC_DATA = {
                                                             "D":  "Touching the muffin to see if it\u0027s soft"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_g49_50",
+                                            "group_id":  "test1_p7_g49_50",
                                             "group_range":  "Questions 49 - 50",
-                                            "group_part":  "Part 7 閱讀理解（食譜指引）",
-                                            "passages":  {
-                                                             "type":  "recipe",
-                                                             "title":  "🧁 Kendra Lipnisky 太太的經典香蕉核桃馬芬食譜 (Mrs. Kendra Lipnisky\u0027s Banana Walnut Muffins)",
-                                                             "ingredients":  [
-                                                                                 "2 eggs",
-                                                                                 "1/2 cup of butter, softened",
-                                                                                 "1 and 1/2 cups of brown sugar",
-                                                                                 "4 tablespoons of buttermilk",
-                                                                                 "1 teaspoon of baking soda",
-                                                                                 "1 teaspoon of vanilla extract",
-                                                                                 "1 and 1/2 cups of flour (preferably sifted)",
-                                                                                 "2 bananas, mashed",
-                                                                                 "1 cup of walnuts or any other nut you like (break into larger chunks)"
-                                                                             ],
-                                                             "instructions":  [
-                                                                                  "1. Preheat oven to 350°F (175°C).",
-                                                                                  "2. Grease muffin tin.",
-                                                                                  "3. Cream the butter and sugar.",
-                                                                                  "4. Add buttermilk, blend, and then mix in the eggs followed by the mashed banana.",
-                                                                                  "5. Add flour and baking soda, stir to combine.",
-                                                                                  "6. Stir in walnut chunks.",
-                                                                                  "7. Pour batter into muffin tin until each mold is about 2/3 full.",
-                                                                                  "8. Bake at 350°F for 20-25 minutes, or until tops are brown.",
-                                                                                  "9. Additionally, a toothpick may be inserted into the center of the muffin as a test. If it comes out cleanly, then the muffins are done."
-                                                                              ],
-                                                             "nutrition":  "Calories: 238; Fat: 11g; Carbs: 32g; Fiber: 1g; Protein: 3g"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 49 - 50)",
+                                                                 "src":  "./passage_images/t1_p7_g49_50.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】仔細核對食譜第 8、9 步驟的三種出爐判斷法，排除未提及的手觸捏壓法！",
                                                                 "mentor_analogy":  "馬芬剛從 175 度高溫烤箱拿出來燙得要命，食譜教你「看計時器時間、看表面烤成金黃色、拿牙籤戳進中心看有沒有沾麵糊」，絕不會叫你伸手去捏看軟不軟！",
@@ -2744,7 +2666,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  50,
                                             "type":  "group",
-                                            "range":  "49",
+                                            "range":  "49-50",
                                             "page":  5,
                                             "question":  "Which of the following ingredient substitutions would NOT ruin the recipe?",
                                             "options":  {
@@ -2754,36 +2676,16 @@ const TOEIC_DATA = {
                                                             "D":  "Adding peanuts instead of walnuts"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_g49_50",
+                                            "group_id":  "test1_p7_g49_50",
                                             "group_range":  "Questions 49 - 50",
-                                            "group_part":  "Part 7 閱讀理解（食譜指引）",
-                                            "passages":  {
-                                                             "type":  "recipe",
-                                                             "title":  "🧁 Kendra Lipnisky 太太的經典香蕉核桃馬芬食譜 (Mrs. Kendra Lipnisky\u0027s Banana Walnut Muffins)",
-                                                             "ingredients":  [
-                                                                                 "2 eggs",
-                                                                                 "1/2 cup of butter, softened",
-                                                                                 "1 and 1/2 cups of brown sugar",
-                                                                                 "4 tablespoons of buttermilk",
-                                                                                 "1 teaspoon of baking soda",
-                                                                                 "1 teaspoon of vanilla extract",
-                                                                                 "1 and 1/2 cups of flour (preferably sifted)",
-                                                                                 "2 bananas, mashed",
-                                                                                 "1 cup of walnuts or any other nut you like (break into larger chunks)"
-                                                                             ],
-                                                             "instructions":  [
-                                                                                  "1. Preheat oven to 350°F (175°C).",
-                                                                                  "2. Grease muffin tin.",
-                                                                                  "3. Cream the butter and sugar.",
-                                                                                  "4. Add buttermilk, blend, and then mix in the eggs followed by the mashed banana.",
-                                                                                  "5. Add flour and baking soda, stir to combine.",
-                                                                                  "6. Stir in walnut chunks.",
-                                                                                  "7. Pour batter into muffin tin until each mold is about 2/3 full.",
-                                                                                  "8. Bake at 350°F for 20-25 minutes, or until tops are brown.",
-                                                                                  "9. Additionally, a toothpick may be inserted into the center of the muffin as a test. If it comes out cleanly, then the muffins are done."
-                                                                              ],
-                                                             "nutrition":  "Calories: 238; Fat: 11g; Carbs: 32g; Fiber: 1g; Protein: 3g"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 49 - 50)",
+                                                                 "src":  "./passage_images/t1_p7_g49_50.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】食材清單特別備註：核桃或『任何你喜歡的堅果』都可以替換！",
                                                                 "mentor_analogy":  "烤甜點把糖換成鹽會鹹到吞不下去，把麵粉換成糖霜更是烤不成形直接變黑暗料理！但食譜材料表對堅果寫得很隨性：「核桃或任何你喜歡的堅果」，所以把核桃換成花生完全過關！",
@@ -2820,7 +2722,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  51,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "51-52",
                                             "page":  6,
                                             "question":  "What can be assumed about this online advertisement?",
                                             "options":  {
@@ -2830,15 +2732,16 @@ const TOEIC_DATA = {
                                                             "D":  "It advises that those interested in the seminars make reservations."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_g51_52",
+                                            "group_id":  "test1_p7_g51_52",
                                             "group_range":  "Questions 51 - 52",
-                                            "group_part":  "Part 7 閱讀理解（活動公告）",
-                                            "passages":  {
-                                                             "type":  "notice",
-                                                             "title":  "🏛️ 鮑蒙特市政廳免費小型企業研討會公告 (Seminars on Small Business Available at Bowmonte City Hall)",
-                                                             "meta":  "Originally Posted: 11/15 11:54:44 PM MDT | Updated: 5 Hours Ago",
-                                                             "content":  "Tomorrow marks the first anniversary of the Bowmonte City Business Association\u0027s continuing series of free small business seminars. The city is pleased to announce the return of its series of workshops aimed at small business owners or anyone who wishes to start their own company in Bowmonte.\n\nThe workshops will occur on the third Wednesday of each month. The first will be hosted tomorrow on Nov. 21 at city hall and is scheduled to feature numerous success stories about local businesses, as told by their founders, managers, and innovating employees. Each free session will begin at 7 p.m. and go until 9 p.m. The sessions are generated in collaboration with the Bowmonte Financial Expansion Partnership and \u0027Business Besties,\u0027 a networking group based in Bowmonte.\n\nCan\u0027t make it in person? This year, we are also pleased to offer the \"webinar\" option. We will be streaming the seminars with an integrated chat function where viewers may post their questions during the Q\u0026A section of the seminar in real time. To join, simply visit: bowmontecityhall.com/live\n\nUnlike last year, this wave of seminars will be recorded, so you can check out our online database and review previous seminars at: bowmontecityhall.com/seminars/archives\n\nRegistration is not required."
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 51 - 52)",
+                                                                 "src":  "./passage_images/t1_p7_g51_52.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】文章特別強調『This year, we are ALSO pleased to offer the webinar option』，推論去年只有實體！",
                                                                 "mentor_analogy":  "就像實體講座今年特別發海報大肆宣傳：「與去年不同，今年我們首度開放線上直播與錄影！」這句話的潛台詞就像打了一盞探照燈，直接告訴你：去年根本沒有線上參加這回事！",
@@ -2875,7 +2778,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  52,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "51-52",
                                             "page":  26,
                                             "question":  "How can people watch last year\u0027s seminars?",
                                             "options":  {
@@ -2885,15 +2788,16 @@ const TOEIC_DATA = {
                                                             "D":  "None of the above"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_g51_52",
+                                            "group_id":  "test1_p7_g51_52",
                                             "group_range":  "Questions 51 - 52",
-                                            "group_part":  "Part 7 閱讀理解（活動公告）",
-                                            "passages":  {
-                                                             "type":  "notice",
-                                                             "title":  "🏛️ 鮑蒙特市政廳免費小型企業研討會公告 (Seminars on Small Business Available at Bowmonte City Hall)",
-                                                             "meta":  "Originally Posted: 11/15 11:54:44 PM MDT | Updated: 5 Hours Ago",
-                                                             "content":  "Tomorrow marks the first anniversary of the Bowmonte City Business Association\u0027s continuing series of free small business seminars. The city is pleased to announce the return of its series of workshops aimed at small business owners or anyone who wishes to start their own company in Bowmonte.\n\nThe workshops will occur on the third Wednesday of each month. The first will be hosted tomorrow on Nov. 21 at city hall and is scheduled to feature numerous success stories about local businesses, as told by their founders, managers, and innovating employees. Each free session will begin at 7 p.m. and go until 9 p.m. The sessions are generated in collaboration with the Bowmonte Financial Expansion Partnership and \u0027Business Besties,\u0027 a networking group based in Bowmonte.\n\nCan\u0027t make it in person? This year, we are also pleased to offer the \"webinar\" option. We will be streaming the seminars with an integrated chat function where viewers may post their questions during the Q\u0026A section of the seminar in real time. To join, simply visit: bowmontecityhall.com/live\n\nUnlike last year, this wave of seminars will be recorded, so you can check out our online database and review previous seminars at: bowmontecityhall.com/seminars/archives\n\nRegistration is not required."
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 51 - 52)",
+                                                                 "src":  "./passage_images/t1_p7_g51_52.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】關鍵字『Unlike last year, this wave will be recorded』——去年根本沒有錄影！",
                                                                 "mentor_analogy":  "這題考的就是「別被網址騙去點」！廣告都說了「跟去年不同，今年的講座才會開始錄影存檔」，既然去年壓根沒錄影，無論你點直播網址、找存檔頁面還是跑去市政廳要，全都看得到才怪！",
@@ -2930,7 +2834,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  53,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "53-54",
                                             "page":  27,
                                             "question":  "What can be assumed about Fielder Wright?",
                                             "options":  {
@@ -2940,45 +2844,16 @@ const TOEIC_DATA = {
                                                             "D":  "He or someone he knows has a nut allergy."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_g53_54",
+                                            "group_id":  "test1_p7_g53_54",
                                             "group_range":  "Questions 53 - 54",
-                                            "group_part":  "Part 7 閱讀理解（商業訂購單）",
-                                            "passages":  {
-                                                             "type":  "form",
-                                                             "title":  "🧁 卡門杯子蛋糕訂單明細 (Carmen\u0027s Cupcakes Order Form)",
-                                                             "order_number":  "MDC - 2085",
-                                                             "customer":  {
-                                                                              "name":  "Fielder Wright",
-                                                                              "birth_date":  "16/11/1992 (Day/Month/Year)",
-                                                                              "email":  "f.wright@crestwalkfoundation.com",
-                                                                              "phone":  "01-555-222-5258"
-                                                                          },
-                                                             "flavors":  [
-                                                                             {
-                                                                                 "flavor":  "Vanilla (香草)",
-                                                                                 "qty":  2
-                                                                             },
-                                                                             {
-                                                                                 "flavor":  "Chocolate (巧克力)",
-                                                                                 "qty":  10
-                                                                             },
-                                                                             {
-                                                                                 "flavor":  "Coconut (椰子)",
-                                                                                 "qty":  0
-                                                                             },
-                                                                             {
-                                                                                 "flavor":  "Carrot Cake (胡蘿蔔蛋糕)",
-                                                                                 "qty":  5
-                                                                             },
-                                                                             {
-                                                                                 "flavor":  "Peanut Butter (花生醬)",
-                                                                                 "qty":  2
-                                                                             }
-                                                                         ],
-                                                             "requirement":  "Cupcake Flavors (2 dozen minimum / 至少兩打24顆起訂)",
-                                                             "special_details":  "Though peanuts are fine, please ensure that no almonds or cashews are added to the cupcakes.",
-                                                             "note":  "Cancellation of orders within 48 hours of the pickup date will still result in the customer being charged the full amount."
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 53 - 54)",
+                                                                 "src":  "./passage_images/t1_p7_g53_54.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】備註欄特別叮囑：千萬不能加入杏仁或腰果！這是有堅果過敏的經典信號！",
                                                                 "mentor_analogy":  "就像去手搖飲店點單時特別在備註欄加粗強調「絕對不能有任何堅果成分與碎粒！」，背後最合情合理的原因就是訂購人自己或同桌親友對堅果過敏，誤食會出大事！",
@@ -3015,7 +2890,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  54,
                                             "type":  "group",
-                                            "range":  "53",
+                                            "range":  "53-54",
                                             "page":  6,
                                             "question":  "What will Fielder likely have to do before his order will be filled?",
                                             "options":  {
@@ -3025,45 +2900,16 @@ const TOEIC_DATA = {
                                                             "D":  "He\u0027ll have to provide more personal information."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g53_54",
+                                            "group_id":  "test1_p7_g53_54",
                                             "group_range":  "Questions 53 - 54",
-                                            "group_part":  "Part 7 閱讀理解（商業訂購單）",
-                                            "passages":  {
-                                                             "type":  "form",
-                                                             "title":  "🧁 卡門杯子蛋糕訂單明細 (Carmen\u0027s Cupcakes Order Form)",
-                                                             "order_number":  "MDC - 2085",
-                                                             "customer":  {
-                                                                              "name":  "Fielder Wright",
-                                                                              "birth_date":  "16/11/1992 (Day/Month/Year)",
-                                                                              "email":  "f.wright@crestwalkfoundation.com",
-                                                                              "phone":  "01-555-222-5258"
-                                                                          },
-                                                             "flavors":  [
-                                                                             {
-                                                                                 "flavor":  "Vanilla (香草)",
-                                                                                 "qty":  2
-                                                                             },
-                                                                             {
-                                                                                 "flavor":  "Chocolate (巧克力)",
-                                                                                 "qty":  10
-                                                                             },
-                                                                             {
-                                                                                 "flavor":  "Coconut (椰子)",
-                                                                                 "qty":  0
-                                                                             },
-                                                                             {
-                                                                                 "flavor":  "Carrot Cake (胡蘿蔔蛋糕)",
-                                                                                 "qty":  5
-                                                                             },
-                                                                             {
-                                                                                 "flavor":  "Peanut Butter (花生醬)",
-                                                                                 "qty":  2
-                                                                             }
-                                                                         ],
-                                                             "requirement":  "Cupcake Flavors (2 dozen minimum / 至少兩打24顆起訂)",
-                                                             "special_details":  "Though peanuts are fine, please ensure that no almonds or cashews are added to the cupcakes.",
-                                                             "note":  "Cancellation of orders within 48 hours of the pickup date will still result in the customer being charged the full amount."
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 53 - 54)",
+                                                                 "src":  "./passage_images/t1_p7_g53_54.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】加法心算題：訂單數量 2 + 10 + 0 + 5 + 2 = 19 顆，未達門檻 24 顆（兩打）！",
                                                                 "mentor_analogy":  "就像批發烘焙坊規定「最低起訂量兩打（24 顆）才接單」，結果你購物車裡東挑西選只放了 19 顆，店家一定會打電話提醒你：「還差 5 顆才達低消，要再多買幾顆才能幫你烤喔！」",
@@ -3100,7 +2946,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  55,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  7,
                                             "question":  "What is NOT something the article implies an octopus is capable of doing?",
                                             "options":  {
@@ -3110,14 +2956,16 @@ const TOEIC_DATA = {
                                                             "D":  "Blending in with its surroundings"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_g55_57",
+                                            "group_id":  "test1_p7_g55_57",
                                             "group_range":  "Questions 55 - 57",
-                                            "group_part":  "Part 7 閱讀理解（科普專題報導）",
-                                            "passages":  {
-                                                             "type":  "article",
-                                                             "title":  "🐙 神奇的深海智者：章魚生理奧秘 (The Fascinating Biology of Octopuses)",
-                                                             "content":  "The octopus (in any form of subspecies) is a fascinating creature. [1] It\u0027s common knowledge that it has eight tentacles — hence the \"octo\" prefix in its name — but it also has three hearts, a beak, venom, ink which it can excrete for defense, and no bones. Being boneless allows the octopus to squeeze into incredibly small spaces. [2] The octopus can also propel itself by taking in and expelling water from its body. It can even regenerate lost limbs. But perhaps most impressively, the octopus possesses far and away the most rapid physical camouflage ability of any animal in the world. [3]\n\nThe octopus is also believed to be the most intelligent of all invertebrate creatures, demonstrating short-term and long-term memory as well as complex directional and problem-solving skills. Many who study octopuses assert that they also play, use tools, learn lessons from experience, and are capable of distinguishing between people. Octopuses even show preference, swimming up to people they like and squirting ink or water at people they don\u0027t. [4]"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t1_p7_g55_57.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】章魚是完全沒有骨頭的軟體動物（no bones），根本沒有骨頭可以再生！",
                                                                 "mentor_analogy":  "這就像問你「哪件事不是電動車能做的？」答案是「更換引擎機油」——電動車壓根沒引擎哪來的機油！章魚屬於無脊椎動物，全身上下一根骨頭都沒有，怎麼可能讓「折斷的骨頭」再生呢？",
@@ -3154,7 +3002,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  56,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  28,
                                             "question":  "Based on the article, which of the following is true about octopuses?",
                                             "options":  {
@@ -3164,14 +3012,16 @@ const TOEIC_DATA = {
                                                             "D":  "They are the least intelligent invertebrate animals."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g55_57",
+                                            "group_id":  "test1_p7_g55_57",
                                             "group_range":  "Questions 55 - 57",
-                                            "group_part":  "Part 7 閱讀理解（科普專題報導）",
-                                            "passages":  {
-                                                             "type":  "article",
-                                                             "title":  "🐙 神奇的深海智者：章魚生理奧秘 (The Fascinating Biology of Octopuses)",
-                                                             "content":  "The octopus (in any form of subspecies) is a fascinating creature. [1] It\u0027s common knowledge that it has eight tentacles — hence the \"octo\" prefix in its name — but it also has three hearts, a beak, venom, ink which it can excrete for defense, and no bones. Being boneless allows the octopus to squeeze into incredibly small spaces. [2] The octopus can also propel itself by taking in and expelling water from its body. It can even regenerate lost limbs. But perhaps most impressively, the octopus possesses far and away the most rapid physical camouflage ability of any animal in the world. [3]\n\nThe octopus is also believed to be the most intelligent of all invertebrate creatures, demonstrating short-term and long-term memory as well as complex directional and problem-solving skills. Many who study octopuses assert that they also play, use tools, learn lessons from experience, and are capable of distinguishing between people. Octopuses even show preference, swimming up to people they like and squirting ink or water at people they don\u0027t. [4]"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t1_p7_g55_57.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】第一段開門見山：章魚擁有三顆心臟（three hearts），也就是複數顆心臟！",
                                                                 "mentor_analogy":  "人類只有一顆心臟跳動，但章魚簡直是海洋裡的三引擎跑車，體內足足有三顆心臟！選項裡的 multiple hearts（多顆心臟）就是原文「three hearts」最經典的多益同義改寫。",
@@ -3208,7 +3058,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  57,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  29,
                                             "question":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"The creature is capable of instantly changing its color to match complex pattern or scare away predators.\"",
                                             "options":  {
@@ -3218,14 +3068,16 @@ const TOEIC_DATA = {
                                                             "D":  "[4]"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_g55_57",
+                                            "group_id":  "test1_p7_g55_57",
                                             "group_range":  "Questions 55 - 57",
-                                            "group_part":  "Part 7 閱讀理解（科普專題報導）",
-                                            "passages":  {
-                                                             "type":  "article",
-                                                             "title":  "🐙 神奇的深海智者：章魚生理奧秘 (The Fascinating Biology of Octopuses)",
-                                                             "content":  "The octopus (in any form of subspecies) is a fascinating creature. [1] It\u0027s common knowledge that it has eight tentacles — hence the \"octo\" prefix in its name — but it also has three hearts, a beak, venom, ink which it can excrete for defense, and no bones. Being boneless allows the octopus to squeeze into incredibly small spaces. [2] The octopus can also propel itself by taking in and expelling water from its body. It can even regenerate lost limbs. But perhaps most impressively, the octopus possesses far and away the most rapid physical camouflage ability of any animal in the world. [3]\n\nThe octopus is also believed to be the most intelligent of all invertebrate creatures, demonstrating short-term and long-term memory as well as complex directional and problem-solving skills. Many who study octopuses assert that they also play, use tools, learn lessons from experience, and are capable of distinguishing between people. Octopuses even show preference, swimming up to people they like and squirting ink or water at people they don\u0027t. [4]"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t1_p7_g55_57.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】句子在詳細解釋『瞬間變色偽裝、嚇阻掠食者』，完美銜接在 [3] 前面的 camouflage ability！",
                                                                 "mentor_analogy":  "寫文章講究「總論配例子」：前一句剛說「章魚擁有地表最驚人的偽裝本領」，緊接著在 [3] 放上這句「牠能瞬間變色符合複雜花紋、嚇跑天敵」，就像先拋出大標題再補上精彩畫面，齒輪咬合剛剛好！",
@@ -3262,7 +3114,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  58,
                                             "type":  "group",
-                                            "range":  "58 ",
+                                            "range":  "58-60",
                                             "page":  7,
                                             "question":  "What is most likely to be the student\u0027s learning style?",
                                             "options":  {
@@ -3272,37 +3124,16 @@ const TOEIC_DATA = {
                                                             "D":  "Negative"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_g58_60",
+                                            "group_id":  "test1_p7_g58_60",
                                             "group_range":  "Questions 58 - 60",
-                                            "group_part":  "Part 7 閱讀理解（問卷反饋評鑑）",
-                                            "passages":  {
-                                                             "type":  "form",
-                                                             "title":  "📋 學生修課問卷與教學評鑑表 (Course Evaluation Form)",
-                                                             "date":  "June 16, 2016",
-                                                             "course":  "Entrepreneurship 101 (創業學入門)",
-                                                             "sections":  [
-                                                                              {
-                                                                                  "q":  "1. How would you rate this class? (整體評分: 3/5)",
-                                                                                  "why":  "Although I learned a lot, I feel that I could have studied more in the amount of time given, or the same amount in less time."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "2. How would you rate your professor? (教授評分: 3/5)",
-                                                                                  "why":  "Though knowledgeable, he spoke too quietly, and sometimes he was late to class."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "3. What did you like best about the class? (最喜歡的部分)",
-                                                                                  "answer":  "The hands-on work where we were given problems to solve in the field was very informative."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "4. What do you feel needs to be improved? (需要改善的部分)",
-                                                                                  "answer":  "Some of the lectures were based only on theory and so did not seem relevant to the real world. As a result, I had trouble remembering what was taught."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "5. Additional comments or suggestions? (其他建議)",
-                                                                                  "answer":  "I\u0027d really prefer fewer lectures and less theory-based reading. If the course could have more hands-on projects, that would be great."
-                                                                              }
-                                                                          ]
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t1_p7_g58_60.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】學生狂推『hands-on projects（親手實作）』，熱愛動手操作就是『動覺型學習者 (Kinesthetic)』！",
                                                                 "mentor_analogy":  "有些人背東西靠看圖表（Visual），有些人靠聽講（Auditory），但這位學生一聽純理論就放空，唯獨親自下場動手操作（hands-on）才學得最快最好！這種靠身體實作吸收知識的類型，專有名詞就叫 Kinesthetic（動覺實作型）。",
@@ -3339,7 +3170,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  59,
                                             "type":  "group",
-                                            "range":  "58 ",
+                                            "range":  "58-60",
                                             "page":  7,
                                             "question":  "How does the student seem to feel about theory-based learning?",
                                             "options":  {
@@ -3349,37 +3180,16 @@ const TOEIC_DATA = {
                                                             "D":  "None of the above"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g58_60",
+                                            "group_id":  "test1_p7_g58_60",
                                             "group_range":  "Questions 58 - 60",
-                                            "group_part":  "Part 7 閱讀理解（問卷反饋評鑑）",
-                                            "passages":  {
-                                                             "type":  "form",
-                                                             "title":  "📋 學生修課問卷與教學評鑑表 (Course Evaluation Form)",
-                                                             "date":  "June 16, 2016",
-                                                             "course":  "Entrepreneurship 101 (創業學入門)",
-                                                             "sections":  [
-                                                                              {
-                                                                                  "q":  "1. How would you rate this class? (整體評分: 3/5)",
-                                                                                  "why":  "Although I learned a lot, I feel that I could have studied more in the amount of time given, or the same amount in less time."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "2. How would you rate your professor? (教授評分: 3/5)",
-                                                                                  "why":  "Though knowledgeable, he spoke too quietly, and sometimes he was late to class."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "3. What did you like best about the class? (最喜歡的部分)",
-                                                                                  "answer":  "The hands-on work where we were given problems to solve in the field was very informative."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "4. What do you feel needs to be improved? (需要改善的部分)",
-                                                                                  "answer":  "Some of the lectures were based only on theory and so did not seem relevant to the real world. As a result, I had trouble remembering what was taught."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "5. Additional comments or suggestions? (其他建議)",
-                                                                                  "answer":  "I\u0027d really prefer fewer lectures and less theory-based reading. If the course could have more hands-on projects, that would be great."
-                                                                              }
-                                                                          ]
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t1_p7_g58_60.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】學生直白吐槽：『純理論跟真實世界根本脫節 (not relevant to the real world)』！",
                                                                 "mentor_analogy":  "就像去學游泳，教練在岸上講了三小時流體力學公式卻不讓你下水，你心裡一定嘀咕：「講這些理論對我實際在水裡游起來根本派不上用場啊！」學生正是覺得純理論缺乏實務應用價值。",
@@ -3416,7 +3226,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  60,
                                             "type":  "group",
-                                            "range":  "58 ",
+                                            "range":  "58-60",
                                             "page":  7,
                                             "question":  "What best summarizes the student\u0027s feelings towards the class?",
                                             "options":  {
@@ -3426,37 +3236,16 @@ const TOEIC_DATA = {
                                                             "D":  "Completely unsatisfied because the class was a waste of time"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g58_60",
+                                            "group_id":  "test1_p7_g58_60",
                                             "group_range":  "Questions 58 - 60",
-                                            "group_part":  "Part 7 閱讀理解（問卷反饋評鑑）",
-                                            "passages":  {
-                                                             "type":  "form",
-                                                             "title":  "📋 學生修課問卷與教學評鑑表 (Course Evaluation Form)",
-                                                             "date":  "June 16, 2016",
-                                                             "course":  "Entrepreneurship 101 (創業學入門)",
-                                                             "sections":  [
-                                                                              {
-                                                                                  "q":  "1. How would you rate this class? (整體評分: 3/5)",
-                                                                                  "why":  "Although I learned a lot, I feel that I could have studied more in the amount of time given, or the same amount in less time."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "2. How would you rate your professor? (教授評分: 3/5)",
-                                                                                  "why":  "Though knowledgeable, he spoke too quietly, and sometimes he was late to class."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "3. What did you like best about the class? (最喜歡的部分)",
-                                                                                  "answer":  "The hands-on work where we were given problems to solve in the field was very informative."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "4. What do you feel needs to be improved? (需要改善的部分)",
-                                                                                  "answer":  "Some of the lectures were based only on theory and so did not seem relevant to the real world. As a result, I had trouble remembering what was taught."
-                                                                              },
-                                                                              {
-                                                                                  "q":  "5. Additional comments or suggestions? (其他建議)",
-                                                                                  "answer":  "I\u0027d really prefer fewer lectures and less theory-based reading. If the course could have more hands-on projects, that would be great."
-                                                                              }
-                                                                          ]
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t1_p7_g58_60.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】分數給了中肯的 3 分（滿分 5），承認學到很多（learned a lot），但也直率點出缺點！",
                                                                 "mentor_analogy":  "就像你在餐廳留了一則四顆星評價：「主餐超好吃我很推薦，但前菜偏鹹、上菜稍慢希望改進！」這不是翻臉給負評，而是標準的「大致滿意，但仍提出具體批評（Mostly satisfied but still critical）」。",
@@ -3493,7 +3282,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  61,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  31,
                                             "question":  "Who removed Ro usseff from office?",
                                             "options":  {
@@ -3503,14 +3292,14 @@ const TOEIC_DATA = {
                                                             "D":  "The Brazilian voting public"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_p7_q61",
-                                            "group_range":  "Question 61",
+                                            "group_id":  "test1_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 61)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 61 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t1_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -3604,7 +3393,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  62,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  31,
                                             "question":  "According to this article, what is something Cunha\u0027s opponents accuse him of?",
                                             "options":  {
@@ -3614,14 +3403,14 @@ const TOEIC_DATA = {
                                                             "D":  "Winning the presidency illegally"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_p7_q62",
-                                            "group_range":  "Question 62",
+                                            "group_id":  "test1_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 62)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 62 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t1_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -3665,7 +3454,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  63,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  32,
                                             "question":  "According to this article, what can be assumed about Rousseff?",
                                             "options":  {
@@ -3675,14 +3464,14 @@ const TOEIC_DATA = {
                                                             "D":  "She has been ousted by the public for political reasons."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_p7_q63",
-                                            "group_range":  "Question 63",
+                                            "group_id":  "test1_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 63)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 63 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t1_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -3726,7 +3515,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  64,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  32,
                                             "question":  "According to this article, what is implied to be an underlying problem within Brazilian politics?",
                                             "options":  {
@@ -3736,14 +3525,14 @@ const TOEIC_DATA = {
                                                             "D":  "Misinterpretation of the majority\u0027s wishes"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_p7_q64",
-                                            "group_range":  "Question 64",
+                                            "group_id":  "test1_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 64)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 64 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t1_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -3787,7 +3576,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  65,
                                             "type":  "group",
-                                            "range":  "65 ",
+                                            "range":  "65-67",
                                             "page":  8,
                                             "question":  "Who or what most likely are the speakers?",
                                             "options":  {
@@ -3797,30 +3586,16 @@ const TOEIC_DATA = {
                                                             "D":  "Members of a family"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g65_67",
+                                            "group_id":  "test1_p7_g65_67",
                                             "group_range":  "Questions 65 - 67",
-                                            "group_part":  "Part 7 閱讀理解（辦公室即時訊息）",
-                                            "passages":  {
-                                                             "type":  "chat",
-                                                             "title":  "💬 專案進度緊急通訊 (Office Emergency Chat)",
-                                                             "messages":  [
-                                                                              {
-                                                                                  "sender":  "Chiang",
-                                                                                  "time":  "10:35 p.m.",
-                                                                                  "text":  "Hey everyone, do you think Peter will be upset if we push the client presentation to Friday? We really need more time to polish the financial slides."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "M. Borton",
-                                                                                  "time":  "10:39 p.m.",
-                                                                                  "text":  "Are you kidding? Didn\u0027t you see how he reacted when Alex missed his deadline last month? He almost threw his coffee cup across the room."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Sarah Lin",
-                                                                                  "time":  "10:41 p.m.",
-                                                                                  "text":  "Agreed with Borton. Peter has zero tolerance for late work. Let\u0027s just pull an all-nighter and get it done tonight."
-                                                                              }
-                                                                          ]
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t1_p7_g65_67.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】深夜討論客戶簡報（client presentation）、財務投影片與主管脾氣，典型的社畜上班族！",
                                                                 "mentor_analogy":  "大晚上十點多還在聊天群組焦慮地討論「簡報專案進度、公司規範、明天老闆會不會發飆」，這種濃濃的職場社畜氣息，一聞就知道百分之百是辦公室上班族（Office workers）！",
@@ -3857,7 +3632,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  66,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  33,
                                             "question":  "Based on the conversation, what is M. Borton afraid to do?",
                                             "options":  {
@@ -3867,14 +3642,14 @@ const TOEIC_DATA = {
                                                             "D":  "Ask his boss about the guidelines"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q66",
-                                            "group_range":  "Question 66",
+                                            "group_id":  "test1_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 66)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 66 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t1_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -3908,7 +3683,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  67,
                                             "type":  "group",
-                                            "range":  "65. 67",
+                                            "range":  "65-67",
                                             "page":  8,
                                             "question":  "At 10:39 p.m., what does M. Borton imply when he writes, \"Didn\u0027t you see how he reacted when Alex missed his deadline\"?",
                                             "options":  {
@@ -3918,30 +3693,16 @@ const TOEIC_DATA = {
                                                             "D":  "M. Borton wasn\u0027t sure if his colleagues were at work."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g65_67",
+                                            "group_id":  "test1_p7_g65_67",
                                             "group_range":  "Questions 65 - 67",
-                                            "group_part":  "Part 7 閱讀理解（辦公室即時訊息）",
-                                            "passages":  {
-                                                             "type":  "chat",
-                                                             "title":  "💬 專案進度緊急通訊 (Office Emergency Chat)",
-                                                             "messages":  [
-                                                                              {
-                                                                                  "sender":  "Chiang",
-                                                                                  "time":  "10:35 p.m.",
-                                                                                  "text":  "Hey everyone, do you think Peter will be upset if we push the client presentation to Friday? We really need more time to polish the financial slides."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "M. Borton",
-                                                                                  "time":  "10:39 p.m.",
-                                                                                  "text":  "Are you kidding? Didn\u0027t you see how he reacted when Alex missed his deadline last month? He almost threw his coffee cup across the room."
-                                                                              },
-                                                                              {
-                                                                                  "sender":  "Sarah Lin",
-                                                                                  "time":  "10:41 p.m.",
-                                                                                  "text":  "Agreed with Borton. Peter has zero tolerance for late work. Let\u0027s just pull an all-nighter and get it done tonight."
-                                                                              }
-                                                                          ]
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t1_p7_g65_67.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】反問句即是警告：『你忘記上次有人遲交被主管痛罵的慘狀了嗎？』",
                                                                 "mentor_analogy":  "當同事勸你「直接去問主管就好啦」，你反問一句「你難道忘了上次小陳遲交被罵到臭頭的慘狀嗎？」這根本不是真的在問問題，而是在用反問句強烈提醒對方：老闆彼得上次對員工大發雷霆（got angry）！",
@@ -3978,7 +3739,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  68,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  34,
                                             "question":  "How much would it cost for someone to attend all three courses?",
                                             "options":  {
@@ -3988,14 +3749,14 @@ const TOEIC_DATA = {
                                                             "D":  "NT$48,000"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_p7_q68",
-                                            "group_range":  "Question 68",
+                                            "group_id":  "test1_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 68)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 68 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t1_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4084,7 +3845,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  69,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  35,
                                             "question":  "What will the healthy vegan meals prepared in the \"Reconnect with Nature\" course likely contain?",
                                             "options":  {
@@ -4094,14 +3855,14 @@ const TOEIC_DATA = {
                                                             "D":  "Humanely slaughtered chicken and organic vegetables"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_p7_q69",
-                                            "group_range":  "Question 69",
+                                            "group_id":  "test1_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 69)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 69 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t1_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4150,7 +3911,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  70,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  35,
                                             "question":  "Which most closely describes the goals of the courses offered at this retreat?",
                                             "options":  {
@@ -4160,14 +3921,14 @@ const TOEIC_DATA = {
                                                             "D":  "To relax, stop using technology, eat a healthy diet, a nd gain mental and emotional focus"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q70",
-                                            "group_range":  "Question 70",
+                                            "group_id":  "test1_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 70)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 70 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t1_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4201,7 +3962,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  71,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  36,
                                             "question":  "What can be assumed about the location of the retreat?",
                                             "options":  {
@@ -4211,14 +3972,14 @@ const TOEIC_DATA = {
                                                             "D":  "It is in the mountains."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_p7_q71",
-                                            "group_range":  "Question 71",
+                                            "group_id":  "test1_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 71)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 71 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t1_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4252,7 +4013,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  72,
                                             "type":  "group",
-                                            "range":  "72 ",
+                                            "range":  "72-75",
                                             "page":  10,
                                             "question":  "Where did Brian leave his note?",
                                             "options":  {
@@ -4262,14 +4023,16 @@ const TOEIC_DATA = {
                                                             "D":  "On top of the garbage"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_g72_75",
+                                            "group_id":  "test1_p7_g72_75",
                                             "group_range":  "Questions 72 - 75",
-                                            "group_part":  "Part 7 閱讀理解（住戶投訴公告便條）",
-                                            "passages":  {
-                                                             "type":  "notice",
-                                                             "title":  "🗑️ 資源回收桶上的住戶嚴正警告便條 (Handwritten Note on Recycling Bin)",
-                                                             "content":  "To Whoever Keeps Throwing Regular Trash in the Recycling Bin:\n\n[1] This is the fourth time this month that our paper recycling bin has been contaminated with greasy pizza boxes, half-eaten burgers, and plastic bags.\n\n[2] Because of your carelessness, the sanitation department refused to collect our entire floor\u0027s recycling and slapped our building with a heavy municipal fine. [3] Every time you do this, someone else has to go through your disgusting trash and sort it out by hand.\n\nI have installed a discreet security camera aimed directly at the disposal area. If you do not stop immediately, I will hand over the footage to the building management committee and the property owner to seek your immediate eviction. [4] Have some respect for your neighbors and our shared environment.\n\n— Brian (Apt 4B)"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t1_p7_g72_75.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】抬頭直接指名『To Whoever Keeps Throwing Regular Trash in the Recycling Bin』，直接貼在回收桶上！",
                                                                 "mentor_analogy":  "就像宿舍裡老有人把便當廚餘丟進資源回收桶，你氣到直接寫一張大字報貼在「資源回收桶（recycling bin）」上，這樣那位慣犯下次再來亂丟時，一低頭就會立刻看到警告！",
@@ -4306,7 +4069,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  73,
                                             "type":  "group",
-                                            "range":  "72 ",
+                                            "range":  "72-75",
                                             "page":  10,
                                             "question":  "How does Brian intend to find out who has been throwing garbage in the bin if he doesn\u0027t know who they are?",
                                             "options":  {
@@ -4316,14 +4079,16 @@ const TOEIC_DATA = {
                                                             "D":  "He\u0027ll look through the garbage to discover their personal information."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_g72_75",
+                                            "group_id":  "test1_p7_g72_75",
                                             "group_range":  "Questions 72 - 75",
-                                            "group_part":  "Part 7 閱讀理解（住戶投訴公告便條）",
-                                            "passages":  {
-                                                             "type":  "notice",
-                                                             "title":  "🗑️ 資源回收桶上的住戶嚴正警告便條 (Handwritten Note on Recycling Bin)",
-                                                             "content":  "To Whoever Keeps Throwing Regular Trash in the Recycling Bin:\n\n[1] This is the fourth time this month that our paper recycling bin has been contaminated with greasy pizza boxes, half-eaten burgers, and plastic bags.\n\n[2] Because of your carelessness, the sanitation department refused to collect our entire floor\u0027s recycling and slapped our building with a heavy municipal fine. [3] Every time you do this, someone else has to go through your disgusting trash and sort it out by hand.\n\nI have installed a discreet security camera aimed directly at the disposal area. If you do not stop immediately, I will hand over the footage to the building management committee and the property owner to seek your immediate eviction. [4] Have some respect for your neighbors and our shared environment.\n\n— Brian (Apt 4B)"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t1_p7_g72_75.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】關鍵字：\u0027installed a discreet security camera... hand over footage\u0027，用針孔監視器調帶子逮人！",
                                                                 "mentor_analogy":  "為了抓半夜亂丟垃圾的慣犯，管理員哪有美國時間整晚蹲在旁邊等？最聰明的方法當然是裝一支隱密監視器（hidden camera），直接調錄影畫面抓現行犯，一翻兩瞪眼！",
@@ -4360,7 +4125,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  74,
                                             "type":  "group",
-                                            "range":  "72 ",
+                                            "range":  "72-75",
                                             "page":  10,
                                             "question":  "What does Brian think is the most irritating detail about this situation?",
                                             "options":  {
@@ -4370,14 +4135,16 @@ const TOEIC_DATA = {
                                                             "D":  "That the person doesn\u0027t care about the environment"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_g72_75",
+                                            "group_id":  "test1_p7_g72_75",
                                             "group_range":  "Questions 72 - 75",
-                                            "group_part":  "Part 7 閱讀理解（住戶投訴公告便條）",
-                                            "passages":  {
-                                                             "type":  "notice",
-                                                             "title":  "🗑️ 資源回收桶上的住戶嚴正警告便條 (Handwritten Note on Recycling Bin)",
-                                                             "content":  "To Whoever Keeps Throwing Regular Trash in the Recycling Bin:\n\n[1] This is the fourth time this month that our paper recycling bin has been contaminated with greasy pizza boxes, half-eaten burgers, and plastic bags.\n\n[2] Because of your carelessness, the sanitation department refused to collect our entire floor\u0027s recycling and slapped our building with a heavy municipal fine. [3] Every time you do this, someone else has to go through your disgusting trash and sort it out by hand.\n\nI have installed a discreet security camera aimed directly at the disposal area. If you do not stop immediately, I will hand over the footage to the building management committee and the property owner to seek your immediate eviction. [4] Have some respect for your neighbors and our shared environment.\n\n— Brian (Apt 4B)"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t1_p7_g72_75.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】最令人氣憤的是對公共環境與鄰居毫無尊重：\u0027Have some respect for our shared environment\u0027！",
                                                                 "mentor_analogy":  "整理垃圾固然麻煩，但真正讓布萊恩氣到冒煙的，是對方那種「我圖一時方便、地球死活跟我無關」的自私心態！字條最後痛批對方對環境毫不在乎，正是他最無法忍受的痛點。",
@@ -4414,7 +4181,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  75,
                                             "type":  "group",
-                                            "range":  "72 ",
+                                            "range":  "72-75",
                                             "page":  10,
                                             "question":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Every time you do this, it is my responsibility to go through the recycling and sort it.\"",
                                             "options":  {
@@ -4424,14 +4191,16 @@ const TOEIC_DATA = {
                                                             "D":  "[4]"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g72_75",
+                                            "group_id":  "test1_p7_g72_75",
                                             "group_range":  "Questions 72 - 75",
-                                            "group_part":  "Part 7 閱讀理解（住戶投訴公告便條）",
-                                            "passages":  {
-                                                             "type":  "notice",
-                                                             "title":  "🗑️ 資源回收桶上的住戶嚴正警告便條 (Handwritten Note on Recycling Bin)",
-                                                             "content":  "To Whoever Keeps Throwing Regular Trash in the Recycling Bin:\n\n[1] This is the fourth time this month that our paper recycling bin has been contaminated with greasy pizza boxes, half-eaten burgers, and plastic bags.\n\n[2] Because of your carelessness, the sanitation department refused to collect our entire floor\u0027s recycling and slapped our building with a heavy municipal fine. [3] Every time you do this, someone else has to go through your disgusting trash and sort it out by hand.\n\nI have installed a discreet security camera aimed directly at the disposal area. If you do not stop immediately, I will hand over the footage to the building management committee and the property owner to seek your immediate eviction. [4] Have some respect for your neighbors and our shared environment.\n\n— Brian (Apt 4B)"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t1_p7_g72_75.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】插入句抱怨『每次你亂丟，我都得去翻回收桶重新分類』，放在 [1] 破題緊接在抱怨受污染之後！",
                                                                 "mentor_analogy":  "就像你對室友開砲：「這已經是你這禮拜第三次把廚餘倒進水槽了！（開頭指控）每次你這樣搞，都得是我捏著鼻子去清！（緊接在 [1] 說明後果）」代名詞 this 直接指代前一句「把垃圾亂丟進回收桶」，放在 [1] 氣勢最順！",
@@ -4468,7 +4237,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  76,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  38,
                                             "question":  "Who is Zack Snyder?",
                                             "options":  {
@@ -4478,14 +4247,14 @@ const TOEIC_DATA = {
                                                             "D":  "The director of the film"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q76",
-                                            "group_range":  "Question 76",
+                                            "group_id":  "test1_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 76)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 76 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t1_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4579,7 +4348,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  77,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  39,
                                             "question":  "Based on what both critics have written, what can we assume about this movie?",
                                             "options":  {
@@ -4589,14 +4358,14 @@ const TOEIC_DATA = {
                                                             "D":  "It was a polarizing movie among comic book fans."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_p7_q77",
-                                            "group_range":  "Question 77",
+                                            "group_id":  "test1_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 77)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 77 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t1_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4628,7 +4397,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  78,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  39,
                                             "question":  "What was Kal McKay\u0027s overall impression of the movie?",
                                             "options":  {
@@ -4638,14 +4407,14 @@ const TOEIC_DATA = {
                                                             "D":  "Overly serious for a superhero movie"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_p7_q78",
-                                            "group_range":  "Question 78",
+                                            "group_id":  "test1_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 78)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 78 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t1_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4689,7 +4458,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  79,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  40,
                                             "question":  "What kind of function does Jim Dobson think comic books and comic book movies should perform?",
                                             "options":  {
@@ -4699,14 +4468,14 @@ const TOEIC_DATA = {
                                                             "D":  "To inspire children to find respectable professions"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_p7_q79",
-                                            "group_range":  "Question 79",
+                                            "group_id":  "test1_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 79)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 79 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t1_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4745,7 +4514,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  80,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  40,
                                             "question":  "What can we infer from the passages?",
                                             "options":  {
@@ -4755,14 +4524,14 @@ const TOEIC_DATA = {
                                                             "D":  "The reviewers share the same opinion about Batman\u0027s persona."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_p7_q80",
-                                            "group_range":  "Question 80",
+                                            "group_id":  "test1_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 80)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 80 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t1_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4794,7 +4563,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  81,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  41,
                                             "question":  "Why did Katelyn want Professor Bloomsbury as her secondary advisor?",
                                             "options":  {
@@ -4804,14 +4573,14 @@ const TOEIC_DATA = {
                                                             "D":  "All of the above"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q81",
-                                            "group_range":  "Question 81",
+                                            "group_id":  "test1_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 81)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 81 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t1_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4895,7 +4664,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  82,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  41,
                                             "question":  "What is Katelyn\u0027s thesis about?",
                                             "options":  {
@@ -4905,14 +4674,14 @@ const TOEIC_DATA = {
                                                             "D":  "What style of translation Americans prefer when reading translated books"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q82",
-                                            "group_range":  "Question 82",
+                                            "group_id":  "test1_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 82)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 82 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t1_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -4944,7 +4713,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  83,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  42,
                                             "question":  "How will Professor Bloomsbury likely respond to Katelyn\u0027s reply?",
                                             "options":  {
@@ -4954,14 +4723,14 @@ const TOEIC_DATA = {
                                                             "D":  "He will accept the request since Katelyn fulfilled his requirement."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q83",
-                                            "group_range":  "Question 83",
+                                            "group_id":  "test1_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 83)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 83 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t1_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5000,7 +4769,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  84,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  42,
                                             "question":  "Which of the following substitutions is most synonymous with \"to my satisfaction\" in this context?",
                                             "options":  {
@@ -5010,14 +4779,14 @@ const TOEIC_DATA = {
                                                             "D":  "If you can explain (using the rhetoric proper to my discipline)"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_p7_q84",
-                                            "group_range":  "Question 84",
+                                            "group_id":  "test1_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 84)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 84 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t1_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5056,7 +4825,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  85,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  43,
                                             "question":  "What can be assumed about Katelyn?",
                                             "options":  {
@@ -5066,14 +4835,14 @@ const TOEIC_DATA = {
                                                             "D":  "She is not very skilled at making computer programs."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q85",
-                                            "group_range":  "Question 85",
+                                            "group_id":  "test1_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 85)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 85 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t1_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5107,7 +4876,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  86,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  43,
                                             "question":  "In the advertisement, the phrase \"first name\" in paragraph 1, line 1, is closest in meaning to",
                                             "options":  {
@@ -5117,14 +4886,14 @@ const TOEIC_DATA = {
                                                             "D":  "the smallest"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_p7_q86",
-                                            "group_range":  "Question 86",
+                                            "group_id":  "test1_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 86)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 86 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t1_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5203,7 +4972,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  87,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  44,
                                             "question":  "What can customers do if they don\u0027t like the carpet?",
                                             "options":  {
@@ -5213,14 +4982,14 @@ const TOEIC_DATA = {
                                                             "D":  "Buy more"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_p7_q87",
-                                            "group_range":  "Question 87",
+                                            "group_id":  "test1_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 87)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 87 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t1_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5254,7 +5023,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  88,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  44,
                                             "question":  "What is probably true about Mr. Pembrose?",
                                             "options":  {
@@ -5264,14 +5033,14 @@ const TOEIC_DATA = {
                                                             "D":  "He was charged too much for labor."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_p7_q88",
-                                            "group_range":  "Question 88",
+                                            "group_id":  "test1_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 88)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 88 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t1_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5305,7 +5074,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  89,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  45,
                                             "question":  "What color will most of Mr. Pembrose\u0027s office floors be?",
                                             "options":  {
@@ -5315,14 +5084,14 @@ const TOEIC_DATA = {
                                                             "D":  "Grey and blue"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q89",
-                                            "group_range":  "Question 89",
+                                            "group_id":  "test1_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 89)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 89 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t1_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5356,7 +5125,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  90,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  45,
                                             "question":  "How do we know that Mr. Pembrose\u0027s complaint is justified?",
                                             "options":  {
@@ -5366,14 +5135,14 @@ const TOEIC_DATA = {
                                                             "D":  "His office is 3,500 square feet, but he was charged for 4,000 square feet."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_p7_q90",
-                                            "group_range":  "Question 90",
+                                            "group_id":  "test1_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 90)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 90 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t1_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5407,7 +5176,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  91,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  46,
                                             "question":  "What is the crux behind the junk food banning issue that is being debated?",
                                             "options":  {
@@ -5417,14 +5186,14 @@ const TOEIC_DATA = {
                                                             "D":  "The government is too detached."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_p7_q91",
-                                            "group_range":  "Question 91",
+                                            "group_id":  "test1_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 91)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 91 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t1_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5523,7 +5292,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  92,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  46,
                                             "question":  "Which user likely attends Barkley High School?",
                                             "options":  {
@@ -5533,14 +5302,14 @@ const TOEIC_DATA = {
                                                             "D":  "JennyLovesSwimming11"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_p7_q92",
-                                            "group_range":  "Question 92",
+                                            "group_id":  "test1_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 92)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 92 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t1_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5574,7 +5343,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  93,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  47,
                                             "question":  "Which is NOT a point made in favor of junk food being banned in schools?",
                                             "options":  {
@@ -5584,14 +5353,14 @@ const TOEIC_DATA = {
                                                             "D":  "Denying it will help the minds and bodies of children."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_p7_q93",
-                                            "group_range":  "Question 93",
+                                            "group_id":  "test1_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 93)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 93 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t1_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5625,7 +5394,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  94,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  47,
                                             "question":  "According to both users in the \"Against it\" section, what is really to blame for the obesity of children?",
                                             "options":  {
@@ -5635,14 +5404,14 @@ const TOEIC_DATA = {
                                                             "D":  "A broken education system"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_p7_q94",
-                                            "group_range":  "Question 94",
+                                            "group_id":  "test1_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 94)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 94 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t1_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5674,7 +5443,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  95,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  48,
                                             "question":  "Which of the following statements best encapsulates the argument made by the user JennyLovesSwimming11?",
                                             "options":  {
@@ -5684,14 +5453,14 @@ const TOEIC_DATA = {
                                                             "D":  "By changing the parental zeitgeist, government policies can be manipulated."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_p7_q95",
-                                            "group_range":  "Question 95",
+                                            "group_id":  "test1_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 95)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 95 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t1_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5735,7 +5504,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  96,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  48,
                                             "question":  "What can be assumed about Caleb Endurian?",
                                             "options":  {
@@ -5745,24 +5514,14 @@ const TOEIC_DATA = {
                                                             "D":  "He intends to find his own replacement."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test1_g96_100",
+                                            "group_id":  "test1_p7_g96_100",
                                             "group_range":  "Questions 96 - 100",
-                                            "group_part":  "Part 7 閱讀理解（多篇閱讀：職缺、求職信、面試邀請）",
+                                            "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "notice",
-                                                                 "title":  "📄 文件一：Miran 公司人資總監職缺公告 (Human Resources Director Position Opening at Miran Co.)",
-                                                                 "content":  "Job Description:\nManaging the Human Resources Department at Miran Co.\u0027s central office.\n\nResponsibilities of the position include:\n• Policy development\n• Handling employee health care and insurance claims\n• Preparing written communications\n\nQualifications:\n• Ability to work with a team\n• Strong leadership and managerial skills\n• A degree in business administration, finance, or economics\n• Must be a Canadian citizen\n• A master\u0027s degree in business administration (preferred)\n• Extensive linguistic abilities in both French and English (preferred)\n\nHow to Apply:\nSubmit a résumé and cover letter by mail or e-mail to:\nCaleb Endurian, (Current) Director of Human Resources\nMiran Company, 104 Avenue, 108 Street, Edmonton, Alberta, T5X 3SS\ncaleb.e@miran.com"
-                                                             },
-                                                             {
-                                                                 "type":  "letter",
-                                                                 "title":  "✉️ 文件二：Katy Catsby 的求職信 (Cover Letter from Katy Catsby)",
-                                                                 "content":  "Katy Catsby\n124 Ave, 127 Street, Edmonton, AB CA. TX6 3VP\nPhone: 1-780 555, 4455 | E-mail: kcatsby@gmail.com\n\nDear Mr. Endurian,\nI am applying for the position of Human Resources Director at Miran Co.\u0027s central office. I am a perfect fit for the position because I possess leadership skills, managerial experience, and a team-centric attitude.\n\nIn addition to having 10 years of managerial experience at Beyond Tech, where I ran the Business Development Department, I also hold both a bachelor of philosophy and MBA. I would be a valuable member of the Miran Co. team through innovating thinking, company loyalty, and enduring dedication to my career.\n\nPlease find attached to this e-mail my résumé to view my qualifications, experience, and references in greater detail. I look forward to hearing from you.\n\nSincerely,\nKaty Catsby"
-                                                             },
-                                                             {
-                                                                 "type":  "email",
-                                                                 "title":  "📧 文件三：Caleb Endurian 的面試邀請信 (Interview Invitation from Caleb Endurian)",
-                                                                 "content":  "From: Caleb Endurian \u003ccaleb.e@miran.com\u003e\nTo: Katy Catsby \u003ckcatsby@gmail.com\u003e\nDate: April 13\nSubject: Human Resources Director position\n\nDear Ms. Catsby,\nI\u0027m pleased to inform you that your application has been accepted. I would like to invite you in for an interview this Thursday.\n\nWe\u0027re looking for a candidate with many years of relevant experience. A familiarity with managerial processes will ensure a smooth transition. I also place a lot of value on long-term stability. FYI—French skills are a must. We\u0027re willing to provide language courses that range from beginner to advanced level.\n\nI\u0027m looking forward to our interview, and I hope it goes well.\n\nKind Regards,\nCaleb Endurian"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t1_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5801,7 +5560,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  97,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  49,
                                             "question":  "Which of the following would disqualify an applicant?",
                                             "options":  {
@@ -5811,24 +5570,14 @@ const TOEIC_DATA = {
                                                             "D":  "Experience with a competitor"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test1_g96_100",
+                                            "group_id":  "test1_p7_g96_100",
                                             "group_range":  "Questions 96 - 100",
-                                            "group_part":  "Part 7 閱讀理解（多篇閱讀：職缺、求職信、面試邀請）",
+                                            "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "notice",
-                                                                 "title":  "📄 文件一：Miran 公司人資總監職缺公告 (Human Resources Director Position Opening at Miran Co.)",
-                                                                 "content":  "Job Description:\nManaging the Human Resources Department at Miran Co.\u0027s central office.\n\nResponsibilities of the position include:\n• Policy development\n• Handling employee health care and insurance claims\n• Preparing written communications\n\nQualifications:\n• Ability to work with a team\n• Strong leadership and managerial skills\n• A degree in business administration, finance, or economics\n• Must be a Canadian citizen\n• A master\u0027s degree in business administration (preferred)\n• Extensive linguistic abilities in both French and English (preferred)\n\nHow to Apply:\nSubmit a résumé and cover letter by mail or e-mail to:\nCaleb Endurian, (Current) Director of Human Resources\nMiran Company, 104 Avenue, 108 Street, Edmonton, Alberta, T5X 3SS\ncaleb.e@miran.com"
-                                                             },
-                                                             {
-                                                                 "type":  "letter",
-                                                                 "title":  "✉️ 文件二：Katy Catsby 的求職信 (Cover Letter from Katy Catsby)",
-                                                                 "content":  "Katy Catsby\n124 Ave, 127 Street, Edmonton, AB CA. TX6 3VP\nPhone: 1-780 555, 4455 | E-mail: kcatsby@gmail.com\n\nDear Mr. Endurian,\nI am applying for the position of Human Resources Director at Miran Co.\u0027s central office. I am a perfect fit for the position because I possess leadership skills, managerial experience, and a team-centric attitude.\n\nIn addition to having 10 years of managerial experience at Beyond Tech, where I ran the Business Development Department, I also hold both a bachelor of philosophy and MBA. I would be a valuable member of the Miran Co. team through innovating thinking, company loyalty, and enduring dedication to my career.\n\nPlease find attached to this e-mail my résumé to view my qualifications, experience, and references in greater detail. I look forward to hearing from you.\n\nSincerely,\nKaty Catsby"
-                                                             },
-                                                             {
-                                                                 "type":  "email",
-                                                                 "title":  "📧 文件三：Caleb Endurian 的面試邀請信 (Interview Invitation from Caleb Endurian)",
-                                                                 "content":  "From: Caleb Endurian \u003ccaleb.e@miran.com\u003e\nTo: Katy Catsby \u003ckcatsby@gmail.com\u003e\nDate: April 13\nSubject: Human Resources Director position\n\nDear Ms. Catsby,\nI\u0027m pleased to inform you that your application has been accepted. I would like to invite you in for an interview this Thursday.\n\nWe\u0027re looking for a candidate with many years of relevant experience. A familiarity with managerial processes will ensure a smooth transition. I also place a lot of value on long-term stability. FYI—French skills are a must. We\u0027re willing to provide language courses that range from beginner to advanced level.\n\nI\u0027m looking forward to our interview, and I hope it goes well.\n\nKind Regards,\nCaleb Endurian"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t1_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5867,7 +5616,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  98,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  49,
                                             "question":  "Which of the following does Katy NOT infer about herself?",
                                             "options":  {
@@ -5877,24 +5626,14 @@ const TOEIC_DATA = {
                                                             "D":  "She\u0027s a hard worker."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g96_100",
+                                            "group_id":  "test1_p7_g96_100",
                                             "group_range":  "Questions 96 - 100",
-                                            "group_part":  "Part 7 閱讀理解（多篇閱讀：職缺、求職信、面試邀請）",
+                                            "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "notice",
-                                                                 "title":  "📄 文件一：Miran 公司人資總監職缺公告 (Human Resources Director Position Opening at Miran Co.)",
-                                                                 "content":  "Job Description:\nManaging the Human Resources Department at Miran Co.\u0027s central office.\n\nResponsibilities of the position include:\n• Policy development\n• Handling employee health care and insurance claims\n• Preparing written communications\n\nQualifications:\n• Ability to work with a team\n• Strong leadership and managerial skills\n• A degree in business administration, finance, or economics\n• Must be a Canadian citizen\n• A master\u0027s degree in business administration (preferred)\n• Extensive linguistic abilities in both French and English (preferred)\n\nHow to Apply:\nSubmit a résumé and cover letter by mail or e-mail to:\nCaleb Endurian, (Current) Director of Human Resources\nMiran Company, 104 Avenue, 108 Street, Edmonton, Alberta, T5X 3SS\ncaleb.e@miran.com"
-                                                             },
-                                                             {
-                                                                 "type":  "letter",
-                                                                 "title":  "✉️ 文件二：Katy Catsby 的求職信 (Cover Letter from Katy Catsby)",
-                                                                 "content":  "Katy Catsby\n124 Ave, 127 Street, Edmonton, AB CA. TX6 3VP\nPhone: 1-780 555, 4455 | E-mail: kcatsby@gmail.com\n\nDear Mr. Endurian,\nI am applying for the position of Human Resources Director at Miran Co.\u0027s central office. I am a perfect fit for the position because I possess leadership skills, managerial experience, and a team-centric attitude.\n\nIn addition to having 10 years of managerial experience at Beyond Tech, where I ran the Business Development Department, I also hold both a bachelor of philosophy and MBA. I would be a valuable member of the Miran Co. team through innovating thinking, company loyalty, and enduring dedication to my career.\n\nPlease find attached to this e-mail my résumé to view my qualifications, experience, and references in greater detail. I look forward to hearing from you.\n\nSincerely,\nKaty Catsby"
-                                                             },
-                                                             {
-                                                                 "type":  "email",
-                                                                 "title":  "📧 文件三：Caleb Endurian 的面試邀請信 (Interview Invitation from Caleb Endurian)",
-                                                                 "content":  "From: Caleb Endurian \u003ccaleb.e@miran.com\u003e\nTo: Katy Catsby \u003ckcatsby@gmail.com\u003e\nDate: April 13\nSubject: Human Resources Director position\n\nDear Ms. Catsby,\nI\u0027m pleased to inform you that your application has been accepted. I would like to invite you in for an interview this Thursday.\n\nWe\u0027re looking for a candidate with many years of relevant experience. A familiarity with managerial processes will ensure a smooth transition. I also place a lot of value on long-term stability. FYI—French skills are a must. We\u0027re willing to provide language courses that range from beginner to advanced level.\n\nI\u0027m looking forward to our interview, and I hope it goes well.\n\nKind Regards,\nCaleb Endurian"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t1_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5933,7 +5672,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  99,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  50,
                                             "question":  "Which of Katy\u0027s traits or qualifications is least related to the position to which she is applying?",
                                             "options":  {
@@ -5943,24 +5682,14 @@ const TOEIC_DATA = {
                                                             "D":  "Her work ethic and attitude"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test1_g96_100",
+                                            "group_id":  "test1_p7_g96_100",
                                             "group_range":  "Questions 96 - 100",
-                                            "group_part":  "Part 7 閱讀理解（多篇閱讀：職缺、求職信、面試邀請）",
+                                            "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "notice",
-                                                                 "title":  "📄 文件一：Miran 公司人資總監職缺公告 (Human Resources Director Position Opening at Miran Co.)",
-                                                                 "content":  "Job Description:\nManaging the Human Resources Department at Miran Co.\u0027s central office.\n\nResponsibilities of the position include:\n• Policy development\n• Handling employee health care and insurance claims\n• Preparing written communications\n\nQualifications:\n• Ability to work with a team\n• Strong leadership and managerial skills\n• A degree in business administration, finance, or economics\n• Must be a Canadian citizen\n• A master\u0027s degree in business administration (preferred)\n• Extensive linguistic abilities in both French and English (preferred)\n\nHow to Apply:\nSubmit a résumé and cover letter by mail or e-mail to:\nCaleb Endurian, (Current) Director of Human Resources\nMiran Company, 104 Avenue, 108 Street, Edmonton, Alberta, T5X 3SS\ncaleb.e@miran.com"
-                                                             },
-                                                             {
-                                                                 "type":  "letter",
-                                                                 "title":  "✉️ 文件二：Katy Catsby 的求職信 (Cover Letter from Katy Catsby)",
-                                                                 "content":  "Katy Catsby\n124 Ave, 127 Street, Edmonton, AB CA. TX6 3VP\nPhone: 1-780 555, 4455 | E-mail: kcatsby@gmail.com\n\nDear Mr. Endurian,\nI am applying for the position of Human Resources Director at Miran Co.\u0027s central office. I am a perfect fit for the position because I possess leadership skills, managerial experience, and a team-centric attitude.\n\nIn addition to having 10 years of managerial experience at Beyond Tech, where I ran the Business Development Department, I also hold both a bachelor of philosophy and MBA. I would be a valuable member of the Miran Co. team through innovating thinking, company loyalty, and enduring dedication to my career.\n\nPlease find attached to this e-mail my résumé to view my qualifications, experience, and references in greater detail. I look forward to hearing from you.\n\nSincerely,\nKaty Catsby"
-                                                             },
-                                                             {
-                                                                 "type":  "email",
-                                                                 "title":  "📧 文件三：Caleb Endurian 的面試邀請信 (Interview Invitation from Caleb Endurian)",
-                                                                 "content":  "From: Caleb Endurian \u003ccaleb.e@miran.com\u003e\nTo: Katy Catsby \u003ckcatsby@gmail.com\u003e\nDate: April 13\nSubject: Human Resources Director position\n\nDear Ms. Catsby,\nI\u0027m pleased to inform you that your application has been accepted. I would like to invite you in for an interview this Thursday.\n\nWe\u0027re looking for a candidate with many years of relevant experience. A familiarity with managerial processes will ensure a smooth transition. I also place a lot of value on long-term stability. FYI—French skills are a must. We\u0027re willing to provide language courses that range from beginner to advanced level.\n\nI\u0027m looking forward to our interview, and I hope it goes well.\n\nKind Regards,\nCaleb Endurian"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t1_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -5999,7 +5728,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  100,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  50,
                                             "question":  "Which of the following is a quality that Katy possesses which would likely impress Mr. Endurian?",
                                             "options":  {
@@ -6009,24 +5738,14 @@ const TOEIC_DATA = {
                                                             "D":  "Knowledge of government policy"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test1_g96_100",
+                                            "group_id":  "test1_p7_g96_100",
                                             "group_range":  "Questions 96 - 100",
-                                            "group_part":  "Part 7 閱讀理解（多篇閱讀：職缺、求職信、面試邀請）",
+                                            "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "notice",
-                                                                 "title":  "📄 文件一：Miran 公司人資總監職缺公告 (Human Resources Director Position Opening at Miran Co.)",
-                                                                 "content":  "Job Description:\nManaging the Human Resources Department at Miran Co.\u0027s central office.\n\nResponsibilities of the position include:\n• Policy development\n• Handling employee health care and insurance claims\n• Preparing written communications\n\nQualifications:\n• Ability to work with a team\n• Strong leadership and managerial skills\n• A degree in business administration, finance, or economics\n• Must be a Canadian citizen\n• A master\u0027s degree in business administration (preferred)\n• Extensive linguistic abilities in both French and English (preferred)\n\nHow to Apply:\nSubmit a résumé and cover letter by mail or e-mail to:\nCaleb Endurian, (Current) Director of Human Resources\nMiran Company, 104 Avenue, 108 Street, Edmonton, Alberta, T5X 3SS\ncaleb.e@miran.com"
-                                                             },
-                                                             {
-                                                                 "type":  "letter",
-                                                                 "title":  "✉️ 文件二：Katy Catsby 的求職信 (Cover Letter from Katy Catsby)",
-                                                                 "content":  "Katy Catsby\n124 Ave, 127 Street, Edmonton, AB CA. TX6 3VP\nPhone: 1-780 555, 4455 | E-mail: kcatsby@gmail.com\n\nDear Mr. Endurian,\nI am applying for the position of Human Resources Director at Miran Co.\u0027s central office. I am a perfect fit for the position because I possess leadership skills, managerial experience, and a team-centric attitude.\n\nIn addition to having 10 years of managerial experience at Beyond Tech, where I ran the Business Development Department, I also hold both a bachelor of philosophy and MBA. I would be a valuable member of the Miran Co. team through innovating thinking, company loyalty, and enduring dedication to my career.\n\nPlease find attached to this e-mail my résumé to view my qualifications, experience, and references in greater detail. I look forward to hearing from you.\n\nSincerely,\nKaty Catsby"
-                                                             },
-                                                             {
-                                                                 "type":  "email",
-                                                                 "title":  "📧 文件三：Caleb Endurian 的面試邀請信 (Interview Invitation from Caleb Endurian)",
-                                                                 "content":  "From: Caleb Endurian \u003ccaleb.e@miran.com\u003e\nTo: Katy Catsby \u003ckcatsby@gmail.com\u003e\nDate: April 13\nSubject: Human Resources Director position\n\nDear Ms. Catsby,\nI\u0027m pleased to inform you that your application has been accepted. I would like to invite you in for an interview this Thursday.\n\nWe\u0027re looking for a candidate with many years of relevant experience. A familiarity with managerial processes will ensure a smooth transition. I also place a lot of value on long-term stability. FYI—French skills are a must. We\u0027re willing to provide language courses that range from beginner to advanced level.\n\nI\u0027m looking forward to our interview, and I hope it goes well.\n\nKind Regards,\nCaleb Endurian"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t1_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -8630,7 +8349,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  47,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "47-48",
                                             "page":  24,
                                             "question":  "What is implied about Tracy Roberts?",
                                             "options":  {
@@ -8640,14 +8359,14 @@ const TOEIC_DATA = {
                                                             "D":  "She does not know how to drive."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q47",
-                                            "group_range":  "Question 47",
+                                            "group_id":  "test2_p7_g47_48",
+                                            "group_range":  "Questions 47 - 48",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 47)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 47 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 47 - 48)",
+                                                                 "src":  "./passage_images/t2_p7_g47_48.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -8711,7 +8430,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  48,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "47-48",
                                             "page":  24,
                                             "question":  "At 11: 16 a.m., what does Tracy Roberts mean when she writes, \"Well, what do you want me to do\"?",
                                             "options":  {
@@ -8721,14 +8440,14 @@ const TOEIC_DATA = {
                                                             "D":  "She thinks the situation is unacceptable."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q48",
-                                            "group_range":  "Question 48",
+                                            "group_id":  "test2_p7_g47_48",
+                                            "group_range":  "Questions 47 - 48",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 48)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 48 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 47 - 48)",
+                                                                 "src":  "./passage_images/t2_p7_g47_48.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -8762,7 +8481,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  49,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "49-50",
                                             "page":  25,
                                             "question":  "What do we know about Evan Blackmore?",
                                             "options":  {
@@ -8772,14 +8491,14 @@ const TOEIC_DATA = {
                                                             "D":  "He\u0027s forgotten to return library materials."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q49",
-                                            "group_range":  "Question 49",
+                                            "group_id":  "test2_p7_g49_50",
+                                            "group_range":  "Questions 49 - 50",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 49)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 49 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 49 - 50)",
+                                                                 "src":  "./passage_images/t2_p7_g49_50.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -8848,7 +8567,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  50,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "49-50",
                                             "page":  25,
                                             "question":  "When is the return date for the overdue books?",
                                             "options":  {
@@ -8858,14 +8577,14 @@ const TOEIC_DATA = {
                                                             "D":  "February 18"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q50",
-                                            "group_range":  "Question 50",
+                                            "group_id":  "test2_p7_g49_50",
+                                            "group_range":  "Questions 49 - 50",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 50)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 50 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 49 - 50)",
+                                                                 "src":  "./passage_images/t2_p7_g49_50.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -8899,7 +8618,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  51,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "51-52",
                                             "page":  6,
                                             "question":  "What is the main purpose of the e-mail?",
                                             "options":  {
@@ -8909,14 +8628,16 @@ const TOEIC_DATA = {
                                                             "D":  "To propose a collaboration"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_g51_52",
+                                            "group_id":  "test2_p7_g51_52",
                                             "group_range":  "Questions 51 - 52",
-                                            "group_part":  "Part 7 閱讀理解（讀者諮詢郵件）",
-                                            "passages":  {
-                                                             "type":  "email",
-                                                             "title":  "📧 讀者詢問《琴弦的故事》紀錄片數位下載 (Looking for digital version of A Story of Strings)",
-                                                             "content":  "From: a.garrison@mail.com\nTo: penny@pennylane.com\nSubject: Looking for the digital version of A Story of Strings\n\nDear Ms. Lane,\nI recently read your wonderful book A Story of Strings and thoroughly enjoyed the way you wove so much historical material into an enjoyable personal narrative. I learned so much about the history of string instruments through your interviews with musicians and historians.\n\nI see that you also made a documentary film of the same name; however, I can only find it on DVD. Is it possible to buy and download it as a digital file? As I am traveling abroad extensively at the moment, it\u0027s rather inconvenient to get physical mail or packages.\n\nMany thanks for your reply.\nAndrew Garrison"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 51 - 52)",
+                                                                 "src":  "./passage_images/t2_p7_g51_52.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】雖然開頭誇讚了幾句，但整封信真正的核心動作是：問能不能買到『數位版紀錄片』！",
                                                                 "mentor_analogy":  "就像你私訊喜歡的創作者說：『我超愛你的紀錄片！請問有沒有出線上數位版可以買？』開頭稱讚只是禮貌破冰，真正的寫信目的（main purpose）是打聽有沒有數位版產品可以購買（inquire about a product）。",
@@ -8953,7 +8674,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  52,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "51-52",
                                             "page":  26,
                                             "question":  "Why is Andrew Garrison looking for the digital version of the documentary?",
                                             "options":  {
@@ -8963,14 +8684,16 @@ const TOEIC_DATA = {
                                                             "D":  "He doesn\u0027t like to clutter his home with purchases."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_g51_52",
+                                            "group_id":  "test2_p7_g51_52",
                                             "group_range":  "Questions 51 - 52",
-                                            "group_part":  "Part 7 閱讀理解（讀者諮詢郵件）",
-                                            "passages":  {
-                                                             "type":  "email",
-                                                             "title":  "📧 讀者詢問《琴弦的故事》紀錄片數位下載 (Looking for digital version of A Story of Strings)",
-                                                             "content":  "From: a.garrison@mail.com\nTo: penny@pennylane.com\nSubject: Looking for the digital version of A Story of Strings\n\nDear Ms. Lane,\nI recently read your wonderful book A Story of Strings and thoroughly enjoyed the way you wove so much historical material into an enjoyable personal narrative. I learned so much about the history of string instruments through your interviews with musicians and historians.\n\nI see that you also made a documentary film of the same name; however, I can only find it on DVD. Is it possible to buy and download it as a digital file? As I am traveling abroad extensively at the moment, it\u0027s rather inconvenient to get physical mail or packages.\n\nMany thanks for your reply.\nAndrew Garrison"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 51 - 52)",
+                                                                 "src":  "./passage_images/t2_p7_g51_52.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】關鍵字：\u0027traveling abroad extensively... inconvenient to get physical mail\u0027，旅途中漂泊沒有固定收件地址！",
                                                                 "mentor_analogy":  "就像數位遊牧族或背包客四處旅行、天天換飯店，網購實體 DVD 根本不知道要寄去哪裡收件！因為他目前沒有固定居住地址（no fixed address），所以才需要不用寄送包裹的數位版本。",
@@ -9007,7 +8730,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  53,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "53-54",
                                             "page":  27,
                                             "question":  "If there are four full weekends in the month of June, 2017, how many films will be shown at the festival in total?",
                                             "options":  {
@@ -9017,14 +8740,16 @@ const TOEIC_DATA = {
                                                             "D":  "64"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_g53_54",
+                                            "group_id":  "test2_p7_g53_54",
                                             "group_range":  "Questions 53 - 54",
-                                            "group_part":  "Part 7 閱讀理解（活動公告）",
-                                            "passages":  {
-                                                             "type":  "notice",
-                                                             "title":  "🎬 第 10 屆恩斯伯格年度電影節公告 (Announcing the 10th Annual Ensberg Film Festival!)",
-                                                             "content":  "June 2017 marks the return of the popular Ensberg Film Festival. Buy your month-long pass now and receive access to every showing for the entirety of the festival, with a total of eight films each weekend for the entire month. This year, the theme of the festival is family. As usual, every film must involve the annual theme in some way in order to be eligible for screening. However, just because the theme is family doesn\u0027t mean that every film shown will be family friendly. See below for additional details.\n\nFestival Time:\nEvery Saturday and Sunday of June 2017, from 2:00 p.m. to 11:00 p.m.\n\nPrice per Pass:\nC$200\n\nLocation:\nThe Grace Dougherty Theater\n112 Oxford Road, Ensberg\nBritish Columbia, Canada\n\nIf you wish to submit a film for consideration, please send a physical copy to:\n145 Uniblab Street, Ensberg, British Columbia, Canada, T54 66E\nOr, upload your digital copy to our Dropbox folder:\nFolder name: \"Ensbergfilm\"\nAccessible through the following e-mail address: ensbergfilm@cinephile.com\n\nWe hope to see you all there!"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 53 - 54)",
+                                                                 "src":  "./passage_images/t2_p7_g53_54.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】多益經典數學乘法題：每週末放映 8 部片 × 4 個完整週末 ＝ 32 部！",
                                                                 "mentor_analogy":  "就像電影院公告寫著『每個週末放映 8 部精選影片』，題目幫你設定好 6 月共有 4 個完整週末，只要把『每週末 8 部 × 4 個週末』做個簡單乘法，立刻算出總數是 32 部！",
@@ -9061,7 +8786,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  54,
                                             "type":  "group",
-                                            "range":  "53",
+                                            "range":  "53-54",
                                             "page":  6,
                                             "question":  "Where does the film festival take place?",
                                             "options":  {
@@ -9071,14 +8796,16 @@ const TOEIC_DATA = {
                                                             "D":  "At a theater on Uniblab Street"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_g53_54",
+                                            "group_id":  "test2_p7_g53_54",
                                             "group_range":  "Questions 53 - 54",
-                                            "group_part":  "Part 7 閱讀理解（活動公告）",
-                                            "passages":  {
-                                                             "type":  "notice",
-                                                             "title":  "🎬 第 10 屆恩斯伯格年度電影節公告 (Announcing the 10th Annual Ensberg Film Festival!)",
-                                                             "content":  "June 2017 marks the return of the popular Ensberg Film Festival. Buy your month-long pass now and receive access to every showing for the entirety of the festival, with a total of eight films each weekend for the entire month. This year, the theme of the festival is family. As usual, every film must involve the annual theme in some way in order to be eligible for screening. However, just because the theme is family doesn\u0027t mean that every film shown will be family friendly. See below for additional details.\n\nFestival Time:\nEvery Saturday and Sunday of June 2017, from 2:00 p.m. to 11:00 p.m.\n\nPrice per Pass:\nC$200\n\nLocation:\nThe Grace Dougherty Theater\n112 Oxford Road, Ensberg\nBritish Columbia, Canada\n\nIf you wish to submit a film for consideration, please send a physical copy to:\n145 Uniblab Street, Ensberg, British Columbia, Canada, T54 66E\nOr, upload your digital copy to our Dropbox folder:\nFolder name: \"Ensbergfilm\"\nAccessible through the following e-mail address: ensbergfilm@cinephile.com\n\nWe hope to see you all there!"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 53 - 54)",
+                                                                 "src":  "./passage_images/t2_p7_g53_54.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】地址對照送分題：放映地點是位於 Oxford Road 的劇院，千萬別看錯成收件辦公室地址！",
                                                                 "mentor_analogy":  "就像活動海報常同時印出『活動舉辦地點』和『主辦單位郵寄地址』，看電影當然要去放映劇院所在的牛津路（Oxford Road），而不是去寄送參賽作品的辦公處地址（Uniblab Street）！",
@@ -9115,7 +8842,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  55,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  28,
                                             "question":  "What is something Moms on Wheels subscribers could most likely receive only by subscribing to the company\u0027s free blog?",
                                             "options":  {
@@ -9125,14 +8852,14 @@ const TOEIC_DATA = {
                                                             "D":  "Lists of tested and recommended goods"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q55",
-                                            "group_range":  "Question 55",
+                                            "group_id":  "test2_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 55)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 55 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t2_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9191,7 +8918,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  56,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  28,
                                             "question":  "How much would it cost to buy a two-year subscription for yourself, a one-year subscription for one friend, and a six-month subscription for another?",
                                             "options":  {
@@ -9201,14 +8928,14 @@ const TOEIC_DATA = {
                                                             "D":  "$127.00"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q56",
-                                            "group_range":  "Question 56",
+                                            "group_id":  "test2_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 56)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 56 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t2_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9242,7 +8969,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  57,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  29,
                                             "question":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Be sure to renew it today to avoid missing an issue.\"",
                                             "options":  {
@@ -9252,14 +8979,14 @@ const TOEIC_DATA = {
                                                             "D":  "[4]"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q57",
-                                            "group_range":  "Question 57",
+                                            "group_id":  "test2_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 57)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 57 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t2_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9293,7 +9020,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  58,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  29,
                                             "question":  "Why is Marisa entitled to this promotion?",
                                             "options":  {
@@ -9303,14 +9030,14 @@ const TOEIC_DATA = {
                                                             "D":  "She is a subscriber to the Hearbee Books service."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q58",
-                                            "group_range":  "Question 58",
+                                            "group_id":  "test2_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 58)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 58 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t2_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9389,7 +9116,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  59,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  30,
                                             "question":  "How long will this promotion last?",
                                             "options":  {
@@ -9399,14 +9126,14 @@ const TOEIC_DATA = {
                                                             "D":  "Indefinitely"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q59",
-                                            "group_range":  "Question 59",
+                                            "group_id":  "test2_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 59)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 59 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t2_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9438,7 +9165,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  60,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  30,
                                             "question":  "Based on their titles, which of the following books would NOT be subject to the promotion?",
                                             "options":  {
@@ -9448,14 +9175,14 @@ const TOEIC_DATA = {
                                                             "D":  "A Painter of Light: A Biography of the Artist Thomas Kinkade"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q60",
-                                            "group_range":  "Question 60",
+                                            "group_id":  "test2_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 60)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 60 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t2_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9529,7 +9256,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  61,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  31,
                                             "question":  "What are the speakers mainly talking about?",
                                             "options":  {
@@ -9539,14 +9266,14 @@ const TOEIC_DATA = {
                                                             "D":  "The status of a project"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q61",
-                                            "group_range":  "Question 61",
+                                            "group_id":  "test2_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 61)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 61 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t2_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9630,7 +9357,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  62,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  31,
                                             "question":  "Whose responsibility is the completion of the software?",
                                             "options":  {
@@ -9640,14 +9367,14 @@ const TOEIC_DATA = {
                                                             "D":  "Keith and Miranda"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q62",
-                                            "group_range":  "Question 62",
+                                            "group_id":  "test2_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 62)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 62 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t2_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9681,7 +9408,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  63,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  32,
                                             "question":  "What does Miranda imply when she says, \" We did a good job managing our resources this time around\"?",
                                             "options":  {
@@ -9691,14 +9418,14 @@ const TOEIC_DATA = {
                                                             "D":  "She wants to take credit for the team\u0027s success."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_p7_q63",
-                                            "group_range":  "Question 63",
+                                            "group_id":  "test2_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 63)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 63 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t2_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9732,7 +9459,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  64,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  32,
                                             "question":  "What will Keith most likely do next?",
                                             "options":  {
@@ -9742,14 +9469,14 @@ const TOEIC_DATA = {
                                                             "D":  "Go over the team\u0027s budget"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q64",
-                                            "group_range":  "Question 64",
+                                            "group_id":  "test2_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 64)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 64 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t2_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9783,7 +9510,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  65,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  33,
                                             "question":  "What is the purpose of this letter?",
                                             "options":  {
@@ -9793,14 +9520,14 @@ const TOEIC_DATA = {
                                                             "D":  "To request action on a complaint"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q65",
-                                            "group_range":  "Question 65",
+                                            "group_id":  "test2_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 65)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 65 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t2_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9889,7 +9616,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  66,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  33,
                                             "question":  "What does Stephanie give as an example of the company\u0027s \"deception\"?",
                                             "options":  {
@@ -9899,14 +9626,14 @@ const TOEIC_DATA = {
                                                             "D":  "The hosts on the infomercial do not use the bookshelf themselves."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_p7_q66",
-                                            "group_range":  "Question 66",
+                                            "group_id":  "test2_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 66)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 66 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t2_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9940,7 +9667,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  67,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  34,
                                             "question":  "What does Stephanie demand from the company?",
                                             "options":  {
@@ -9950,14 +9677,14 @@ const TOEIC_DATA = {
                                                             "D":  "An apology"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q67",
-                                            "group_range":  "Question 67",
+                                            "group_id":  "test2_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 67)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 67 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t2_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -9989,7 +9716,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  68,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  34,
                                             "question":  "What information is required for exhibitors to provide?",
                                             "options":  {
@@ -9999,14 +9726,14 @@ const TOEIC_DATA = {
                                                             "D":  "Company location"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q68",
-                                            "group_range":  "Question 68",
+                                            "group_id":  "test2_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 68)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 68 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t2_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10085,7 +9812,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  69,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  35,
                                             "question":  "On which date would a refund for cancellation be granted?",
                                             "options":  {
@@ -10095,14 +9822,14 @@ const TOEIC_DATA = {
                                                             "D":  "April 13"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q69",
-                                            "group_range":  "Question 69",
+                                            "group_id":  "test2_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 69)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 69 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t2_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10136,7 +9863,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  70,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  35,
                                             "question":  "How is a successful application confirmed?",
                                             "options":  {
@@ -10146,14 +9873,14 @@ const TOEIC_DATA = {
                                                             "D":  "Via text message"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q70",
-                                            "group_range":  "Question 70",
+                                            "group_id":  "test2_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 70)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 70 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t2_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10185,7 +9912,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  71,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  36,
                                             "question":  "When would it be necessary for your company to purchase the premium booth package?",
                                             "options":  {
@@ -10195,14 +9922,14 @@ const TOEIC_DATA = {
                                                             "D":  "When you require more than two representatives at your booth"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q71",
-                                            "group_range":  "Question 71",
+                                            "group_id":  "test2_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 71)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 71 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t2_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10234,7 +9961,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  72,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  36,
                                             "question":  "How does the text describe handwritten messages?",
                                             "options":  {
@@ -10244,14 +9971,14 @@ const TOEIC_DATA = {
                                                             "D":  "Commonplace"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q72",
-                                            "group_range":  "Question 72",
+                                            "group_id":  "test2_p7_g72_75",
+                                            "group_range":  "Questions 72 - 75",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 72)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 72 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t2_p7_g72_75.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10335,7 +10062,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  73,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  37,
                                             "question":  "What can one learn from Genevieve?",
                                             "options":  {
@@ -10345,14 +10072,14 @@ const TOEIC_DATA = {
                                                             "D":  "How to produce calligraphy"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q73",
-                                            "group_range":  "Question 73",
+                                            "group_id":  "test2_p7_g72_75",
+                                            "group_range":  "Questions 72 - 75",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 73)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 73 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t2_p7_g72_75.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10386,7 +10113,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  74,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  37,
                                             "question":  "Which is most likely to be one of Genevieve\u0027s products?",
                                             "options":  {
@@ -10396,14 +10123,14 @@ const TOEIC_DATA = {
                                                             "D":  "An application form"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_p7_q74",
-                                            "group_range":  "Question 74",
+                                            "group_id":  "test2_p7_g72_75",
+                                            "group_range":  "Questions 72 - 75",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 74)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 74 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t2_p7_g72_75.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10457,7 +10184,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  75,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  38,
                                             "question":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"She is also available for in-person workshops.\"",
                                             "options":  {
@@ -10467,14 +10194,14 @@ const TOEIC_DATA = {
                                                             "D":  "[4]"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q75",
-                                            "group_range":  "Question 75",
+                                            "group_id":  "test2_p7_g72_75",
+                                            "group_range":  "Questions 72 - 75",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 75)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 75 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t2_p7_g72_75.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10508,7 +10235,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  76,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  38,
                                             "question":  "Why did Miranda leave her e-mail instead of a contact number?",
                                             "options":  {
@@ -10518,14 +10245,14 @@ const TOEIC_DATA = {
                                                             "D":  "She doesn\u0027t have a local number."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q76",
-                                            "group_range":  "Question 76",
+                                            "group_id":  "test2_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 76)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 76 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t2_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10589,7 +10316,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  77,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  39,
                                             "question":  "Where did Miranda lose the item?",
                                             "options":  {
@@ -10599,14 +10326,14 @@ const TOEIC_DATA = {
                                                             "D":  "On the subway"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q77",
-                                            "group_range":  "Question 77",
+                                            "group_id":  "test2_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 77)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 77 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t2_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10640,7 +10367,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  78,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  39,
                                             "question":  "What do we know about Miranda?",
                                             "options":  {
@@ -10650,14 +10377,14 @@ const TOEIC_DATA = {
                                                             "D":  "She will spend Christmas with her friend in Taipei."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q78",
-                                            "group_range":  "Question 78",
+                                            "group_id":  "test2_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 78)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 78 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t2_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10691,7 +10418,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  79,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  40,
                                             "question":  "How can Miranda reclaim her jacket?",
                                             "options":  {
@@ -10701,14 +10428,14 @@ const TOEIC_DATA = {
                                                             "D":  "Go to the office on a weekday morning"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q79",
-                                            "group_range":  "Question 79",
+                                            "group_id":  "test2_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 79)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 79 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t2_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10747,7 +10474,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  80,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  40,
                                             "question":  "Who most likely is Adele Wang?",
                                             "options":  {
@@ -10757,14 +10484,14 @@ const TOEIC_DATA = {
                                                             "D":  "An employee at the Lost and Found office"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q80",
-                                            "group_range":  "Question 80",
+                                            "group_id":  "test2_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 80)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 80 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t2_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10798,7 +10525,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  81,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  41,
                                             "question":  "Which is the closest in meaning to \"in nature\" in the first e-mail?",
                                             "options":  {
@@ -10808,14 +10535,14 @@ const TOEIC_DATA = {
                                                             "D":  "As of now"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q81",
-                                            "group_range":  "Question 81",
+                                            "group_id":  "test2_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 81)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 81 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t2_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10904,7 +10631,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  82,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  41,
                                             "question":  "What kind of work will the position most likely require?",
                                             "options":  {
@@ -10914,14 +10641,14 @@ const TOEIC_DATA = {
                                                             "D":  "Finding Jackie\u0027s replacement"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q82",
-                                            "group_range":  "Question 82",
+                                            "group_id":  "test2_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 82)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 82 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t2_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -10955,7 +10682,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  83,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  42,
                                             "question":  "What can we infer about Jackie from the exchange?",
                                             "options":  {
@@ -10965,14 +10692,14 @@ const TOEIC_DATA = {
                                                             "D":  "She liked her colleagues, but her feelings were not reciprocated."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_p7_q83",
-                                            "group_range":  "Question 83",
+                                            "group_id":  "test2_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 83)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 83 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t2_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11021,7 +10748,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  84,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  42,
                                             "question":  "Which is NOT a likely reason that Roberta was invited for an interview?",
                                             "options":  {
@@ -11031,14 +10758,14 @@ const TOEIC_DATA = {
                                                             "D":  "She was recommended by a former employee."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q84",
-                                            "group_range":  "Question 84",
+                                            "group_id":  "test2_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 84)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 84 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t2_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11087,7 +10814,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  85,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  43,
                                             "question":  "What has Jane requested that Roberta do before the interview?",
                                             "options":  {
@@ -11097,14 +10824,14 @@ const TOEIC_DATA = {
                                                             "D":  "Respond with an appointment time"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q85",
-                                            "group_range":  "Question 85",
+                                            "group_id":  "test2_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 85)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 85 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t2_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11148,7 +10875,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  86,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  43,
                                             "question":  "What claim does the advertisement make about the product?",
                                             "options":  {
@@ -11158,14 +10885,14 @@ const TOEIC_DATA = {
                                                             "D":  "The scale only weighs 1.1 lbs."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q86",
-                                            "group_range":  "Question 86",
+                                            "group_id":  "test2_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 86)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 86 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t2_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11254,7 +10981,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  87,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  44,
                                             "question":  "What do we know about Mr. Pinkman?",
                                             "options":  {
@@ -11264,14 +10991,14 @@ const TOEIC_DATA = {
                                                             "D":  "He is a doctor."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q87",
-                                            "group_range":  "Question 87",
+                                            "group_id":  "test2_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 87)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 87 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t2_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11315,7 +11042,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  88,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  44,
                                             "question":  "What is true about Mr. Pinkman?",
                                             "options":  {
@@ -11325,14 +11052,14 @@ const TOEIC_DATA = {
                                                             "D":  "He ordered the scale before February 1."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q88",
-                                            "group_range":  "Question 88",
+                                            "group_id":  "test2_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 88)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 88 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t2_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11364,7 +11091,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  89,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  45,
                                             "question":  "What problem did Mr. Pinkman mention in his e-mail?",
                                             "options":  {
@@ -11374,14 +11101,14 @@ const TOEIC_DATA = {
                                                             "D":  "He thinks the scale is inaccurate."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q89",
-                                            "group_range":  "Question 89",
+                                            "group_id":  "test2_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 89)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 89 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t2_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11430,7 +11157,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  90,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  45,
                                             "question":  "What should you do before beginning an exercise program?",
                                             "options":  {
@@ -11440,14 +11167,14 @@ const TOEIC_DATA = {
                                                             "D":  "Ask for a doctor\u0027s opinion"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q90",
-                                            "group_range":  "Question 90",
+                                            "group_id":  "test2_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 90)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 90 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t2_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11481,7 +11208,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  91,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  46,
                                             "question":  "What is the PerfectAbs supposed to do?",
                                             "options":  {
@@ -11491,14 +11218,14 @@ const TOEIC_DATA = {
                                                             "D":  "Balance the user\u0027s mental state with a field of electricity"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q91",
-                                            "group_range":  "Question 91",
+                                            "group_id":  "test2_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 91)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 91 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t2_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11662,7 +11389,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  92,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  46,
                                             "question":  "Why is Abraham McDoil demanding a refund?",
                                             "options":  {
@@ -11672,14 +11399,14 @@ const TOEIC_DATA = {
                                                             "D":  "Because the product seems to have malfunctioned"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q92",
-                                            "group_range":  "Question 92",
+                                            "group_id":  "test2_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 92)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 92 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t2_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11713,7 +11440,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  93,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  47,
                                             "question":  "Which warning did Abraham McDoil likely overlook?",
                                             "options":  {
@@ -11723,14 +11450,14 @@ const TOEIC_DATA = {
                                                             "D":  "Do not place anything between pads and jelly."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_p7_q93",
-                                            "group_range":  "Question 93",
+                                            "group_id":  "test2_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 93)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 93 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t2_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11764,7 +11491,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  94,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  47,
                                             "question":  "Why does Michael Richards seem surprised to learn that the product reportedly malfunctioned?",
                                             "options":  {
@@ -11774,14 +11501,14 @@ const TOEIC_DATA = {
                                                             "D":  "Because the malfunction described is physically impossible"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test2_p7_q94",
-                                            "group_range":  "Question 94",
+                                            "group_id":  "test2_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 94)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 94 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t2_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11825,7 +11552,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  95,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  48,
                                             "question":  "What is something Michael Richards requests Abraham McDoil do?",
                                             "options":  {
@@ -11835,14 +11562,14 @@ const TOEIC_DATA = {
                                                             "D":  "Explain in detail what he was doing when the malfunction occurred"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q95",
-                                            "group_range":  "Question 95",
+                                            "group_id":  "test2_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 95)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 95 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t2_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -11881,7 +11608,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  96,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  48,
                                             "question":  "What was the purpose of the automated message?",
                                             "options":  {
@@ -11891,14 +11618,14 @@ const TOEIC_DATA = {
                                                             "D":  "To inform the receiver that his credit card information has been updated"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_p7_q96",
-                                            "group_range":  "Question 96",
+                                            "group_id":  "test2_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 96)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 96 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t2_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -12012,7 +11739,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  97,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  49,
                                             "question":  "What can be safely assumed from the automated message and e-mail?",
                                             "options":  {
@@ -12022,14 +11749,14 @@ const TOEIC_DATA = {
                                                             "D":  "Red Lowell\u0027s company has been a Riftware customer for over a year."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q97",
-                                            "group_range":  "Question 97",
+                                            "group_id":  "test2_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 97)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 97 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t2_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -12063,7 +11790,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  98,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  49,
                                             "question":  "What did Red Lowell most likely do in the interim between the automated message and e-mail?",
                                             "options":  {
@@ -12073,14 +11800,14 @@ const TOEIC_DATA = {
                                                             "D":  "Completed the rest of his day\u0027s work"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test2_p7_q98",
-                                            "group_range":  "Question 98",
+                                            "group_id":  "test2_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 98)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 98 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t2_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -12114,7 +11841,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  99,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  50,
                                             "question":  "Which of the following products does Riftware least likely sell?",
                                             "options":  {
@@ -12124,14 +11851,14 @@ const TOEIC_DATA = {
                                                             "D":  "Computer games"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test2_p7_q99",
-                                            "group_range":  "Question 99",
+                                            "group_id":  "test2_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 99)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 99 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t2_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -12165,7 +11892,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  100,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  50,
                                             "question":  "Which of the following statements is NOT correct?",
                                             "options":  {
@@ -12175,14 +11902,14 @@ const TOEIC_DATA = {
                                                             "D":  "Red Lowell re-subscribed knowing his employees were unhappy with Riftware."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test2_p7_q100",
-                                            "group_range":  "Question 100",
+                                            "group_id":  "test2_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 100)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 100 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t2_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -14717,7 +14444,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  47,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "47-48",
                                             "page":  24,
                                             "question":  "What is suggested about Bob?",
                                             "options":  {
@@ -14727,14 +14454,14 @@ const TOEIC_DATA = {
                                                             "D":  "He made a low offer."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q47",
-                                            "group_range":  "Question 47",
+                                            "group_id":  "test3_p7_g47_48",
+                                            "group_range":  "Questions 47 - 48",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 47)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 47 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 47 - 48)",
+                                                                 "src":  "./passage_images/t3_p7_g47_48.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -14778,7 +14505,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  48,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "47-48",
                                             "page":  24,
                                             "question":  "At 2:28 p.m., what does Susan mean when she writes \"Don\u0027t tell me \"?",
                                             "options":  {
@@ -14788,14 +14515,14 @@ const TOEIC_DATA = {
                                                             "D":  "I expect that..."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q48",
-                                            "group_range":  "Question 48",
+                                            "group_id":  "test3_p7_g47_48",
+                                            "group_range":  "Questions 47 - 48",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 48)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 48 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 47 - 48)",
+                                                                 "src":  "./passage_images/t3_p7_g47_48.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -14829,7 +14556,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  49,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "49-50",
                                             "page":  25,
                                             "question":  "Given the content of the survey, what job is the writer most likely applying for?",
                                             "options":  {
@@ -14839,14 +14566,14 @@ const TOEIC_DATA = {
                                                             "D":  "Police officer"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q49",
-                                            "group_range":  "Question 49",
+                                            "group_id":  "test3_p7_g49_50",
+                                            "group_range":  "Questions 49 - 50",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 49)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 49 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 49 - 50)",
+                                                                 "src":  "./passage_images/t3_p7_g49_50.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -14945,7 +14672,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  50,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "49-50",
                                             "page":  25,
                                             "question":  "What can be most likely assumed about the person who has filled this survey out?",
                                             "options":  {
@@ -14955,14 +14682,14 @@ const TOEIC_DATA = {
                                                             "D":  "He or she is not suited for the job."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q50",
-                                            "group_range":  "Question 50",
+                                            "group_id":  "test3_p7_g49_50",
+                                            "group_range":  "Questions 49 - 50",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 50)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 50 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 49 - 50)",
+                                                                 "src":  "./passage_images/t3_p7_g49_50.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15006,7 +14733,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  51,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "51-52",
                                             "page":  26,
                                             "question":  "Why did Trenton throw a piece of expensive art in the city dump?",
                                             "options":  {
@@ -15016,14 +14743,14 @@ const TOEIC_DATA = {
                                                             "D":  "He didn\u0027t know it had fallen into his truck."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q51",
-                                            "group_range":  "Question 51",
+                                            "group_id":  "test3_p7_g51_52",
+                                            "group_range":  "Questions 51 - 52",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 51)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 51 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 51 - 52)",
+                                                                 "src":  "./passage_images/t3_p7_g51_52.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15107,7 +14834,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  52,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "51-52",
                                             "page":  26,
                                             "question":  "Which adjective best describes Emile\u0027s state of mind once he learned that his artwork had been thrown out?",
                                             "options":  {
@@ -15117,14 +14844,14 @@ const TOEIC_DATA = {
                                                             "D":  "Saddened"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q52",
-                                            "group_range":  "Question 52",
+                                            "group_id":  "test3_p7_g51_52",
+                                            "group_range":  "Questions 51 - 52",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 52)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 52 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 51 - 52)",
+                                                                 "src":  "./passage_images/t3_p7_g51_52.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15173,7 +14900,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  53,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "53-54",
                                             "page":  27,
                                             "question":  "When could Indian citizens no longer spend their old 500 - and 1,000 - rupee notes on goods and services?",
                                             "options":  {
@@ -15183,14 +14910,14 @@ const TOEIC_DATA = {
                                                             "D":  "December 31, 2016"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q53",
-                                            "group_range":  "Question 53",
+                                            "group_id":  "test3_p7_g53_54",
+                                            "group_range":  "Questions 53 - 54",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 53)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 53 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 53 - 54)",
+                                                                 "src":  "./passage_images/t3_p7_g53_54.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15304,7 +15031,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  54,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "53-54",
                                             "page":  27,
                                             "question":  "Which of the following is NOT one of the Indian government\u0027s stated reasons for the abrupt currency swap?",
                                             "options":  {
@@ -15314,14 +15041,14 @@ const TOEIC_DATA = {
                                                             "D":  "Preventing the rise of the middle class"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q54",
-                                            "group_range":  "Question 54",
+                                            "group_id":  "test3_p7_g53_54",
+                                            "group_range":  "Questions 53 - 54",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 54)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 54 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 53 - 54)",
+                                                                 "src":  "./passage_images/t3_p7_g53_54.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15355,7 +15082,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  55,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  28,
                                             "question":  "What prompted Samsung\u0027s product recall?",
                                             "options":  {
@@ -15365,14 +15092,14 @@ const TOEIC_DATA = {
                                                             "D":  "The possibility of the Note7 bursting into flames"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q55",
-                                            "group_range":  "Question 55",
+                                            "group_id":  "test3_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 55)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 55 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t3_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15461,7 +15188,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  56,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  28,
                                             "question":  "What component of the Samsung Galaxy Note7 does Janos assert is periodically defective?",
                                             "options":  {
@@ -15471,14 +15198,14 @@ const TOEIC_DATA = {
                                                             "D":  "The hard drive"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q56",
-                                            "group_range":  "Question 56",
+                                            "group_id":  "test3_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 56)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 56 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t3_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15522,7 +15249,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  57,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  29,
                                             "question":  "What does Janos request as compensation?",
                                             "options":  {
@@ -15532,14 +15259,14 @@ const TOEIC_DATA = {
                                                             "D":  "A smartphone from a competitor with his old data on it"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q57",
-                                            "group_range":  "Question 57",
+                                            "group_id":  "test3_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 57)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 57 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t3_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15583,7 +15310,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  58,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  29,
                                             "question":  "Who or what is Bower?",
                                             "options":  {
@@ -15593,14 +15320,14 @@ const TOEIC_DATA = {
                                                             "D":  "A sporting goods manufacturer"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q58",
-                                            "group_range":  "Question 58",
+                                            "group_id":  "test3_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 58)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 58 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t3_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15669,7 +15396,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  59,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  30,
                                             "question":  "What can we infer from the conversation?",
                                             "options":  {
@@ -15679,14 +15406,14 @@ const TOEIC_DATA = {
                                                             "D":  "This is the client\u0027s first time doing business with the speakers."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q59",
-                                            "group_range":  "Question 59",
+                                            "group_id":  "test3_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 59)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 59 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t3_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15720,7 +15447,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  60,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  30,
                                             "question":  "What does Bart mean when he writes \"but that\u0027s all they gave me\"?",
                                             "options":  {
@@ -15730,14 +15457,14 @@ const TOEIC_DATA = {
                                                             "D":  "No further information was provided about the issue."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q60",
-                                            "group_range":  "Question 60",
+                                            "group_id":  "test3_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 60)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 60 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t3_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15776,7 +15503,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  61,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  31,
                                             "question":  "According to the article, what is true about Singapore\u0027s luxury properties?",
                                             "options":  {
@@ -15786,14 +15513,14 @@ const TOEIC_DATA = {
                                                             "D":  "They are being purchased exclusively by Americans."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q61",
-                                            "group_range":  "Question 61",
+                                            "group_id":  "test3_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 61)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 61 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t3_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15882,7 +15609,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  62,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  31,
                                             "question":  "According to the article, why might more Americans be buying Singaporean luxury real estate?",
                                             "options":  {
@@ -15892,14 +15619,14 @@ const TOEIC_DATA = {
                                                             "D":  "They wish to own more real estate than Chinese buyers."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q62",
-                                            "group_range":  "Question 62",
+                                            "group_id":  "test3_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 62)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 62 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t3_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15933,7 +15660,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  63,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  32,
                                             "question":  "According to the article, what might be one reason a multinational buyer may purchase luxury property in Singapore?",
                                             "options":  {
@@ -15943,14 +15670,14 @@ const TOEIC_DATA = {
                                                             "D":  "A buyer could gain access to American tax advantages by owning a property."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q63",
-                                            "group_range":  "Question 63",
+                                            "group_id":  "test3_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 63)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 63 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t3_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -15994,7 +15721,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  64,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  32,
                                             "question":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"This does not mean that anyone can purchase them, as they are still very expensive by the standards of a middle-class buyer.\"",
                                             "options":  {
@@ -16004,14 +15731,14 @@ const TOEIC_DATA = {
                                                             "D":  "[4]"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q64",
-                                            "group_range":  "Question 64",
+                                            "group_id":  "test3_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 64)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 64 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t3_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16045,7 +15772,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  65,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  33,
                                             "question":  "Which of the following is NOT an asset the passage describes as a potential source of income once you are retired?",
                                             "options":  {
@@ -16055,14 +15782,14 @@ const TOEIC_DATA = {
                                                             "D":  "State assistance"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q65",
-                                            "group_range":  "Question 65",
+                                            "group_id":  "test3_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 65)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 65 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t3_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16136,7 +15863,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  66,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  33,
                                             "question":  "According to the passage, why do middle-class, senior-aged workers most often choose to keep working?",
                                             "options":  {
@@ -16146,14 +15873,14 @@ const TOEIC_DATA = {
                                                             "D":  "To save enough to start their own businesses"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q66",
-                                            "group_range":  "Question 66",
+                                            "group_id":  "test3_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 66)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 66 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t3_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16187,7 +15914,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  67,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  34,
                                             "question":  "When should one stop making high-risk investments?",
                                             "options":  {
@@ -16197,14 +15924,14 @@ const TOEIC_DATA = {
                                                             "D":  "Early in one\u0027s career"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q67",
-                                            "group_range":  "Question 67",
+                                            "group_id":  "test3_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 67)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 67 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t3_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16238,7 +15965,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  68,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  34,
                                             "question":  "According to the article, what is true about Canada?",
                                             "options":  {
@@ -16248,14 +15975,14 @@ const TOEIC_DATA = {
                                                             "D":  "It wishes to implement countervailing trade duties on its lumber exports."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q68",
-                                            "group_range":  "Question 68",
+                                            "group_id":  "test3_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 68)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 68 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t3_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16364,7 +16091,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  69,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  35,
                                             "question":  "What is at the core of America\u0027s lumber dispute with Canada?",
                                             "options":  {
@@ -16374,14 +16101,14 @@ const TOEIC_DATA = {
                                                             "D":  "Canada is buying American lumber at a cheaper price than America pays for Canadian lumber."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q69",
-                                            "group_range":  "Question 69",
+                                            "group_id":  "test3_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 69)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 69 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t3_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16430,7 +16157,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  70,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  35,
                                             "question":  "What happened in 2015?",
                                             "options":  {
@@ -16440,14 +16167,14 @@ const TOEIC_DATA = {
                                                             "D":  "America employed countervailing duties on Canadian lumber."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q70",
-                                            "group_range":  "Question 70",
+                                            "group_id":  "test3_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 70)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 70 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t3_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16479,7 +16206,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  71,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  36,
                                             "question":  "Which of the following thematic statements is most closely expressed by this article?",
                                             "options":  {
@@ -16489,14 +16216,14 @@ const TOEIC_DATA = {
                                                             "D":  "Though two countries appear to be international allies, they are secretly enemies."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q71",
-                                            "group_range":  "Question 71",
+                                            "group_id":  "test3_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 71)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 71 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t3_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16535,7 +16262,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  72,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  11,
                                             "question":  "What is the main purpose of David Cannon\u0027s letter?",
                                             "options":  {
@@ -16545,14 +16272,16 @@ const TOEIC_DATA = {
                                                             "D":  "To apologize for disappointing Liberty Air\u0027s customers"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_g72_75",
+                                            "group_id":  "test3_p7_g72_75",
                                             "group_range":  "Questions 72 - 75",
-                                            "group_part":  "Part 7 閱讀理解（商業致歉信函）",
-                                            "passages":  {
-                                                             "type":  "letter",
-                                                             "title":  "✈️ 自由航空執行長致全體尊榮客戶公開信 (Liberty Air CEO Letter of Apology)",
-                                                             "content":  "Liberty Air\n450 Main Street\nNew York, NY 10024\n1-800-565-6000\n\nDear Liberty Air customers,\n\n—[1]— I\u0027d like to take this time to say to all our valued customers that we at Liberty Air are deeply sorry and embarrassed for our performance over the Christmas season.\n\nLast week was the worst operational week in Liberty Air\u0027s eleven-year history. —[2]—\n\nThe fact is we let you down. Nothing is more important than regaining your trust. —[3]— All of us here hope you will give us the opportunity to once again welcome you on board and provide you with the positive Liberty Air experience you have come to expect. —[4]—\n\nSincerely,\nDavid Cannon\nChief Executive Officer"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t3_p7_g72_75.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】執行長親自寫信向大眾公開鞠躬致歉：\u0027deeply sorry and embarrassed... we let you down\u0027！",
                                                                 "mentor_analogy":  "航空公司在旺季大亂、旅客怨聲載道，執行長親自發公開信，開頭就誠懇認錯說「我們讓大家失望了！」這種危機處理信件的核心目的只有一個：公開道歉並挽回信任（To apologize for disappointing customers）！",
@@ -16589,7 +16318,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  73,
                                             "type":  "group",
-                                            "range":  "72 ",
+                                            "range":  "72-75",
                                             "page":  11,
                                             "question":  "How long has Liberty Air been in operation?",
                                             "options":  {
@@ -16599,14 +16328,16 @@ const TOEIC_DATA = {
                                                             "D":  "Twenty years"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_g72_75",
+                                            "group_id":  "test3_p7_g72_75",
                                             "group_range":  "Questions 72 - 75",
-                                            "group_part":  "Part 7 閱讀理解（商業致歉信函）",
-                                            "passages":  {
-                                                             "type":  "letter",
-                                                             "title":  "✈️ 自由航空執行長致全體尊榮客戶公開信 (Liberty Air CEO Letter of Apology)",
-                                                             "content":  "Liberty Air\n450 Main Street\nNew York, NY 10024\n1-800-565-6000\n\nDear Liberty Air customers,\n\n—[1]— I\u0027d like to take this time to say to all our valued customers that we at Liberty Air are deeply sorry and embarrassed for our performance over the Christmas season.\n\nLast week was the worst operational week in Liberty Air\u0027s eleven-year history. —[2]—\n\nThe fact is we let you down. Nothing is more important than regaining your trust. —[3]— All of us here hope you will give us the opportunity to once again welcome you on board and provide you with the positive Liberty Air experience you have come to expect. —[4]—\n\nSincerely,\nDavid Cannon\nChief Executive Officer"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t3_p7_g72_75.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】原文寫著：\u0027eleven-year history\u0027（11 年歷史），11 年就是超過十年（Over a decade）！",
                                                                 "mentor_analogy":  "多益超愛玩「數字換句話說」！英文裡 10 年叫 a decade，文章寫自由航空有「11 年歷史（11-year history）」，轉成選項就變成「超過十年（Over a decade）」——看到 decade 馬上反射 10 年就對了！",
@@ -16643,7 +16374,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  74,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  37,
                                             "question":  "What is NOT mentioned in the letter?",
                                             "options":  {
@@ -16653,14 +16384,16 @@ const TOEIC_DATA = {
                                                             "D":  "The promise for better service in the future"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_g72_75",
+                                            "group_id":  "test3_p7_g72_75",
                                             "group_range":  "Questions 72 - 75",
-                                            "group_part":  "Part 7 閱讀理解（商業致歉信函）",
-                                            "passages":  {
-                                                             "type":  "letter",
-                                                             "title":  "✈️ 自由航空執行長致全體尊榮客戶公開信 (Liberty Air CEO Letter of Apology)",
-                                                             "content":  "Liberty Air\n450 Main Street\nNew York, NY 10024\n1-800-565-6000\n\nDear Liberty Air customers,\n\n—[1]— I\u0027d like to take this time to say to all our valued customers that we at Liberty Air are deeply sorry and embarrassed for our performance over the Christmas season.\n\nLast week was the worst operational week in Liberty Air\u0027s eleven-year history. —[2]—\n\nThe fact is we let you down. Nothing is more important than regaining your trust. —[3]— All of us here hope you will give us the opportunity to once again welcome you on board and provide you with the positive Liberty Air experience you have come to expect. —[4]—\n\nSincerely,\nDavid Cannon\nChief Executive Officer"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t3_p7_g72_75.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】執行長只談了道歉、認錯與希望重獲信任，但從頭到尾隻字未提『全額退費保證』！",
                                                                 "mentor_analogy":  "公關道歉信標準三件套：「對不起（道歉）、我們會改進（承諾）、希望下次再選我們（期盼）」，這三樣信裡全都講滿了；唯獨談到真金白銀的「退款保證（money-back guarantee）」隻字未提！",
@@ -16697,7 +16430,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  75,
                                             "type":  "group",
-                                            "range":  "72 ",
+                                            "range":  "72-75",
                                             "page":  11,
                                             "question":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Many of you were either stranded, delayed or had flights canceled following the severe winter storm in the Southwest.\"",
                                             "options":  {
@@ -16707,14 +16440,16 @@ const TOEIC_DATA = {
                                                             "D":  "[4]"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_g72_75",
+                                            "group_id":  "test3_p7_g72_75",
                                             "group_range":  "Questions 72 - 75",
-                                            "group_part":  "Part 7 閱讀理解（商業致歉信函）",
-                                            "passages":  {
-                                                             "type":  "letter",
-                                                             "title":  "✈️ 自由航空執行長致全體尊榮客戶公開信 (Liberty Air CEO Letter of Apology)",
-                                                             "content":  "Liberty Air\n450 Main Street\nNew York, NY 10024\n1-800-565-6000\n\nDear Liberty Air customers,\n\n—[1]— I\u0027d like to take this time to say to all our valued customers that we at Liberty Air are deeply sorry and embarrassed for our performance over the Christmas season.\n\nLast week was the worst operational week in Liberty Air\u0027s eleven-year history. —[2]—\n\nThe fact is we let you down. Nothing is more important than regaining your trust. —[3]— All of us here hope you will give us the opportunity to once again welcome you on board and provide you with the positive Liberty Air experience you have come to expect. —[4]—\n\nSincerely,\nDavid Cannon\nChief Executive Officer"
-                                                         },
+                                            "group_part":  "Part 7 閱讀理解",
+                                            "passages":  [
+                                                             {
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t3_p7_g72_75.jpg"
+                                                             }
+                                                         ],
                                             "explanation":  {
                                                                 "mentor_takeaway":  "💡【秒懂核心】插入句在具體說明旅客『被滯留、班機延誤或被取消』，完美銜接在 [2] 前面的『最糟糕的營運週』！",
                                                                 "mentor_analogy":  "這就像說故事的「總起→細節」節奏！[2] 前面剛說完「上週是我們 11 年歷史中最糟的一週」，讀者心裡正冒出問號「到底發生了什麼慘事？」，這時把這句「西南暴風雪害大家滯留、延誤、停飛」放進 [2]，剛好把慘況交代得一清二楚！",
@@ -16751,7 +16486,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  76,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  38,
                                             "question":  "What important detail did Olivia leave out of her ad?",
                                             "options":  {
@@ -16761,14 +16496,14 @@ const TOEIC_DATA = {
                                                             "D":  "The apartment\u0027s location"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q76",
-                                            "group_range":  "Question 76",
+                                            "group_id":  "test3_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 76)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 76 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t3_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16842,7 +16577,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  77,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  39,
                                             "question":  "Which of the following shares the closest meaning with \"pet-friendly\" in this context?",
                                             "options":  {
@@ -16852,14 +16587,14 @@ const TOEIC_DATA = {
                                                             "D":  "This apartment is completely pet-proof."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q77",
-                                            "group_range":  "Question 77",
+                                            "group_id":  "test3_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 77)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 77 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t3_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16898,7 +16633,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  78,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  39,
                                             "question":  "Which response might satisfactorily answer Steven\u0027s fourth question?",
                                             "options":  {
@@ -16908,14 +16643,14 @@ const TOEIC_DATA = {
                                                             "D":  "\"The furniture is completely indestructible.\""
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q78",
-                                            "group_range":  "Question 78",
+                                            "group_id":  "test3_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 78)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 78 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t3_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -16959,7 +16694,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  79,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  40,
                                             "question":  "If the electric bill equates to NT$1,000 per m onth, the water bill works out to NT$400 per month, and the Internet bill is NT$600 per month, how much would the tenant have to pay each month?",
                                             "options":  {
@@ -16969,14 +16704,14 @@ const TOEIC_DATA = {
                                                             "D":  "NT$22,000"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q79",
-                                            "group_range":  "Question 79",
+                                            "group_id":  "test3_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 79)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 79 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t3_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17010,7 +16745,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  80,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  40,
                                             "question":  "When is Steven available to move in to the apartment?",
                                             "options":  {
@@ -17020,14 +16755,14 @@ const TOEIC_DATA = {
                                                             "D":  "March 10"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q80",
-                                            "group_range":  "Question 80",
+                                            "group_id":  "test3_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 80)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 80 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t3_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17061,7 +16796,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  81,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  41,
                                             "question":  "What is the purpose of this survey?",
                                             "options":  {
@@ -17071,14 +16806,14 @@ const TOEIC_DATA = {
                                                             "D":  "To learn how to improve its notifications, events, and fund-raisers"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q81",
-                                            "group_range":  "Question 81",
+                                            "group_id":  "test3_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 81)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 81 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t3_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17202,7 +16937,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  82,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  41,
                                             "question":  "Why was the second e-mail sent?",
                                             "options":  {
@@ -17212,14 +16947,14 @@ const TOEIC_DATA = {
                                                             "D":  "Because Miranda did not respond to the previous e-mail"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q82",
-                                            "group_range":  "Question 82",
+                                            "group_id":  "test3_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 82)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 82 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t3_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17263,7 +16998,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  83,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  42,
                                             "question":  "About how long was the deadline for the survey extended?",
                                             "options":  {
@@ -17273,14 +17008,14 @@ const TOEIC_DATA = {
                                                             "D":  "Fifteen days"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q83",
-                                            "group_range":  "Question 83",
+                                            "group_id":  "test3_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 83)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 83 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t3_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17314,7 +17049,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  84,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  42,
                                             "question":  "What can be most safely assumed about the survey?",
                                             "options":  {
@@ -17324,14 +17059,14 @@ const TOEIC_DATA = {
                                                             "D":  "It contains both written and multiple choice elements."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q84",
-                                            "group_range":  "Question 84",
+                                            "group_id":  "test3_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 84)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 84 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t3_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17365,7 +17100,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  85,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  43,
                                             "question":  "After it is collected, how will the data from the survey most likely be presented?",
                                             "options":  {
@@ -17375,14 +17110,14 @@ const TOEIC_DATA = {
                                                             "D":  "In pamphlets containing personal quotations"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q85",
-                                            "group_range":  "Question 85",
+                                            "group_id":  "test3_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 85)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 85 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t3_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17426,7 +17161,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  86,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  43,
                                             "question":  "In the advertisement, the phrase \"Act now\" is closest in meaning to",
                                             "options":  {
@@ -17436,14 +17171,14 @@ const TOEIC_DATA = {
                                                             "D":  "read closely"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q86",
-                                            "group_range":  "Question 86",
+                                            "group_id":  "test3_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 86)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 86 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t3_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17497,7 +17232,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  87,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  44,
                                             "question":  "How can customers save money when ordering services?",
                                             "options":  {
@@ -17507,14 +17242,14 @@ const TOEIC_DATA = {
                                                             "D":  "Order the Gold package"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q87",
-                                            "group_range":  "Question 87",
+                                            "group_id":  "test3_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 87)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 87 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t3_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17548,7 +17283,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  88,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  44,
                                             "question":  "What is probably true about Mary\u0027s services from the previous month?",
                                             "options":  {
@@ -17558,14 +17293,14 @@ const TOEIC_DATA = {
                                                             "D":  "She did not have Internet service."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q88",
-                                            "group_range":  "Question 88",
+                                            "group_id":  "test3_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 88)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 88 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t3_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17599,7 +17334,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  89,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  45,
                                             "question":  "Why was Mary charged an extra $5?",
                                             "options":  {
@@ -17609,14 +17344,14 @@ const TOEIC_DATA = {
                                                             "D":  "Because she ordered a movie"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q89",
-                                            "group_range":  "Question 89",
+                                            "group_id":  "test3_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 89)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 89 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t3_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17650,7 +17385,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  90,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  45,
                                             "question":  "What problem does Mary mention in her letter?",
                                             "options":  {
@@ -17660,14 +17395,14 @@ const TOEIC_DATA = {
                                                             "D":  "Her television reception has been really bad."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q90",
-                                            "group_range":  "Question 90",
+                                            "group_id":  "test3_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 90)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 90 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t3_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17706,7 +17441,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  91,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  46,
                                             "question":  "What are the developers trying to achieve?",
                                             "options":  {
@@ -17716,14 +17451,14 @@ const TOEIC_DATA = {
                                                             "D":  "The renting out of the homes they purchased"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q91",
-                                            "group_range":  "Question 91",
+                                            "group_id":  "test3_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 91)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 91 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t3_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17822,7 +17557,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  92,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  46,
                                             "question":  "Which of the following is definitely true about Elsie Macfield?",
                                             "options":  {
@@ -17832,14 +17567,14 @@ const TOEIC_DATA = {
                                                             "D":  "She is the last resident in Mallard."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q92",
-                                            "group_range":  "Question 92",
+                                            "group_id":  "test3_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 92)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 92 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t3_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17873,7 +17608,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  93,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  47,
                                             "question":  "What is definitely known about Arron Brawn?",
                                             "options":  {
@@ -17883,14 +17618,14 @@ const TOEIC_DATA = {
                                                             "D":  "He is not the first representative to contact Elsie."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q93",
-                                            "group_range":  "Question 93",
+                                            "group_id":  "test3_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 93)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 93 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t3_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17922,7 +17657,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  94,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  47,
                                             "question":  "When did Arron Brawn send his letter?",
                                             "options":  {
@@ -17932,14 +17667,14 @@ const TOEIC_DATA = {
                                                             "D":  "September 28, 2017"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q94",
-                                            "group_range":  "Question 94",
+                                            "group_id":  "test3_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 94)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 94 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t3_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -17973,7 +17708,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  95,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  48,
                                             "question":  "At the time of Elsie Macfield\u0027s letter, which task should have been underway?",
                                             "options":  {
@@ -17983,14 +17718,14 @@ const TOEIC_DATA = {
                                                             "D":  "Demolition"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q95",
-                                            "group_range":  "Question 95",
+                                            "group_id":  "test3_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 95)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 95 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t3_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -18024,7 +17759,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  96,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  48,
                                             "question":  "Why does Barry want to learn about ad rates for the Mountain View Post?",
                                             "options":  {
@@ -18034,14 +17769,14 @@ const TOEIC_DATA = {
                                                             "D":  "His company is opening a branch in Mountain View."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q96",
-                                            "group_range":  "Question 96",
+                                            "group_id":  "test3_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 96)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 96 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t3_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -18115,7 +17850,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  97,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  49,
                                             "question":  "In addition to advertising rates, what is Barry interested in?",
                                             "options":  {
@@ -18125,14 +17860,14 @@ const TOEIC_DATA = {
                                                             "D":  "Whether the Mountain View Post is interested in printing services"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test3_p7_q97",
-                                            "group_range":  "Question 97",
+                                            "group_id":  "test3_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 97)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 97 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t3_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -18164,7 +17899,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  98,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  49,
                                             "question":  "How much would Barry have to pay for his preferred number of weeks?",
                                             "options":  {
@@ -18174,14 +17909,14 @@ const TOEIC_DATA = {
                                                             "D":  "$15.95"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test3_p7_q98",
-                                            "group_range":  "Question 98",
+                                            "group_id":  "test3_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 98)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 98 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t3_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -18215,7 +17950,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  99,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  50,
                                             "question":  "What is something Barry asks for in his e-mail that Paula does NOT mention in her response?",
                                             "options":  {
@@ -18225,14 +17960,14 @@ const TOEIC_DATA = {
                                                             "D":  "A telephone call"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test3_p7_q99",
-                                            "group_range":  "Question 99",
+                                            "group_id":  "test3_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 99)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 99 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t3_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -18264,7 +17999,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  100,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  50,
                                             "question":  "What will Paula talk about during her follow-up telephone call?",
                                             "options":  {
@@ -18274,14 +18009,14 @@ const TOEIC_DATA = {
                                                             "D":  "The cost of expanding to Mountain View"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test3_p7_q100",
-                                            "group_range":  "Question 100",
+                                            "group_id":  "test3_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 100)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 100 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t3_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -20815,7 +20550,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  47,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "47-48",
                                             "page":  24,
                                             "question":  "What is the reason for the recall?",
                                             "options":  {
@@ -20825,14 +20560,14 @@ const TOEIC_DATA = {
                                                             "D":  "They want to upgrade the products."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q47",
-                                            "group_range":  "Question 47",
+                                            "group_id":  "test4_p7_g47_48",
+                                            "group_range":  "Questions 47 - 48",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 47)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 47 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 47 - 48)",
+                                                                 "src":  "./passage_images/t4_p7_g47_48.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -20881,7 +20616,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  48,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "47-48",
                                             "page":  24,
                                             "question":  "What does Jesse V. mean when he writes, \"Let me make sure I get it\"?",
                                             "options":  {
@@ -20891,14 +20626,14 @@ const TOEIC_DATA = {
                                                             "D":  "He wants to order a new product from the company."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q48",
-                                            "group_range":  "Question 48",
+                                            "group_id":  "test4_p7_g47_48",
+                                            "group_range":  "Questions 47 - 48",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 48)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 48 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 47 - 48)",
+                                                                 "src":  "./passage_images/t4_p7_g47_48.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -20932,7 +20667,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  49,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "49-50",
                                             "page":  25,
                                             "question":  "What do we know about Edgar Newbower?",
                                             "options":  {
@@ -20942,14 +20677,14 @@ const TOEIC_DATA = {
                                                             "D":  "He works in either the tech industry or a related field."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q49",
-                                            "group_range":  "Question 49",
+                                            "group_id":  "test4_p7_g49_50",
+                                            "group_range":  "Questions 49 - 50",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 49)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 49 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 49 - 50)",
+                                                                 "src":  "./passage_images/t4_p7_g49_50.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21008,7 +20743,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  50,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "49-50",
                                             "page":  25,
                                             "question":  "Based on his reimburs ement claims above, how could Edgar Newbower\u0027s company most effectively cut costs in the future?",
                                             "options":  {
@@ -21018,14 +20753,14 @@ const TOEIC_DATA = {
                                                             "D":  "Have him use his own vehicle to meet clients at the airport"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test4_p7_q50",
-                                            "group_range":  "Question 50",
+                                            "group_id":  "test4_p7_g49_50",
+                                            "group_range":  "Questions 49 - 50",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 50)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 50 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 49 - 50)",
+                                                                 "src":  "./passage_images/t4_p7_g49_50.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21059,7 +20794,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  51,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "51-52",
                                             "page":  26,
                                             "question":  "What kind of activity might this workshop most l ikely involve?",
                                             "options":  {
@@ -21069,14 +20804,14 @@ const TOEIC_DATA = {
                                                             "D":  "Painting"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test4_p7_q51",
-                                            "group_range":  "Question 51",
+                                            "group_id":  "test4_p7_g51_52",
+                                            "group_range":  "Questions 51 - 52",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 51)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 51 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 51 - 52)",
+                                                                 "src":  "./passage_images/t4_p7_g51_52.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21140,7 +20875,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  52,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "51-52",
                                             "page":  26,
                                             "question":  "Who is known as the father of method acting?",
                                             "options":  {
@@ -21150,14 +20885,14 @@ const TOEIC_DATA = {
                                                             "D":  "Robert De Niro"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test4_p7_q52",
-                                            "group_range":  "Question 52",
+                                            "group_id":  "test4_p7_g51_52",
+                                            "group_range":  "Questions 51 - 52",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 52)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 52 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 51 - 52)",
+                                                                 "src":  "./passage_images/t4_p7_g51_52.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21191,7 +20926,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  53,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "53-54",
                                             "page":  27,
                                             "question":  "According to the passage, how does a pyramid scheme acquire most of its profits?",
                                             "options":  {
@@ -21201,14 +20936,14 @@ const TOEIC_DATA = {
                                                             "D":  "By recruiting members"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q53",
-                                            "group_range":  "Question 53",
+                                            "group_id":  "test4_p7_g53_54",
+                                            "group_range":  "Questions 53 - 54",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 53)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 53 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 53 - 54)",
+                                                                 "src":  "./passage_images/t4_p7_g53_54.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21267,7 +21002,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  54,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "53-54",
                                             "page":  27,
                                             "question":  "Why is it impossible for every member of a pyramid scheme to make their money back by enlisting new members?",
                                             "options":  {
@@ -21277,14 +21012,14 @@ const TOEIC_DATA = {
                                                             "D":  "There aren\u0027t enough people on Earth for this to be done many times."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q54",
-                                            "group_range":  "Question 54",
+                                            "group_id":  "test4_p7_g53_54",
+                                            "group_range":  "Questions 53 - 54",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 54)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 54 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 53 - 54)",
+                                                                 "src":  "./passage_images/t4_p7_g53_54.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21328,7 +21063,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  55,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  28,
                                             "question":  "Who was Dale Carnegie?",
                                             "options":  {
@@ -21338,14 +21073,14 @@ const TOEIC_DATA = {
                                                             "D":  "The author of a best-selling self-help book"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q55",
-                                            "group_range":  "Question 55",
+                                            "group_id":  "test4_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 55)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 55 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t4_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21399,7 +21134,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  56,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  28,
                                             "question":  "What is something Carnegie asserts is crucial to better social relations?",
                                             "options":  {
@@ -21409,14 +21144,14 @@ const TOEIC_DATA = {
                                                             "D":  "Speaking domineeringly"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q56",
-                                            "group_range":  "Question 56",
+                                            "group_id":  "test4_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 56)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 56 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t4_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21460,7 +21195,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  57,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "55-57",
                                             "page":  29,
                                             "question":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"By talking about something the other person finds interesting, the other person will find you interesting by extension.\"",
                                             "options":  {
@@ -21470,14 +21205,14 @@ const TOEIC_DATA = {
                                                             "D":  "[4]"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q57",
-                                            "group_range":  "Question 57",
+                                            "group_id":  "test4_p7_g55_57",
+                                            "group_range":  "Questions 55 - 57",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 57)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 57 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 55 - 57)",
+                                                                 "src":  "./passage_images/t4_p7_g55_57.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21511,7 +21246,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  58,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  29,
                                             "question":  "What service is NOT provided by HostBoard?",
                                             "options":  {
@@ -21521,14 +21256,14 @@ const TOEIC_DATA = {
                                                             "D":  "Domain monetization"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q58",
-                                            "group_range":  "Question 58",
+                                            "group_id":  "test4_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 58)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 58 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t4_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21582,7 +21317,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  59,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  30,
                                             "question":  "What will happen a week before July 30?",
                                             "options":  {
@@ -21592,14 +21327,14 @@ const TOEIC_DATA = {
                                                             "D":  "Registration of Tim Jarecki\u0027s Web sites will be renewed."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q59",
-                                            "group_range":  "Question 59",
+                                            "group_id":  "test4_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 59)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 59 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t4_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21633,7 +21368,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  60,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "58-60",
                                             "page":  30,
                                             "question":  "Who can be contacted at the phone number provided?",
                                             "options":  {
@@ -21643,14 +21378,14 @@ const TOEIC_DATA = {
                                                             "D":  "HostBoard\u0027s management"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q60",
-                                            "group_range":  "Question 60",
+                                            "group_id":  "test4_p7_g58_60",
+                                            "group_range":  "Questions 58 - 60",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 60)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 60 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 58 - 60)",
+                                                                 "src":  "./passage_images/t4_p7_g58_60.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21682,7 +21417,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  61,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  31,
                                             "question":  "In which field are the speakers employed?",
                                             "options":  {
@@ -21692,14 +21427,14 @@ const TOEIC_DATA = {
                                                             "D":  "Information technology"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q61",
-                                            "group_range":  "Question 61",
+                                            "group_id":  "test4_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 61)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 61 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t4_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21753,7 +21488,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  62,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  31,
                                             "question":  "What is NOT a change put forth by the city?",
                                             "options":  {
@@ -21763,14 +21498,14 @@ const TOEIC_DATA = {
                                                             "D":  "Cart collection time"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test4_p7_q62",
-                                            "group_range":  "Question 62",
+                                            "group_id":  "test4_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 62)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 62 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t4_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21804,7 +21539,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  63,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  32,
                                             "question":  "What does Hamid imply when he writes, \"Hopefully they don\u0027t burn down the whole city\"?",
                                             "options":  {
@@ -21814,14 +21549,14 @@ const TOEIC_DATA = {
                                                             "D":  "The new employees have little to no experience."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q63",
-                                            "group_range":  "Question 63",
+                                            "group_id":  "test4_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 63)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 63 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t4_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21855,7 +21590,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  64,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "61-64",
                                             "page":  32,
                                             "question":  "Where must carts be located under the new guidelin es?",
                                             "options":  {
@@ -21865,14 +21600,14 @@ const TOEIC_DATA = {
                                                             "D":  "Two meters from other objects"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q64",
-                                            "group_range":  "Question 64",
+                                            "group_id":  "test4_p7_g61_64",
+                                            "group_range":  "Questions 61 - 64",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 64)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 64 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 61 - 64)",
+                                                                 "src":  "./passage_images/t4_p7_g61_64.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21906,7 +21641,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  65,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  33,
                                             "question":  "What is known about Frank\u0027s company?",
                                             "options":  {
@@ -21916,14 +21651,14 @@ const TOEIC_DATA = {
                                                             "D":  "They purchase items from Harriet\u0027s company."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test4_p7_q65",
-                                            "group_range":  "Question 65",
+                                            "group_id":  "test4_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 65)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 65 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t4_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -21977,7 +21712,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  66,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  33,
                                             "question":  "What can be inferred to have happened?",
                                             "options":  {
@@ -21987,14 +21722,14 @@ const TOEIC_DATA = {
                                                             "D":  "Frank\u0027s company is now purchasing from a different supplier."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q66",
-                                            "group_range":  "Question 66",
+                                            "group_id":  "test4_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 66)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 66 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t4_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22028,7 +21763,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  67,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "65-67",
                                             "page":  34,
                                             "question":  "What is going to happen at the end of the next quarter?",
                                             "options":  {
@@ -22038,14 +21773,14 @@ const TOEIC_DATA = {
                                                             "D":  "Harriet\u0027s company will stop purchasing dental floss from Frank\u0027s company."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q67",
-                                            "group_range":  "Question 67",
+                                            "group_id":  "test4_p7_g65_67",
+                                            "group_range":  "Questions 65 - 67",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 67)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 67 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 65 - 67)",
+                                                                 "src":  "./passage_images/t4_p7_g65_67.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22079,7 +21814,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  68,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  34,
                                             "question":  "What does the reviewer imply about this movie?",
                                             "options":  {
@@ -22089,14 +21824,14 @@ const TOEIC_DATA = {
                                                             "D":  "It is so bad that it is enjoyable."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q68",
-                                            "group_range":  "Question 68",
+                                            "group_id":  "test4_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 68)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 68 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t4_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22165,7 +21900,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  69,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  35,
                                             "question":  "What happens to the main character in the movie?",
                                             "options":  {
@@ -22175,14 +21910,14 @@ const TOEIC_DATA = {
                                                             "D":  "She has a relationship outside of her marriage."
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test4_p7_q69",
-                                            "group_range":  "Question 69",
+                                            "group_id":  "test4_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 69)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 69 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t4_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22216,7 +21951,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  70,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  35,
                                             "question":  "What best describes the reviewer\u0027s opinion of the plot of this movie?",
                                             "options":  {
@@ -22226,14 +21961,14 @@ const TOEIC_DATA = {
                                                             "D":  "Disrespectful"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q70",
-                                            "group_range":  "Question 70",
+                                            "group_id":  "test4_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 70)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 70 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t4_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22277,7 +22012,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  71,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "68-71",
                                             "page":  36,
                                             "question":  "Why does the reviewer think Victoria Rule\u0027s situation is sad?",
                                             "options":  {
@@ -22287,14 +22022,14 @@ const TOEIC_DATA = {
                                                             "D":  "She continues to play similar characters."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q71",
-                                            "group_range":  "Question 71",
+                                            "group_id":  "test4_p7_g68_71",
+                                            "group_range":  "Questions 68 - 71",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 71)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 71 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 68 - 71)",
+                                                                 "src":  "./passage_images/t4_p7_g68_71.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22326,7 +22061,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  72,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  36,
                                             "question":  "When was De Beers founded?",
                                             "options":  {
@@ -22336,14 +22071,14 @@ const TOEIC_DATA = {
                                                             "D":  "1947"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q72",
-                                            "group_range":  "Question 72",
+                                            "group_id":  "test4_p7_g72_75",
+                                            "group_range":  "Questions 72 - 75",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 72)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 72 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t4_p7_g72_75.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22407,7 +22142,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  73,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  37,
                                             "question":  "According to the passage, what did De Beers most strongly associate diamonds with?",
                                             "options":  {
@@ -22417,14 +22152,14 @@ const TOEIC_DATA = {
                                                             "D":  "Ruthlessness and power"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q73",
-                                            "group_range":  "Question 73",
+                                            "group_id":  "test4_p7_g72_75",
+                                            "group_range":  "Questions 72 - 75",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 73)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 73 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t4_p7_g72_75.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22463,7 +22198,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  74,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  37,
                                             "question":  "How did De Beers manipulate the diamond market?",
                                             "options":  {
@@ -22473,14 +22208,14 @@ const TOEIC_DATA = {
                                                             "D":  "By saturating the market with diamonds"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q74",
-                                            "group_range":  "Question 74",
+                                            "group_id":  "test4_p7_g72_75",
+                                            "group_range":  "Questions 72 - 75",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 74)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 74 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t4_p7_g72_75.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22524,7 +22259,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  75,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "72-75",
                                             "page":  38,
                                             "question":  "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"However, De Beers was actually owned and managed by mining magnate and ardent imperialist Cecil Rhodes.\"",
                                             "options":  {
@@ -22534,14 +22269,14 @@ const TOEIC_DATA = {
                                                             "D":  "[4]"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q75",
-                                            "group_range":  "Question 75",
+                                            "group_id":  "test4_p7_g72_75",
+                                            "group_range":  "Questions 72 - 75",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 75)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 75 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 72 - 75)",
+                                                                 "src":  "./passage_images/t4_p7_g72_75.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22575,7 +22310,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  76,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  38,
                                             "question":  "What does Michelle believe the listed apartment\u0027 s actual price would be?",
                                             "options":  {
@@ -22585,14 +22320,14 @@ const TOEIC_DATA = {
                                                             "D":  "NT$80,000"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q76",
-                                            "group_range":  "Question 76",
+                                            "group_id":  "test4_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 76)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 76 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t4_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22681,7 +22416,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  77,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  39,
                                             "question":  "What was the first detail cited as suspicious by Michelle Lin?",
                                             "options":  {
@@ -22691,14 +22426,14 @@ const TOEIC_DATA = {
                                                             "D":  "Sue\u0027s continued repetition that she is American"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q77",
-                                            "group_range":  "Question 77",
+                                            "group_id":  "test4_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 77)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 77 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t4_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22732,7 +22467,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  78,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  39,
                                             "question":  "What seems to be Sue Doenim\u0027s scheme?",
                                             "options":  {
@@ -22742,14 +22477,14 @@ const TOEIC_DATA = {
                                                             "D":  "Tricking people into sending her money for nothing"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q78",
-                                            "group_range":  "Question 78",
+                                            "group_id":  "test4_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 78)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 78 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t4_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22788,7 +22523,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  79,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  40,
                                             "question":  "Where did Michelle Lin first learn about Sue Doenim\u0027s apartment posting?",
                                             "options":  {
@@ -22798,14 +22533,14 @@ const TOEIC_DATA = {
                                                             "D":  "On an apartment rental Web site"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q79",
-                                            "group_range":  "Question 79",
+                                            "group_id":  "test4_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 79)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 79 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t4_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22839,7 +22574,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  80,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "76-80",
                                             "page":  40,
                                             "question":  "Who did Michelle contact before responding to Sue Doenim?",
                                             "options":  {
@@ -22849,14 +22584,14 @@ const TOEIC_DATA = {
                                                             "D":  "Her current landlord"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q80",
-                                            "group_range":  "Question 80",
+                                            "group_id":  "test4_p7_g76_80",
+                                            "group_range":  "Questions 76 - 80",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 80)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 80 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 76 - 80)",
+                                                                 "src":  "./passage_images/t4_p7_g76_80.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22890,7 +22625,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  81,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  41,
                                             "question":  "When can it be assumed that Martin met the couple?",
                                             "options":  {
@@ -22900,14 +22635,14 @@ const TOEIC_DATA = {
                                                             "D":  "May 23"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q81",
-                                            "group_range":  "Question 81",
+                                            "group_id":  "test4_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 81)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 81 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t4_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -22951,7 +22686,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  82,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  41,
                                             "question":  "Why did Glen lose his wedding ring?",
                                             "options":  {
@@ -22961,14 +22696,14 @@ const TOEIC_DATA = {
                                                             "D":  "He lost it while practicing a martial art."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q82",
-                                            "group_range":  "Question 82",
+                                            "group_id":  "test4_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 82)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 82 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t4_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23000,7 +22735,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  83,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  42,
                                             "question":  "How does Martin know Chris?",
                                             "options":  {
@@ -23010,14 +22745,14 @@ const TOEIC_DATA = {
                                                             "D":  "They\u0027re business partners."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q83",
-                                            "group_range":  "Question 83",
+                                            "group_id":  "test4_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 83)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 83 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t4_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23051,7 +22786,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  84,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  42,
                                             "question":  "Which of the following best describes the tone of Martin\u0027s e-mail?",
                                             "options":  {
@@ -23061,14 +22796,14 @@ const TOEIC_DATA = {
                                                             "D":  "Respectful and somber"
                                                         },
                                             "answer":  "A",
-                                            "group_id":  "test4_p7_q84",
-                                            "group_range":  "Question 84",
+                                            "group_id":  "test4_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 84)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 84 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t4_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23102,7 +22837,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  85,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "81-85",
                                             "page":  43,
                                             "question":  "What information in Chris\u0027s post was confirmed by Martin?",
                                             "options":  {
@@ -23112,14 +22847,14 @@ const TOEIC_DATA = {
                                                             "D":  "The size of the owner of the ring"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q85",
-                                            "group_range":  "Question 85",
+                                            "group_id":  "test4_p7_g81_85",
+                                            "group_range":  "Questions 81 - 85",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 85)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 85 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 81 - 85)",
+                                                                 "src":  "./passage_images/t4_p7_g81_85.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23153,7 +22888,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  86,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  43,
                                             "question":  "In the advertisement, the word \"demo\" in paragraph 1 is closest in meaning to",
                                             "options":  {
@@ -23163,14 +22898,14 @@ const TOEIC_DATA = {
                                                             "D":  "only"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q86",
-                                            "group_range":  "Question 86",
+                                            "group_id":  "test4_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 86)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 86 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t4_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23234,7 +22969,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  87,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  44,
                                             "question":  "What are Shipley Landscaping customers advised to do?",
                                             "options":  {
@@ -23244,14 +22979,14 @@ const TOEIC_DATA = {
                                                             "D":  "Check out their work first"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q87",
-                                            "group_range":  "Question 87",
+                                            "group_id":  "test4_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 87)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 87 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t4_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23285,7 +23020,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  88,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  44,
                                             "question":  "What do we know from estimate #1574?",
                                             "options":  {
@@ -23295,14 +23030,14 @@ const TOEIC_DATA = {
                                                             "D":  "Janice mentioned the ad."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q88",
-                                            "group_range":  "Question 88",
+                                            "group_id":  "test4_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 88)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 88 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t4_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23336,7 +23071,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  89,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  45,
                                             "question":  "What renovation was Janice willing to do without?",
                                             "options":  {
@@ -23346,14 +23081,14 @@ const TOEIC_DATA = {
                                                             "D":  "The white picket fence"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q89",
-                                            "group_range":  "Question 89",
+                                            "group_id":  "test4_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 89)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 89 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t4_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23387,7 +23122,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  90,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "86-90",
                                             "page":  45,
                                             "question":  "What really surprised Janice about the estimate?",
                                             "options":  {
@@ -23397,14 +23132,14 @@ const TOEIC_DATA = {
                                                             "D":  "How few people will be needed"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q90",
-                                            "group_range":  "Question 90",
+                                            "group_id":  "test4_p7_g86_90",
+                                            "group_range":  "Questions 86 - 90",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 90)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 90 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 86 - 90)",
+                                                                 "src":  "./passage_images/t4_p7_g86_90.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23438,7 +23173,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  91,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  46,
                                             "question":  "Who might this product be aimed at?",
                                             "options":  {
@@ -23448,14 +23183,14 @@ const TOEIC_DATA = {
                                                             "D":  "A jewelry designer facing challenging conditions"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q91",
-                                            "group_range":  "Question 91",
+                                            "group_id":  "test4_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 91)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 91 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t4_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23524,7 +23259,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  92,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  46,
                                             "question":  "Why is an extra item included in the order?",
                                             "options":  {
@@ -23534,14 +23269,14 @@ const TOEIC_DATA = {
                                                             "D":  "The company didn\u0027t have exactly what the customer wanted."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q92",
-                                            "group_range":  "Question 92",
+                                            "group_id":  "test4_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 92)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 92 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t4_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23573,7 +23308,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  93,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  47,
                                             "question":  "What do we know about Wilma?",
                                             "options":  {
@@ -23583,14 +23318,14 @@ const TOEIC_DATA = {
                                                             "D":  "Her message was ignored by Fighting Spirit."
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q93",
-                                            "group_range":  "Question 93",
+                                            "group_id":  "test4_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 93)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 93 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t4_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23624,7 +23359,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  94,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  47,
                                             "question":  "What is Wilma\u0027s first complaint?",
                                             "options":  {
@@ -23634,14 +23369,14 @@ const TOEIC_DATA = {
                                                             "D":  "She did not receive an item that she wanted."
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q94",
-                                            "group_range":  "Question 94",
+                                            "group_id":  "test4_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 94)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 94 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t4_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23675,7 +23410,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  95,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "91-95",
                                             "page":  48,
                                             "question":  "Which of Wilma\u0027s demands was NOT met by Keith?",
                                             "options":  {
@@ -23685,14 +23420,14 @@ const TOEIC_DATA = {
                                                             "D":  "Expedited shipping"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q95",
-                                            "group_range":  "Question 95",
+                                            "group_id":  "test4_p7_g91_95",
+                                            "group_range":  "Questions 91 - 95",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 95)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 95 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 91 - 95)",
+                                                                 "src":  "./passage_images/t4_p7_g91_95.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23726,7 +23461,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  96,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  48,
                                             "question":  "What is the purpose of Wilson\u0027s e-mail?",
                                             "options":  {
@@ -23736,14 +23471,14 @@ const TOEIC_DATA = {
                                                             "D":  "To give his input on the statistics he\u0027s providing"
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q96",
-                                            "group_range":  "Question 96",
+                                            "group_id":  "test4_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 96)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 96 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t4_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23822,7 +23557,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  97,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  49,
                                             "question":  "What year does Wilson reference in his e-mail?",
                                             "options":  {
@@ -23832,14 +23567,14 @@ const TOEIC_DATA = {
                                                             "D":  "2017"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q97",
-                                            "group_range":  "Question 97",
+                                            "group_id":  "test4_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 97)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 97 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t4_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23871,7 +23606,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  98,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  49,
                                             "question":  "Which prod uct would Eric most want to keep?",
                                             "options":  {
@@ -23881,14 +23616,14 @@ const TOEIC_DATA = {
                                                             "D":  "Model B16"
                                                         },
                                             "answer":  "B",
-                                            "group_id":  "test4_p7_q98",
-                                            "group_range":  "Question 98",
+                                            "group_id":  "test4_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 98)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 98 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t4_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23922,7 +23657,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  99,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  50,
                                             "question":  "What is Eric Johnson\u0027s most likely position in the company?",
                                             "options":  {
@@ -23932,14 +23667,14 @@ const TOEIC_DATA = {
                                                             "D":  "Marketing director"
                                                         },
                                             "answer":  "C",
-                                            "group_id":  "test4_p7_q99",
-                                            "group_range":  "Question 99",
+                                            "group_id":  "test4_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 99)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 99 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t4_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {
@@ -23971,7 +23706,7 @@ const TOEIC_DATA = {
                                         {
                                             "id":  100,
                                             "type":  "group",
-                                            "range":  "",
+                                            "range":  "96-100",
                                             "page":  50,
                                             "question":  "Why are the two people most lik ely discussing this information?",
                                             "options":  {
@@ -23981,14 +23716,14 @@ const TOEIC_DATA = {
                                                             "D":  "Someone is interested in buying the company."
                                                         },
                                             "answer":  "D",
-                                            "group_id":  "test4_p7_q100",
-                                            "group_range":  "Question 100",
+                                            "group_id":  "test4_p7_g96_100",
+                                            "group_range":  "Questions 96 - 100",
                                             "group_part":  "Part 7 閱讀理解",
                                             "passages":  [
                                                              {
-                                                                 "type":  "article",
-                                                                 "title":  "📖 Part 7 官方閱測試題篇章 (Question 100)",
-                                                                 "content":  "（請參閱試卷對應文章並選出第 100 題最適當之答案選項）"
+                                                                 "type":  "image",
+                                                                 "title":  "📖 Part 7 官方試題文章 (Questions 96 - 100)",
+                                                                 "src":  "./passage_images/t4_p7_g96_100.jpg"
                                                              }
                                                          ],
                                             "explanation":  {

@@ -2512,3 +2512,76 @@ body {
   color: #94a3b8;
 }
 
+/* Part 7 官方試題文章圖片區塊與點擊放大 Lightbox */
+.passage-image-wrap {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.passage-image-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  cursor: zoom-in;
+}
+
+.passage-image-hint {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: #475569;
+  user-select: none;
+}
+
+.passage-lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(2, 6, 23, 0.92);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 16px;
+  backdrop-filter: blur(4px);
+}
+
+.passage-lightbox-overlay.open {
+  display: flex;
+}
+
+.passage-lightbox-close {
+  align-self: flex-end;
+  background: rgba(255, 255, 255, 0.14);
+  color: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.passage-lightbox-scroll {
+  width: 100%;
+  max-width: 960px;
+  max-height: calc(100vh - 76px);
+  overflow: auto;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.passage-lightbox-img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+

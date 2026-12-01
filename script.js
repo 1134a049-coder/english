@@ -171,6 +171,33 @@
   const toast = document.getElementById('toast');
 
   // Initialize
+  window.__openPassageLightbox = function (src, alt) {
+    let overlay = document.getElementById('passageLightboxOverlay');
+    if (!overlay) {
+      overlay = document.createElement('div');
+      overlay.id = 'passageLightboxOverlay';
+      overlay.className = 'passage-lightbox-overlay';
+      overlay.innerHTML = `
+        <button type="button" class="passage-lightbox-close" aria-label="關閉放大檢視">✕ 關閉</button>
+        <div class="passage-lightbox-scroll">
+          <img class="passage-lightbox-img" id="passageLightboxImg" src="" alt="" />
+        </div>
+      `;
+      overlay.addEventListener('click', (e) => {
+        if (e.target === overlay || e.target.classList.contains('passage-lightbox-close')) {
+          overlay.classList.remove('open');
+        }
+      });
+      document.body.appendChild(overlay);
+    }
+    const imgEl = document.getElementById('passageLightboxImg');
+    if (imgEl) {
+      imgEl.src = src;
+      imgEl.alt = alt || '';
+    }
+    overlay.classList.add('open');
+  };
+
   function init() {
     try {
       const savedTest = localStorage.getItem(STORAGE_CURRENT_TEST_KEY);
@@ -804,6 +831,13 @@
             ${p.requirement ? `<div style="font-size:13px;color:#f59e0b;margin-bottom:6px;">⚠️ <strong>起訂限制：</strong>${escapeHtml(p.requirement)}</div>` : ''}
             ${p.special_details ? `<div style="font-size:13px;color:#60a5fa;margin-bottom:6px;">📝 <strong>特殊備註：</strong>${escapeHtml(p.special_details)}</div>` : ''}
             ${p.note ? `<div style="font-size:12px;color:#ef4444;margin-top:8px;">📌 <strong>取消政策：</strong>${escapeHtml(p.note)}</div>` : ''}
+          </div>
+        `;
+      } else if (p.type === 'image' && p.src) {
+        passageHtml += `
+          <div class="passage-image-wrap">
+            <img class="passage-image-img" src="${escapeHtml(p.src)}" alt="${escapeHtml(p.title || 'Part 7 試題文章')}" loading="eager" onclick="window.__openPassageLightbox && window.__openPassageLightbox(this.src, this.alt)" />
+            <div class="passage-image-hint">🔍 點擊文章圖片可全螢幕放大閱讀</div>
           </div>
         `;
       } else {
