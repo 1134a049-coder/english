@@ -1394,16 +1394,38 @@
     if (analogy || trapAnalysis['A'] || trapAnalysis['B']) {
       let trapsHtml = '';
       const optionKeys = ['A', 'B', 'C', 'D'];
+      const optionsZh = exp.options_zh || {};
+      const questionZh = exp.question_zh || translation || '';
+
+      let optionsTransHtml = '';
+      optionKeys.forEach(optKey => {
+        const optVal = (q.options && q.options[optKey]) ? q.options[optKey] : '';
+        const optZh = optionsZh[optKey] || '';
+        const isOptCorrect = (optKey === q.answer);
+        if (optVal || optZh) {
+          optionsTransHtml += `
+            <div class="trans-opt-item ${isOptCorrect ? 'trans-opt-correct' : ''}">
+              <span class="trans-opt-badge ${isOptCorrect ? 'correct' : ''}">(${optKey})</span>
+              <div class="trans-opt-texts">
+                ${optVal ? `<span class="trans-opt-en">${escapeHtml(optVal)}</span>` : ''}
+                ${optZh ? `<span class="trans-opt-zh">${escapeHtml(optZh)}</span>` : ''}
+              </div>
+            </div>
+          `;
+        }
+      });
+
       optionKeys.forEach(optKey => {
         const itemText = trapAnalysis[optKey];
         if (!itemText) return;
         const isOptCorrect = (optKey === q.answer);
         const optVal = (q.options && q.options[optKey]) ? q.options[optKey] : '';
+        const optZh = optionsZh[optKey] ? `（${optionsZh[optKey]}）` : '';
         trapsHtml += `
           <div class="trap-item ${isOptCorrect ? 'trap-item-correct' : 'trap-item-wrong'}">
             <div class="trap-item-header">
               <span class="trap-opt-badge ${isOptCorrect ? 'correct' : 'wrong'}">選項 (${optKey})</span>
-              ${optVal ? `<span class="trap-opt-text">${escapeHtml(optVal)}</span>` : ''}
+              ${optVal ? `<span class="trap-opt-text">${escapeHtml(optVal)}<span class="trap-opt-zh">${escapeHtml(optZh)}</span></span>` : ''}
             </div>
             <div class="trap-item-body">${escapeHtml(itemText)}</div>
           </div>
@@ -1414,6 +1436,14 @@
         <div class="mentor-question-box">
           <div class="mentor-question-title">📝 原題內容對照（Question ${escapeHtml(String(q.id || ''))}）</div>
           <div class="mentor-question-content">${escapeHtml(q.question)}</div>
+        </div>
+      ` : '';
+
+      const qaTransBlockHtml = (questionZh || optionsTransHtml) ? `
+        <div class="mentor-qa-trans-box">
+          <div class="mentor-qa-trans-title">🌐 題目與選項中文翻譯</div>
+          ${questionZh ? `<div class="mentor-q-zh">${escapeHtml(questionZh)}</div>` : ''}
+          ${optionsTransHtml ? `<div class="mentor-opts-zh-grid">${optionsTransHtml}</div>` : ''}
         </div>
       ` : '';
 
@@ -1437,15 +1467,13 @@
 
       return `
         <div class="mentor-pedagogy-card">
-          <!-- 0. 原題內容對照區塊 -->
+          <!-- 1. 原題內容對照區塊 -->
           ${questionBlockHtml}
 
-          <!-- 1. 秒懂核心 -->
-          <div class="takeaway-box">
-            <div class="takeaway-text">${escapeHtml(takeaway)}</div>
-          </div>
+          <!-- 2. 題目與選項中文翻譯區塊 -->
+          ${qaTransBlockHtml}
 
-          <!-- 2. 導師生活化譬喻 -->
+          <!-- 3. 導師生活化譬喻 -->
           ${analogy ? `
             <div class="analogy-box">
               <div class="analogy-title">🎯 導師生動譬喻（為什麼選它？）</div>
@@ -1453,15 +1481,15 @@
             </div>
           ` : ''}
 
-          <!-- 3. 前後文情境流暢翻譯 -->
-          ${translation ? `
+          <!-- 4. 前後文情境流暢翻譯 -->
+          ${translation && translation !== questionZh ? `
             <div class="translation-box">
               <div class="translation-title">📖 前後文情境流暢翻譯</div>
               <div class="translation-content">${escapeHtml(translation)}</div>
             </div>
           ` : ''}
 
-          <!-- 4. 原文關鍵線索定位 -->
+          <!-- 5. 原文關鍵線索定位 -->
           ${evidence ? `
             <div class="evidence-box">
               <div class="evidence-title">🎯【原文破題關鍵線索】</div>
@@ -1469,7 +1497,7 @@
             </div>
           ` : ''}
 
-          <!-- 5. 避坑防雷指南 -->
+          <!-- 6. 避坑防雷指南 -->
           ${trapsHtml ? `
             <div class="traps-container">
               <div class="traps-title">🚨 避坑防雷指南（選項為何錯誤？）</div>
@@ -1477,7 +1505,7 @@
             </div>
           ` : ''}
 
-          <!-- 6. 職場高頻詞彙 -->
+          <!-- 7. 職場高頻詞彙 -->
           ${vocabHtml}
         </div>
       `;
