@@ -599,19 +599,65 @@
     }
   }
 
-  // 平滑滾動與高亮當前子題卡片（不重繪頁面）
+  // 切換當前顯示的子題卡片與上下標籤高亮（不重繪文章區，零閃爍）
   function updateReadingGroupSubQActive(currentQ) {
-    if (!readingGroupStage) return;
+    if (!readingGroupStage || !currentQ) return;
     const cards = readingGroupStage.querySelectorAll('.subquestion-card');
     cards.forEach(card => {
       const isTarget = (card.id === `subqCard_${currentQ.id}`);
       card.classList.toggle('active-subq', isTarget);
     });
 
-    const targetEl = document.getElementById(`subqCard_${currentQ.id}`);
-    if (targetEl) {
-      targetEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    }
+    const tabBtns = readingGroupStage.querySelectorAll('.subq-tab-btn');
+    tabBtns.forEach(btn => {
+      const btnQId = parseInt(btn.dataset.subqid, 10);
+      const isTarget = (btnQId === currentQ.id);
+      btn.classList.toggle('active', isTarget);
+      btn.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+
+      // 同步更新各標籤的作答狀態小圓點
+      const dot = btn.querySelector('.subq-tab-dot');
+      if (dot) {
+        const subQ = questions.find(item => item.id === btnQId);
+        const chosen = userAnswers[btnQId];
+        dot.className = 'subq-tab-dot';
+        if (chosen && subQ) {
+          if (currentMode === 'practice' && showAnswerInPractice) {
+            dot.classList.add(chosen === subQ.answer ? 'correct' : 'wrong');
+          } else {
+            dot.classList.add('answered');
+          }
+        }
+      }
+    });
+  }
+
+  // 建立題組子題切換標籤列 HTML（放置於文章下方與題目下方）
+  function renderSubqTabsBarHtml(groupQuestions, activeQId, placement) {
+    if (!groupQuestions || groupQuestions.length <= 1) return '';
+    let tabsHtml = `<div class="subq-tabs-bar subq-tabs-${placement}" role="tablist" aria-label="題組題目切換">`;
+    tabsHtml += `<span class="subq-tabs-label">切換題目：</span><div class="subq-tabs-pills">`;
+    groupQuestions.forEach(subQ => {
+      const isTarget = (subQ.id === activeQId);
+      const chosen = userAnswers[subQ.id];
+      let dotClass = 'subq-tab-dot';
+      if (chosen) {
+        if (currentMode === 'practice' && showAnswerInPractice) {
+          dotClass += (chosen === subQ.answer) ? ' correct' : ' wrong';
+        } else {
+          dotClass += ' answered';
+        }
+      }
+      tabsHtml += `
+        <button type="button" role="tab" aria-selected="${isTarget ? 'true' : 'false'}"
+          class="subq-tab-btn ${isTarget ? 'active' : ''}" data-subqid="${subQ.id}">
+          <span class="${dotClass}"></span>
+          <span>第 ${subQ.id} 題</span>
+        </button>
+      `;
+    });
+    tabsHtml += `</div></div>`;
+    return tabsHtml;
   }
 
   // 渲染小題選項按鈕 HTML（支援正解與錯題反饋標籤）
@@ -887,8 +933,10 @@
 
     passageHtml += `</div>`; // 結束 passage-pane
 
-    // 2. 組裝右側小題面板 (Subquestions Pane - 左右兩欄：左側小題題目選項，右手側放置該小題題目解析)
-    let subqHtml = `<div class="subquestions-pane">`;
+    // 2. 組裝題目面板（單題顯示＋文章下方與題目下方雙標籤列切換）
+    const topTabsHtml = renderSubqTabsBarHtml(groupQuestions, currentQ.id, 'after-passage');
+    const bottomTabsHtml = renderSubqTabsBarHtml(groupQuestions, currentQ.id, 'after-question');
+    let subqHtml = `<div class="subquestions-pane subquestions-tabbed">${topTabsHtml}`;
 
     groupQuestions.forEach(subQ => {
       const isCurrentActive = (subQ.id === currentQ.id);
@@ -933,7 +981,7 @@
       `;
     });
 
-    subqHtml += `</div>`; // 結束 subquestions-pane
+    subqHtml += `${bottomTabsHtml}</div>`; // 結束 subquestions-pane
 
     readingGroupStage.innerHTML = passageHtml + subqHtml;
 
@@ -1353,6 +1401,24 @@
           currentRenderedGroupId = null;
           renderQuestion(currentIndex);
           showToast(showPassageText ? '📄 已展開閱讀理解內文（可選取文字翻譯）' : '🖼️ 已收合內文文字');
+          return;
+        }
+
+        // 0.5 題組子題切換標籤點擊
+        const tabBtn = e.target.closest('.subq-tab-btn');
+        if (tabBtn) {
+          const targetSubQId = parseInt(tabBtn.dataset.subqid, 10);
+          const targetIdx = questions.findIndex(item => item.id === targetSubQId);
+          if (targetIdx !== -1) {
+            currentIndex = targetIdx;
+            const targetQ = questions[targetIdx];
+            updateReadingGroupSubQActive(targetQ);
+            progressText.textContent = `Question ${targetQ.id} (${currentIndex + 1} of ${questions.length})`;
+            const pct = ((currentIndex + 1) / questions.length) * 100;
+            progressFill.style.width = `${pct}%`;
+            updatePaletteStatus();
+            saveCurrentState();
+          }
           return;
         }
         // 1. 小題選項按鈕點擊
