@@ -128,12 +128,18 @@
   const answerToggleText = document.getElementById('answerToggleText');
   const btnToggleExplain = document.getElementById('btnToggleExplain');
   const explainToggleText = document.getElementById('explainToggleText');
+  const btnTogglePassageText = document.getElementById('btnTogglePassageText');
+  const passageTextToggleText = document.getElementById('passageTextToggleText');
+  const btnToggleQTrans = document.getElementById('btnToggleQTrans');
+  const qTransToggleText = document.getElementById('qTransToggleText');
   const btnResetTest = document.getElementById('btnResetTest');
   const practiceFilterGroup = document.getElementById('practiceFilterGroup');
   const filterBtns = practiceFilterGroup ? practiceFilterGroup.querySelectorAll('.filter-btn') : [];
 
   let showAnswerInPractice = (localStorage.getItem('toeic_show_answer') !== 'false');
   let showExplainInPractice = (localStorage.getItem('toeic_show_explain') !== 'false');
+  let showPassageText = (localStorage.getItem('toeic_show_passage_text') === 'true');
+  let showQuestionTrans = (localStorage.getItem('toeic_show_q_trans') === 'true');
 
   const cardQNum = document.getElementById('cardQNum');
   const cardQPart = document.getElementById('cardQPart');
@@ -481,6 +487,22 @@
       });
     }
     questionPrompt.innerHTML = promptHtml;
+
+    // 題目中文翻譯（位於英文題目正下方）
+    let inlineTransEl = document.getElementById('singleInlineQTrans');
+    const qZhSingle = (q.explanation && (q.explanation.question_zh || q.explanation.context_translation)) || '';
+    if (currentMode === 'practice' && showQuestionTrans && qZhSingle) {
+      if (!inlineTransEl) {
+        inlineTransEl = document.createElement('div');
+        inlineTransEl.id = 'singleInlineQTrans';
+        inlineTransEl.className = 'inline-q-trans-box';
+        questionPrompt.parentNode.insertBefore(inlineTransEl, questionPrompt.nextSibling);
+      }
+      inlineTransEl.innerHTML = `<span class="inline-q-trans-badge">🌐 中文翻譯</span><span class="inline-q-trans-text">${escapeHtml(qZhSingle)}</span>`;
+      inlineTransEl.style.display = 'flex';
+    } else if (inlineTransEl) {
+      inlineTransEl.style.display = 'none';
+    }
 
     optionsContainer.innerHTML = '';
     const optionKeys = ['A', 'B', 'C', 'D'];
@@ -834,11 +856,25 @@
           </div>
         `;
       } else if (p.type === 'image' && p.src) {
+        const hasSelectableText = !!(p.text_content && p.text_content.trim());
         passageHtml += `
           <div class="passage-image-wrap">
             <img class="passage-image-img" src="${escapeHtml(p.src)}" alt="${escapeHtml(p.title || 'Part 7 試題文章')}" loading="eager" onclick="window.__openPassageLightbox && window.__openPassageLightbox(this.src, this.alt)" />
-            <div class="passage-image-hint">🔍 點擊文章圖片可全螢幕放大閱讀</div>
+            <div class="passage-image-footer">
+              <span class="passage-image-hint">🔍 點擊圖片可全螢幕放大</span>
+              ${hasSelectableText ? `
+                <button type="button" class="btn-inline-passage-text ${showPassageText ? 'active' : ''}">
+                  📄 內文文字：${showPassageText ? '已開啟（可選取翻譯）' : '點此展開選取'}
+                </button>
+              ` : ''}
+            </div>
           </div>
+          ${hasSelectableText && showPassageText ? `
+            <div class="passage-selectable-text-box">
+              <div class="passage-selectable-header">📄 閱讀理解內文（長按或拖曳文字即可選取翻譯）</div>
+              <div class="passage-selectable-body">${escapeHtml(p.text_content)}</div>
+            </div>
+          ` : ''}
         `;
       } else {
         passageHtml += `
@@ -872,6 +908,12 @@
               </div>
 
               <div class="subq-prompt">${escapeHtml(subQ.question)}</div>
+              ${(currentMode === 'practice' && showQuestionTrans && subQ.explanation && (subQ.explanation.question_zh || subQ.explanation.context_translation)) ? `
+                <div class="inline-q-trans-box">
+                  <span class="inline-q-trans-badge">🌐 中文翻譯</span>
+                  <span class="inline-q-trans-text">${escapeHtml(subQ.explanation.question_zh || subQ.explanation.context_translation)}</span>
+                </div>
+              ` : ''}
 
               <div class="subq-options" id="subqOptions_${subQ.id}">
                 ${renderSubqOptionsHtml(subQ)}
@@ -1275,9 +1317,44 @@
       });
     }
 
+    // Toggle Passage Selectable Text Button (內文)
+    if (btnTogglePassageText) {
+      btnTogglePassageText.addEventListener('click', () => {
+        showPassageText = !showPassageText;
+        localStorage.setItem('toeic_show_passage_text', showPassageText);
+        updateToggleButtonsUI();
+        currentRenderedGroupId = null;
+        renderQuestion(currentIndex);
+        showToast(showPassageText ? '📄 已開啟閱讀理解內文（可直接選取文字翻譯）' : '🖼️ 已關閉內文文字，僅顯示文章圖片');
+      });
+    }
+
+    // Toggle Inline Question Translation Button (題目翻譯)
+    if (btnToggleQTrans) {
+      btnToggleQTrans.addEventListener('click', () => {
+        showQuestionTrans = !showQuestionTrans;
+        localStorage.setItem('toeic_show_q_trans', showQuestionTrans);
+        updateToggleButtonsUI();
+        currentRenderedGroupId = null;
+        renderQuestion(currentIndex);
+        showToast(showQuestionTrans ? '🌐 已開啟題目中文翻譯' : '🔒 已關閉題目中文翻譯');
+      });
+    }
+
     // Reading Group Stage Click Delegation (小題選項點選與標記切換)
     if (readingGroupStage) {
       readingGroupStage.addEventListener('click', (e) => {
+        // 0. 內文快速切換按鈕
+        const inlineTextBtn = e.target.closest('.btn-inline-passage-text');
+        if (inlineTextBtn) {
+          showPassageText = !showPassageText;
+          localStorage.setItem('toeic_show_passage_text', showPassageText);
+          updateToggleButtonsUI();
+          currentRenderedGroupId = null;
+          renderQuestion(currentIndex);
+          showToast(showPassageText ? '📄 已展開閱讀理解內文（可選取文字翻譯）' : '🖼️ 已收合內文文字');
+          return;
+        }
         // 1. 小題選項按鈕點擊
         const optBtn = e.target.closest('.subq-options .opt-btn');
         if (optBtn) {
@@ -1408,6 +1485,28 @@
         btnToggleExplain.className = 'toggle-btn inactive';
         explainToggleText.textContent = '關閉';
         btnToggleExplain.title = '點擊開啟題目解析';
+      }
+    }
+    if (btnTogglePassageText && passageTextToggleText) {
+      if (showPassageText) {
+        btnTogglePassageText.className = 'toggle-btn active';
+        passageTextToggleText.textContent = '開啟';
+        btnTogglePassageText.title = '點擊關閉閱讀理解可選取內文';
+      } else {
+        btnTogglePassageText.className = 'toggle-btn inactive';
+        passageTextToggleText.textContent = '關閉';
+        btnTogglePassageText.title = '點擊開啟閱讀理解可選取內文';
+      }
+    }
+    if (btnToggleQTrans && qTransToggleText) {
+      if (showQuestionTrans) {
+        btnToggleQTrans.className = 'toggle-btn active';
+        qTransToggleText.textContent = '開啟';
+        btnToggleQTrans.title = '點擊關閉題目中文翻譯';
+      } else {
+        btnToggleQTrans.className = 'toggle-btn inactive';
+        qTransToggleText.textContent = '關閉';
+        btnToggleQTrans.title = '點擊開啟題目中文翻譯';
       }
     }
   }

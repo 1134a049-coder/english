@@ -2585,3 +2585,97 @@ body {
   height: auto;
 }
 
+/* 圖片下方提示與「內文」快速切換列 */
+.passage-image-footer {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.passage-image-footer .passage-image-hint {
+  margin-top: 0;
+  text-align: left;
+}
+
+.btn-inline-passage-text {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.btn-inline-passage-text.active {
+  background: #1e293b;
+  color: #f8fafc;
+  border-color: #334155;
+}
+
+/* 閱讀理解可選取文字「內文」區塊 */
+.passage-selectable-text-box {
+  margin-top: 12px;
+  background: rgba(15, 23, 42, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  border-left: 3px solid #38bdf8;
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.passage-selectable-header {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #7dd3fc;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(148, 163, 184, 0.25);
+}
+
+.passage-selectable-body {
+  font-size: 14.5px;
+  line-height: 1.8;
+  color: #f1f5f9;
+  white-space: pre-wrap;
+  word-break: break-word;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* 英文題目下方即時「題目中文翻譯」區塊 */
+.inline-q-trans-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 10px;
+  margin-bottom: 12px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: rgba(14, 165, 233, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.32);
+  border-left: 3px solid #38bdf8;
+}
+
+.inline-q-trans-badge {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.16);
+  padding: 2px 7px;
+  border-radius: 5px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.inline-q-trans-text {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #e0f2fe;
+  word-break: break-word;
+}
+
