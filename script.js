@@ -630,6 +630,34 @@
         }
       }
     });
+
+    // 切換子題後自動重置捲動位置至該題最上方（避免停留在前一題下方而提前看到答案／解析）
+    const resetQuestionScrollTop = () => {
+      const subqPane = readingGroupStage.querySelector('.subquestions-pane');
+      if (subqPane) subqPane.scrollTop = 0;
+
+      const activeCard = document.getElementById(`subqCard_${currentQ.id}`);
+      if (activeCard) {
+        activeCard.scrollTop = 0;
+        activeCard.querySelectorAll('.subq-layout-row, .subq-left-panel, .subq-right-panel').forEach(el => {
+          el.scrollTop = 0;
+        });
+
+        // 若整個視窗已捲動超過題目頂部，將題目卡片頂端平滑帶回可視區最上方
+        const targetEl = subqPane || activeCard;
+        const rect = targetEl.getBoundingClientRect();
+        const headerOffset = 92;
+        if (rect.top < headerOffset) {
+          window.scrollTo({
+            top: Math.max(0, window.scrollY + rect.top - headerOffset),
+            behavior: 'smooth'
+          });
+        }
+      }
+    };
+
+    resetQuestionScrollTop();
+    requestAnimationFrame(resetQuestionScrollTop);
   }
 
   // 建立題組子題切換標籤列 HTML（放置於文章下方與題目下方）
