@@ -600,7 +600,7 @@
   }
 
   // 切換當前顯示的子題卡片與上下標籤高亮（不重繪文章區，零閃爍）
-  function updateReadingGroupSubQActive(currentQ) {
+  function updateReadingGroupSubQActive(currentQ, shouldScroll = true) {
     if (!readingGroupStage || !currentQ) return;
     const cards = readingGroupStage.querySelectorAll('.subquestion-card');
     cards.forEach(card => {
@@ -631,33 +631,35 @@
       }
     });
 
-    // 切換子題後自動重置捲動位置至該題最上方（避免停留在前一題下方而提前看到答案／解析）
-    const resetQuestionScrollTop = () => {
+    if (!shouldScroll) return;
+
+    // 切換閱讀題目後自動重置題目區捲動並定位至最佳作答視角（手機：上方保留文章尾段、下方完整呈現題目與 A~D 選項）
+    const scrollToQuestionFocus = () => {
       const subqPane = readingGroupStage.querySelector('.subquestions-pane');
       if (subqPane) subqPane.scrollTop = 0;
 
       const activeCard = document.getElementById(`subqCard_${currentQ.id}`);
-      if (activeCard) {
-        activeCard.scrollTop = 0;
-        activeCard.querySelectorAll('.subq-layout-row, .subq-left-panel, .subq-right-panel').forEach(el => {
-          el.scrollTop = 0;
-        });
+      if (!activeCard) return;
 
-        // 若整個視窗已捲動超過題目頂部，將題目卡片頂端平滑帶回可視區最上方
-        const targetEl = subqPane || activeCard;
-        const rect = targetEl.getBoundingClientRect();
-        const headerOffset = 92;
-        if (rect.top < headerOffset) {
-          window.scrollTo({
-            top: Math.max(0, window.scrollY + rect.top - headerOffset),
-            behavior: 'smooth'
-          });
-        }
+      activeCard.scrollTop = 0;
+      activeCard.querySelectorAll('.subq-layout-row, .subq-left-panel, .subq-right-panel').forEach(el => {
+        el.scrollTop = 0;
+      });
+
+      const rect = activeCard.getBoundingClientRect();
+      const isMobile = window.innerWidth <= 900;
+      if (isMobile) {
+        // 手機版：讓題目卡片頂端對齊畫面約 28% 位置（上方可對照文章內容，下方完整顯示題目、中文翻譯與 A~D 選項）
+        const desiredTop = Math.min(240, Math.max(92, Math.round(window.innerHeight * 0.28)));
+        const targetY = Math.max(0, window.scrollY + rect.top - desiredTop);
+        window.scrollTo({ top: targetY, behavior: 'smooth' });
+      } else if (rect.top < 92) {
+        window.scrollTo({ top: Math.max(0, window.scrollY + rect.top - 92), behavior: 'smooth' });
       }
     };
 
-    resetQuestionScrollTop();
-    requestAnimationFrame(resetQuestionScrollTop);
+    scrollToQuestionFocus();
+    requestAnimationFrame(scrollToQuestionFocus);
   }
 
   // 建立題組子題切換標籤列 HTML（放置於文章下方與題目下方）
@@ -1462,7 +1464,7 @@
               cardQNum.textContent = `Question ${targetQ.id}`;
               cardQPart.textContent = getQuestionPartLabel(targetQ);
               saveCurrentState();
-              updateReadingGroupSubQActive(targetQ);
+              updateReadingGroupSubQActive(targetQ, false);
             }
             selectOption(targetQ, optKey);
           }
