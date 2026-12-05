@@ -12,9 +12,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
   
   <!-- Stylesheet -->
-  <link rel="stylesheet" href="./style.css?v=20261206d">
+  <link rel="stylesheet" href="./style.css?v=20261206e">
 </head>
 <body>
+
+  <!-- App Viewport Stage (支援三指整體介面移動與縮放) -->
+  <div class="app-viewport-stage" id="appViewportStage">
 
   <!-- Top Navbar -->
   <header class="navbar">
@@ -239,6 +242,15 @@
 
   </main>
 
+  </div><!-- /#appViewportStage -->
+
+  <!-- 3-Finger Gesture Floating Reset Pill & HUD -->
+  <button type="button" class="gesture-reset-pill" id="btnGestureReset" style="display: none;" aria-label="重置畫面位置與縮放">
+    <span id="gestureZoomLabel">100%</span>
+    <span>重置畫面</span>
+  </button>
+  <div class="gesture-hud" id="gestureHud" aria-live="polite"></div>
+
   <!-- Exam Result Modal -->
   <div class="modal-overlay" id="resultModal" style="display: none;">
     <div class="modal-card">
@@ -286,6 +298,6 @@
 
   <!-- Scripts -->
   <script src="./questions.js?v=20261206c"></script>
-  <script src="./script.js?v=20261206d"></script>
+  <script src="./script.js?v=20261206e"></script>
 </body>
 </html>

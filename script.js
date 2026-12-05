@@ -1922,6 +1922,164 @@
       .replace(/"/g, '&quot;');
   }
 
+  // =========================================================================
+  // 三指整體介面位置移動與縮放控制 (3-Finger Pan & Zoom)
+  // =========================================================================
+  function initThreeFingerViewportControl() {
+    const stage = document.getElementById('appViewportStage');
+    const resetBtn = document.getElementById('btnGestureReset');
+    const zoomLabel = document.getElementById('gestureZoomLabel');
+    const hud = document.getElementById('gestureHud');
+    if (!stage) return;
+
+    let scale = 1;
+    let tx = 0;
+    let ty = 0;
+    let active = false;
+    let lastCx = 0;
+    let lastCy = 0;
+    let lastSpread = 0;
+    let hudTimer = null;
+
+    const MIN_SCALE = 0.75;
+    const MAX_SCALE = 2.4;
+
+    function getThreeTouchMetrics(touches) {
+      const t0 = touches[0], t1 = touches[1], t2 = touches[2];
+      const cx = (t0.clientX + t1.clientX + t2.clientX) / 3;
+      const cy = (t0.clientY + t1.clientY + t2.clientY) / 3;
+      const d0 = Math.hypot(t0.clientX - cx, t0.clientY - cy);
+      const d1 = Math.hypot(t1.clientX - cx, t1.clientY - cy);
+      const d2 = Math.hypot(t2.clientX - cx, t2.clientY - cy);
+      const spread = (d0 + d1 + d2) / 3;
+      return { cx, cy, spread };
+    }
+
+    function showHud(text) {
+      if (!hud) return;
+      hud.textContent = text;
+      hud.classList.add('show');
+      clearTimeout(hudTimer);
+      hudTimer = setTimeout(() => hud.classList.remove('show'), 1100);
+    }
+
+    function clampTransform() {
+      scale = Math.max(MIN_SCALE, Math.min(MAX_SCALE, scale));
+      const vw = window.innerWidth;
+      const vh = window.innerHeight;
+      const maxPanX = Math.max(vw * 0.6, vw * scale * 0.85);
+      const maxPanY = Math.max(vh * 0.6, vh * scale * 0.85);
+      tx = Math.max(-maxPanX, Math.min(maxPanX, tx));
+      ty = Math.max(-maxPanY, Math.min(maxPanY, ty));
+    }
+
+    function applyTransform() {
+      clampTransform();
+      const isDefault = (Math.abs(scale - 1) < 0.01 && Math.abs(tx) < 2 && Math.abs(ty) < 2);
+      if (isDefault) {
+        scale = 1;
+        tx = 0;
+        ty = 0;
+        stage.style.transform = '';
+        if (resetBtn) resetBtn.style.display = 'none';
+      } else {
+        stage.style.transform = `translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, 0) scale(${scale.toFixed(3)})`;
+        if (resetBtn) resetBtn.style.display = 'inline-flex';
+        if (zoomLabel) zoomLabel.textContent = `${Math.round(scale * 100)}%`;
+      }
+    }
+
+    function resetViewport() {
+      scale = 1;
+      tx = 0;
+      ty = 0;
+      stage.classList.add('gesture-resetting');
+      stage.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+      if (resetBtn) resetBtn.style.display = 'none';
+      showHud('🔄 已重置畫面至 100%');
+      setTimeout(() => {
+        stage.classList.remove('gesture-resetting');
+        stage.style.transform = '';
+      }, 260);
+    }
+
+    if (resetBtn) {
+      resetBtn.addEventListener('click', resetViewport);
+    }
+
+    document.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 3) {
+        e.preventDefault();
+        active = true;
+        stage.classList.remove('gesture-resetting');
+        stage.classList.add('gesture-active');
+        const m = getThreeTouchMetrics(e.touches);
+        lastCx = m.cx;
+        lastCy = m.cy;
+        lastSpread = Math.max(m.spread, 1);
+      }
+    }, { passive: false });
+
+    document.addEventListener('touchmove', (e) => {
+      if (!active || e.touches.length !== 3) return;
+      e.preventDefault();
+
+      const m = getThreeTouchMetrics(e.touches);
+      const dx = m.cx - lastCx;
+      const dy = m.cy - lastCy;
+      const curSpread = Math.max(m.spread, 1);
+      const ratio = curSpread / lastSpread;
+
+      // 判斷是否為明顯縮放動作（避免純拖曳時微幅抖動造成誤縮放）
+      const isZooming = Math.abs(ratio - 1) > 0.012;
+
+      if (isZooming || Math.abs(scale - 1) >= 0.015 || Math.abs(tx) >= 2 || Math.abs(ty) >= 2) {
+        const oldScale = scale;
+        const nextScale = Math.max(MIN_SCALE, Math.min(MAX_SCALE, oldScale * (isZooming ? ratio : 1)));
+        const factor = nextScale / oldScale;
+
+        // 以三指中心點作為縮放錨點，並加上三指位移
+        tx = m.cx - (m.cx - tx) * factor + dx;
+        ty = m.cy - (m.cy - ty) * factor + dy;
+        scale = nextScale;
+        applyTransform();
+        showHud(`🖐️ 三指操控 ${Math.round(scale * 100)}%`);
+      } else {
+        // 未縮放狀態下：三指上下滑動直接捲動整體外層頁面，左右大幅滑動則平移畫面
+        if (Math.abs(dy) >= Math.abs(dx)) {
+          window.scrollBy(0, -dy);
+          showHud('🖐️ 三指移動整體介面');
+        } else {
+          tx += dx;
+          ty += dy;
+          applyTransform();
+          showHud('🖐️ 三指移動整體介面');
+        }
+      }
+
+      lastCx = m.cx;
+      lastCy = m.cy;
+      lastSpread = curSpread;
+    }, { passive: false });
+
+    const endGesture = (e) => {
+      if (active && e.touches.length < 3) {
+        active = false;
+        stage.classList.remove('gesture-active');
+        // 若縮放非常接近 100% 且幾乎無位移，自動吸附回 100%
+        if (Math.abs(scale - 1) < 0.04 && Math.abs(tx) < 12 && Math.abs(ty) < 12) {
+          resetViewport();
+        }
+      }
+    };
+
+    document.addEventListener('touchend', endGesture, { passive: true });
+    document.addEventListener('touchcancel', endGesture, { passive: true });
+  }
+
   // Bootstrap on DOM ready
-  document.addEventListener('DOMContentLoaded', init);
+  document.addEventListener('DOMContentLoaded', () => {
+    init();
+    initThreeFingerViewportControl();
+  });
 })();
