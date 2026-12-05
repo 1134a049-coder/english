@@ -2551,25 +2551,63 @@ body {
   user-select: none;
 }
 
+html.lightbox-locked,
+body.lightbox-locked {
+  overflow: hidden !important;
+  overscroll-behavior: none !important;
+}
+
 .passage-lightbox-overlay {
   position: fixed;
   inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
   z-index: 9999;
-  background: rgba(2, 6, 23, 0.92);
+  background: rgba(2, 6, 23, 0.95);
   display: none;
   flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  padding: 16px;
-  backdrop-filter: blur(4px);
+  padding: 0;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  touch-action: none;
+  overscroll-behavior: none;
 }
 
 .passage-lightbox-overlay.open {
   display: flex;
 }
 
+.passage-lightbox-topbar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  background: rgba(15, 23, 42, 0.85);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+  z-index: 2;
+}
+
+.passage-lightbox-zoom-badge {
+  font-size: 13px;
+  font-weight: 800;
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+.passage-lightbox-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.passage-lightbox-btn,
 .passage-lightbox-close {
-  align-self: flex-end;
   background: rgba(255, 255, 255, 0.14);
   color: #f8fafc;
   border: 1px solid rgba(255, 255, 255, 0.25);
@@ -2578,24 +2616,35 @@ body {
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
-  margin-bottom: 10px;
 }
 
-.passage-lightbox-scroll {
+.passage-lightbox-stage {
+  flex: 1;
   width: 100%;
-  max-width: 960px;
-  max-height: calc(100vh - 76px);
-  overflow: auto;
-  background: #ffffff;
-  border-radius: 10px;
-  padding: 10px;
-  -webkit-overflow-scrolling: touch;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 12px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 .passage-lightbox-img {
   display: block;
-  width: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
   height: auto;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.6);
+  transform-origin: center center;
+  will-change: transform;
+  touch-action: none;
 }
 
 /* 圖片下方提示與「內文」快速切換列 */

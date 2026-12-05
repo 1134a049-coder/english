@@ -182,7 +182,7 @@
   const btnCloseModal = document.getElementById('btnCloseModal');
   const toast = document.getElementById('toast');
 
-  // Initialize
+  // Initialize: 獨立全螢幕圖片檢視器（置中顯示、原生兩指縮放與平移，完全不影響底層頁面位置與比例）
   window.__openPassageLightbox = function (src, alt) {
     let overlay = document.getElementById('passageLightboxOverlay');
     if (!overlay) {
@@ -190,24 +190,196 @@
       overlay.id = 'passageLightboxOverlay';
       overlay.className = 'passage-lightbox-overlay';
       overlay.innerHTML = `
-        <button type="button" class="passage-lightbox-close" aria-label="關閉放大檢視">✕ 關閉</button>
-        <div class="passage-lightbox-scroll">
-          <img class="passage-lightbox-img" id="passageLightboxImg" src="" alt="" />
+        <div class="passage-lightbox-topbar">
+          <span class="passage-lightbox-zoom-badge" id="passageLightboxZoomBadge">100%</span>
+          <div class="passage-lightbox-actions">
+            <button type="button" class="passage-lightbox-btn" id="passageLightboxReset">🔄 重置</button>
+            <button type="button" class="passage-lightbox-close" id="passageLightboxClose" aria-label="關閉放大檢視">✕ 關閉</button>
+          </div>
+        </div>
+        <div class="passage-lightbox-stage" id="passageLightboxStage">
+          <img class="passage-lightbox-img" id="passageLightboxImg" src="" alt="" draggable="false" />
         </div>
       `;
-      overlay.addEventListener('click', (e) => {
-        if (e.target === overlay || e.target.classList.contains('passage-lightbox-close')) {
-          overlay.classList.remove('open');
+      document.body.appendChild(overlay);
+
+      const stageEl = overlay.querySelector('#passageLightboxStage');
+      const imgEl = overlay.querySelector('#passageLightboxImg');
+      const zoomBadge = overlay.querySelector('#passageLightboxZoomBadge');
+      const resetBtn = overlay.querySelector('#passageLightboxReset');
+      const closeBtn = overlay.querySelector('#passageLightboxClose');
+
+      let lbScale = 1;
+      let lbTx = 0;
+      let lbTy = 0;
+      let lbMode = 'none'; // 'pan1' | 'pinch2'
+      let startX = 0, startY = 0;
+      let startTx = 0, startTy = 0;
+      let lastMidX = 0, lastMidY = 0, lastDist = 0;
+      let lastTapTime = 0;
+      let savedScrollY = 0;
+
+      const LB_MIN = 1;
+      const LB_MAX = 4.5;
+
+      function applyLbTransform(animate = false) {
+        lbScale = Math.max(LB_MIN, Math.min(LB_MAX, lbScale));
+        if (lbScale <= 1.01) {
+          lbScale = 1;
+          lbTx = 0;
+          lbTy = 0;
+        } else {
+          const maxX = (window.innerWidth * (lbScale - 1)) / 2 + window.innerWidth * 0.35;
+          const maxY = (window.innerHeight * (lbScale - 1)) / 2 + window.innerHeight * 0.35;
+          lbTx = Math.max(-maxX, Math.min(maxX, lbTx));
+          lbTy = Math.max(-maxY, Math.min(maxY, lbTy));
+        }
+        imgEl.style.transition = animate ? 'transform 0.2s ease' : 'none';
+        imgEl.style.transform = `translate3d(${lbTx.toFixed(1)}px, ${lbTy.toFixed(1)}px, 0) scale(${lbScale.toFixed(3)})`;
+        if (zoomBadge) zoomBadge.textContent = `${Math.round(lbScale * 100)}%`;
+      }
+
+      function resetLbTransform(animate = true) {
+        lbScale = 1;
+        lbTx = 0;
+        lbTy = 0;
+        applyLbTransform(animate);
+      }
+
+      function closeLightbox() {
+        overlay.classList.remove('open');
+        document.documentElement.classList.remove('lightbox-locked');
+        document.body.classList.remove('lightbox-locked');
+        resetLbTransform(false);
+        // 確保關閉後底層頁面捲動位置完全維持原位
+        window.scrollTo(0, savedScrollY);
+      }
+
+      overlay.__resetAndOpen = function (newSrc, newAlt) {
+        savedScrollY = window.scrollY;
+        imgEl.src = newSrc;
+        imgEl.alt = newAlt || '';
+        resetLbTransform(false);
+        document.documentElement.classList.add('lightbox-locked');
+        document.body.classList.add('lightbox-locked');
+        overlay.classList.add('open');
+      };
+
+      resetBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        resetLbTransform(true);
+      });
+      closeBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        closeLightbox();
+      });
+
+      // 點擊圖片外黑色空白處關閉（僅在未放大且非拖曳時）
+      stageEl.addEventListener('click', (e) => {
+        if (e.target === stageEl && lbScale <= 1.01) {
+          closeLightbox();
         }
       });
-      document.body.appendChild(overlay);
+
+      // 雙指縮放＋移動、單指平移（放大時）、雙擊切換放大；完全攔截原生縮放與底層滾動
+      stageEl.addEventListener('touchstart', (e) => {
+        e.stopPropagation();
+        if (e.touches.length === 2) {
+          e.preventDefault();
+          lbMode = 'pinch2';
+          const t0 = e.touches[0], t1 = e.touches[1];
+          lastMidX = (t0.clientX + t1.clientX) / 2;
+          lastMidY = (t0.clientY + t1.clientY) / 2;
+          lastDist = Math.max(Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY), 1);
+        } else if (e.touches.length === 1) {
+          const now = Date.now();
+          if (now - lastTapTime < 280) {
+            e.preventDefault();
+            lastTapTime = 0;
+            if (lbScale > 1.1) {
+              resetLbTransform(true);
+            } else {
+              lbScale = 2.0;
+              lbTx = 0;
+              lbTy = 0;
+              applyLbTransform(true);
+            }
+            return;
+          }
+          lastTapTime = now;
+          if (lbScale > 1.01) {
+            e.preventDefault();
+            lbMode = 'pan1';
+            startX = e.touches[0].clientX;
+            startY = e.touches[0].clientY;
+            startTx = lbTx;
+            startTy = lbTy;
+          } else {
+            lbMode = 'none';
+          }
+        }
+      }, { passive: false });
+
+      stageEl.addEventListener('touchmove', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        if (lbMode === 'pinch2' && e.touches.length === 2) {
+          const t0 = e.touches[0], t1 = e.touches[1];
+          const midX = (t0.clientX + t1.clientX) / 2;
+          const midY = (t0.clientY + t1.clientY) / 2;
+          const dist = Math.max(Math.hypot(t1.clientX - t0.clientX, t1.clientY - t0.clientY), 1);
+
+          const dx = midX - lastMidX;
+          const dy = midY - lastMidY;
+          const oldScale = lbScale;
+          const nextScale = Math.max(LB_MIN, Math.min(LB_MAX, oldScale * (dist / lastDist)));
+          const factor = nextScale / oldScale;
+
+          const stageRect = stageEl.getBoundingClientRect();
+          const cx = stageRect.left + stageRect.width / 2;
+          const cy = stageRect.top + stageRect.height / 2;
+          const relX = midX - cx;
+          const relY = midY - cy;
+
+          lbTx = relX - (relX - lbTx) * factor + dx;
+          lbTy = relY - (relY - lbTy) * factor + dy;
+          lbScale = nextScale;
+          applyLbTransform(false);
+
+          lastMidX = midX;
+          lastMidY = midY;
+          lastDist = dist;
+        } else if (lbMode === 'pan1' && e.touches.length === 1 && lbScale > 1.01) {
+          lbTx = startTx + (e.touches[0].clientX - startX);
+          lbTy = startTy + (e.touches[0].clientY - startY);
+          applyLbTransform(false);
+        }
+      }, { passive: false });
+
+      stageEl.addEventListener('touchend', (e) => {
+        e.stopPropagation();
+        if (e.touches.length === 1 && lbScale > 1.01) {
+          lbMode = 'pan1';
+          startX = e.touches[0].clientX;
+          startY = e.touches[0].clientY;
+          startTx = lbTx;
+          startTy = lbTy;
+        } else if (e.touches.length === 0) {
+          lbMode = 'none';
+          if (lbScale <= 1.03) resetLbTransform(true);
+        }
+      }, { passive: true });
+
+      // 桌機滾輪縮放支援
+      stageEl.addEventListener('wheel', (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const delta = e.deltaY < 0 ? 1.15 : 0.87;
+        lbScale = Math.max(LB_MIN, Math.min(LB_MAX, lbScale * delta));
+        applyLbTransform(false);
+      }, { passive: false });
     }
-    const imgEl = document.getElementById('passageLightboxImg');
-    if (imgEl) {
-      imgEl.src = src;
-      imgEl.alt = alt || '';
-    }
-    overlay.classList.add('open');
+    overlay.__resetAndOpen(src, alt);
   };
 
   function init() {
@@ -2008,6 +2180,9 @@
     }
 
     document.addEventListener('touchstart', (e) => {
+      // 圖片全螢幕檢視開啟時，完全交由檢視器處理，不影響底層介面
+      const lb = document.getElementById('passageLightboxOverlay');
+      if (lb && lb.classList.contains('open')) return;
       if (e.touches.length === 3) {
         e.preventDefault();
         active = true;
