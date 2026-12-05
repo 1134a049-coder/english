@@ -680,10 +680,12 @@
 
     if (!shouldScroll) return;
 
-    // 切換閱讀題目後自動重置題目區捲動並定位至最佳作答視角（手機：上方保留文章尾段、下方完整呈現題目與 A~D 選項）
+    // 切換閱讀題目後自動重置題目獨立捲動區塊至頂部（不影響上方文章捲動位置）
     const scrollToQuestionFocus = () => {
       const subqPane = readingGroupStage.querySelector('.subquestions-pane');
-      if (subqPane) subqPane.scrollTop = 0;
+      if (subqPane) {
+        subqPane.scrollTo({ top: 0, behavior: 'smooth' });
+      }
 
       const activeCard = document.getElementById(`subqCard_${currentQ.id}`);
       if (!activeCard) return;
@@ -693,15 +695,18 @@
         el.scrollTop = 0;
       });
 
-      const rect = activeCard.getBoundingClientRect();
-      const isMobile = window.innerWidth <= 900;
-      if (isMobile) {
-        // 手機版：讓題目卡片頂端對齊畫面約 28% 位置（上方可對照文章內容，下方完整顯示題目、中文翻譯與 A~D 選項）
-        const desiredTop = Math.min(240, Math.max(92, Math.round(window.innerHeight * 0.28)));
-        const targetY = Math.max(0, window.scrollY + rect.top - desiredTop);
-        window.scrollTo({ top: targetY, behavior: 'smooth' });
-      } else if (rect.top < 92) {
-        window.scrollTo({ top: Math.max(0, window.scrollY + rect.top - 92), behavior: 'smooth' });
+      const isSplitScrollMobile = window.innerWidth <= 1100;
+      if (isSplitScrollMobile) {
+        // 手機／平板雙獨立捲動模式：確保閱讀題組容器對齊視窗頂部，讓上下雙區塊完整入鏡
+        const stageRect = readingGroupStage.getBoundingClientRect();
+        if (stageRect.top < 0 || stageRect.top > 120) {
+          scrollToQuestionCardTop();
+        }
+      } else {
+        const rect = activeCard.getBoundingClientRect();
+        if (rect.top < 92) {
+          window.scrollTo({ top: Math.max(0, window.scrollY + rect.top - 92), behavior: 'smooth' });
+        }
       }
     };
 
