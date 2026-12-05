@@ -607,7 +607,8 @@ body {
 
 /* Blank spaces in questions - clean and clear line without bottom dotted underline */
 .question-body .blank-gap,
-.question-body .blank-slot {
+.question-body .blank-slot,
+.subq-prompt .blank-slot {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -628,12 +629,24 @@ body {
   user-select: none;
 }
 
-.question-body .blank-gap:hover,
-.question-body .blank-slot:hover {
+.subq-prompt .blank-slot {
+  min-width: 72px;
+  height: 28px;
+  margin: 0 5px;
+  padding: 0 10px;
+  letter-spacing: 0.5px;
   background: rgba(56, 189, 248, 0.16);
+  border: 1px solid rgba(56, 189, 248, 0.45);
 }
 
-.question-body .blank-slot.filled {
+.question-body .blank-gap:hover,
+.question-body .blank-slot:hover,
+.subq-prompt .blank-slot:hover {
+  background: rgba(56, 189, 248, 0.22);
+}
+
+.question-body .blank-slot.filled,
+.subq-prompt .blank-slot.filled {
   border-bottom: none;
   background: rgba(56, 189, 248, 0.22);
   color: #ffffff;

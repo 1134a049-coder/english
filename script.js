@@ -862,10 +862,36 @@
     `;
   }
 
+  // 渲染小題題幹 HTML（將當前題號的 __(N)__ 高亮或即時填入所選單字，加快辨識）
+  function renderSubqPromptHtml(subQ) {
+    let promptHtml = escapeHtml(subQ.question || '');
+    const chosen = userAnswers[subQ.id];
+    const targetBlank = `__\\(${subQ.id}\\)__`;
+    const targetRegex = new RegExp(targetBlank, 'g');
+    if (targetRegex.test(promptHtml)) {
+      const optVal = (chosen && subQ.options && subQ.options[chosen]) ? subQ.options[chosen] : '';
+      // 僅單字／片語選項才直接填入空格內；整句插入題維持高亮題號空格
+      const isShortWord = optVal && !/[\.\?\!]$/.test(optVal.trim());
+      promptHtml = promptHtml.replace(targetRegex, () => {
+        if (isShortWord) {
+          return `<span class="blank-slot filled">${escapeHtml(optVal)}</span>`;
+        }
+        return `<span class="blank-slot">__(${subQ.id})__</span>`;
+      });
+    }
+    return promptHtml;
+  }
+
   // 局部即時更新小題作答狀態與右手側解析（不刷新整頁）
   function updateSingleSubQCardInDOM(subQ) {
     const cardEl = document.getElementById(`subqCard_${subQ.id}`);
     if (!cardEl) return;
+
+    // 0. 同步更新小題題幹中的空格填入狀態
+    const promptEl = document.getElementById(`subqPrompt_${subQ.id}`);
+    if (promptEl) {
+      promptEl.innerHTML = renderSubqPromptHtml(subQ);
+    }
 
     // 1. 更新選項按鈕
     const optContainer = document.getElementById(`subqOptions_${subQ.id}`);
@@ -1032,7 +1058,7 @@
                 </button>
               </div>
 
-              <div class="subq-prompt">${escapeHtml(subQ.question)}</div>
+              <div class="subq-prompt" id="subqPrompt_${subQ.id}">${renderSubqPromptHtml(subQ)}</div>
               ${(currentMode === 'practice' && showQuestionTrans && subQ.explanation && (subQ.explanation.question_zh || subQ.explanation.context_translation)) ? `
                 <div class="inline-q-trans-box">
                   <span class="inline-q-trans-badge">🌐 中文翻譯</span>
