@@ -157,6 +157,12 @@
   const btnPrevQ = document.getElementById('btnPrevQ');
   const btnNextQ = document.getElementById('btnNextQ');
   const btnOpenDrawer = document.getElementById('btnOpenDrawer');
+  const stageNavBottom = document.getElementById('stageNavBottom');
+  const btnPrevQBottom = document.getElementById('btnPrevQBottom');
+  const btnNextQBottom = document.getElementById('btnNextQBottom');
+  const btnOpenDrawerBottom = document.getElementById('btnOpenDrawerBottom');
+  const answeredCountBadgeBottom = document.getElementById('answeredCountBadgeBottom');
+  const totalQuestionsBadgeBottom = document.getElementById('totalQuestionsBadgeBottom');
   const btnCloseDrawer = document.getElementById('btnCloseDrawer');
   const paletteSidebar = document.getElementById('paletteSidebar');
   const paletteGrid = document.getElementById('paletteGrid');
@@ -357,6 +363,7 @@
   function renderPalette() {
     paletteGrid.innerHTML = '';
     totalQuestionsBadge.textContent = questions.length;
+    if (totalQuestionsBadgeBottom) totalQuestionsBadgeBottom.textContent = questions.length;
 
     questions.forEach((q, idx) => {
       const btn = document.createElement('button');
@@ -370,11 +377,11 @@
 
       btn.addEventListener('click', () => {
         currentIndex = idx;
-        renderQuestion(currentIndex);
         // On mobile, close drawer after picking a question
         if (window.innerWidth <= 960) {
           paletteSidebar.classList.remove('mobile-open');
         }
+        renderQuestion(currentIndex, { scrollToTop: true });
       });
 
       paletteGrid.appendChild(btn);
@@ -418,6 +425,8 @@
     });
 
     answeredCountBadge.textContent = answeredCount;
+    if (answeredCountBadgeBottom) answeredCountBadgeBottom.textContent = answeredCount;
+    if (totalQuestionsBadgeBottom) totalQuestionsBadgeBottom.textContent = questions.length;
     progressStat.textContent = `已答 ${answeredCount} 題`;
 
     const progressPct = questions.length > 0 ? Math.round(((currentIndex + 1) / questions.length) * 100) : 0;
@@ -425,12 +434,38 @@
     progressText.textContent = `Question ${currentIndex + 1} of ${questions.length}`;
   }
 
+  // 切換題目後自動捲動至題目卡片頂部（對齊 Question 卡片位置，減少拖曳）
+  function scrollToQuestionCardTop() {
+    const targetEl = (questionCard && questionCard.style.display !== 'none')
+      ? questionCard
+      : (readingGroupStage && readingGroupStage.style.display !== 'none' ? readingGroupStage : null);
+    if (!targetEl) return;
+
+    const doScroll = () => {
+      const navbar = document.querySelector('.navbar');
+      let topOffset = 14;
+      if (navbar) {
+        const navStyle = window.getComputedStyle(navbar);
+        if (navStyle.position === 'sticky' || navStyle.position === 'fixed') {
+          topOffset = Math.round(navbar.getBoundingClientRect().height) + 14;
+        }
+      }
+      const rect = targetEl.getBoundingClientRect();
+      const targetY = Math.max(0, window.scrollY + rect.top - topOffset);
+      window.scrollTo({ top: targetY, behavior: 'smooth' });
+    };
+
+    requestAnimationFrame(doScroll);
+  }
+
   // Render Current Question (支援單題與題組同頁連貫閱讀)
-  function renderQuestion(index) {
+  function renderQuestion(index, options = {}) {
     if (index < 0 || index >= questions.length) return;
     currentIndex = index;
     saveCurrentState();
     const q = questions[index];
+    const shouldScrollToCard = Boolean(options && options.scrollToTop);
+    let handledOwnScroll = false;
 
     // Card Header Info
     cardQNum.textContent = `Question ${q.id}`;
@@ -447,11 +482,13 @@
     if (q.type === 'group' && q.passages && q.passages.length > 0) {
       if (questionCard) questionCard.style.display = 'none';
       if (feedbackCard) feedbackCard.style.display = 'none';
+      if (stageNavBottom) stageNavBottom.style.display = 'none';
       if (readingGroupStage) {
         readingGroupStage.style.display = 'grid';
         if (currentRenderedGroupId === q.group_id) {
           // 核心優化：同一個文章的題組已在頁面上，絕不銷毀重繪，只平滑聚焦當前子題！
           updateReadingGroupSubQActive(q);
+          handledOwnScroll = true;
         } else {
           currentRenderedGroupId = q.group_id;
           renderReadingGroupStage(q);
@@ -464,11 +501,19 @@
       renderSingleQuestionStage(q);
     }
 
-    // Navigation Buttons State
-    btnPrevQ.disabled = (index === 0);
-    btnNextQ.disabled = (index === questions.length - 1);
+    // Navigation Buttons State (同步上方與解釋區塊下方兩組切換按鈕)
+    const isFirst = (index === 0);
+    const isLast = (index === questions.length - 1);
+    btnPrevQ.disabled = isFirst;
+    btnNextQ.disabled = isLast;
+    if (btnPrevQBottom) btnPrevQBottom.disabled = isFirst;
+    if (btnNextQBottom) btnNextQBottom.disabled = isLast;
 
     updatePaletteStatus();
+
+    if (shouldScrollToCard && !handledOwnScroll) {
+      scrollToQuestionCardTop();
+    }
   }
 
   // 渲染單題視窗
@@ -594,8 +639,10 @@
         feedbackNotes.style.display = 'none';
         feedbackNotes.innerHTML = '';
       }
+      if (stageNavBottom) stageNavBottom.style.display = 'flex';
     } else {
       feedbackCard.style.display = 'none';
+      if (stageNavBottom) stageNavBottom.style.display = 'none';
     }
   }
 
@@ -1258,35 +1305,33 @@
     btnModeExam.addEventListener('click', () => switchMode('exam'));
     btnModeMistakes.addEventListener('click', () => switchMode('mistakes'));
 
-    // Prev / Next
-    btnPrevQ.addEventListener('click', () => {
+    // Prev / Next (上方與解釋區塊下方兩組切換按鈕共用同一套邏輯，並自動定位至題目卡片頂部)
+    const goPrevQuestion = () => {
       if (currentIndex > 0) {
         currentIndex--;
-        renderQuestion(currentIndex);
+        renderQuestion(currentIndex, { scrollToTop: true });
       }
-    });
-
-    btnNextQ.addEventListener('click', () => {
+    };
+    const goNextQuestion = () => {
       if (currentIndex < questions.length - 1) {
         currentIndex++;
-        renderQuestion(currentIndex);
+        renderQuestion(currentIndex, { scrollToTop: true });
       }
-    });
+    };
+
+    btnPrevQ.addEventListener('click', goPrevQuestion);
+    btnNextQ.addEventListener('click', goNextQuestion);
+    if (btnPrevQBottom) btnPrevQBottom.addEventListener('click', goPrevQuestion);
+    if (btnNextQBottom) btnNextQBottom.addEventListener('click', goNextQuestion);
 
     // Keyboard Shortcuts (Arrow keys & A/B/C/D)
     document.addEventListener('keydown', (e) => {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
 
       if (e.key === 'ArrowLeft') {
-        if (currentIndex > 0) {
-          currentIndex--;
-          renderQuestion(currentIndex);
-        }
+        goPrevQuestion();
       } else if (e.key === 'ArrowRight') {
-        if (currentIndex < questions.length - 1) {
-          currentIndex++;
-          renderQuestion(currentIndex);
-        }
+        goNextQuestion();
       } else if (['a', 'b', 'c', 'd', 'A', 'B', 'C', 'D'].includes(e.key)) {
         const optKey = e.key.toUpperCase();
         if (questions[currentIndex]) {
@@ -1314,9 +1359,11 @@
     });
 
     // Drawer Toggle (Mobile)
-    btnOpenDrawer.addEventListener('click', () => {
+    const openDrawer = () => {
       paletteSidebar.classList.add('mobile-open');
-    });
+    };
+    btnOpenDrawer.addEventListener('click', openDrawer);
+    if (btnOpenDrawerBottom) btnOpenDrawerBottom.addEventListener('click', openDrawer);
 
     btnCloseDrawer.addEventListener('click', () => {
       paletteSidebar.classList.remove('mobile-open');
