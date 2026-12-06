@@ -2841,7 +2841,7 @@ body.lightbox-locked {
 }
 
 @media (max-width: 1100px) {
-  .reading-group-stage {
+  .reading-group-stage.is-visible {
     display: flex !important;
     flex-direction: column;
     gap: 10px !important;

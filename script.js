@@ -656,6 +656,7 @@
       if (feedbackCard) feedbackCard.style.display = 'none';
       if (stageNavBottom) stageNavBottom.style.display = 'none';
       if (readingGroupStage) {
+        readingGroupStage.classList.add('is-visible');
         readingGroupStage.style.display = 'grid';
         if (currentRenderedGroupId === q.group_id) {
           // 核心優化：同一個文章的題組已在頁面上，絕不銷毀重繪，只平滑聚焦當前子題！
@@ -668,7 +669,11 @@
       }
     } else {
       currentRenderedGroupId = null;
-      if (readingGroupStage) readingGroupStage.style.display = 'none';
+      if (readingGroupStage) {
+        readingGroupStage.classList.remove('is-visible');
+        readingGroupStage.style.display = 'none';
+        readingGroupStage.innerHTML = '';
+      }
       if (questionCard) questionCard.style.display = 'block';
       renderSingleQuestionStage(q);
     }
