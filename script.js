@@ -742,20 +742,13 @@
       }
 
       let badgeHtml = '';
-      if (currentMode === 'practice' && showAnswerInPractice) {
-        if (chosen) {
-          if (optKey === q.answer) {
-            btn.classList.add('correct-choice');
-            badgeHtml = `<span class="ans-mark-badge correct">✓ 正解</span>`;
-          } else if (chosen === optKey) {
-            btn.classList.add('wrong-choice');
-            badgeHtml = `<span class="ans-mark-badge wrong">✕ 你的選擇</span>`;
-          }
-        } else {
-          if (optKey === q.answer) {
-            btn.classList.add('correct-choice');
-            badgeHtml = `<span class="ans-mark-badge correct-hint">✓ 正解</span>`;
-          }
+      if (currentMode === 'practice' && showAnswerInPractice && chosen) {
+        if (optKey === q.answer) {
+          btn.classList.add('correct-choice');
+          badgeHtml = `<span class="ans-mark-badge correct">✓ 正解</span>`;
+        } else if (chosen === optKey) {
+          btn.classList.add('wrong-choice');
+          badgeHtml = `<span class="ans-mark-badge wrong">✕ 你的選擇</span>`;
         }
       }
 
@@ -779,8 +772,8 @@
       optionsContainer.appendChild(btn);
     });
 
-    // Feedback Card (Practice Mode)
-    if (currentMode === 'practice' && (chosen || showExplainInPractice)) {
+    // Feedback Card (Practice Mode — 必須先填寫作答後才顯示答案與題目解析，避免提前爆雷)
+    if (currentMode === 'practice' && Boolean(chosen)) {
       const isAnswered = Boolean(chosen);
       const isCorrect = (chosen === q.answer);
       feedbackCard.style.display = 'block';
@@ -943,21 +936,13 @@
         optClass += ' selected';
       }
 
-      if (currentMode === 'practice' && showAnswerInPractice) {
-        if (chosen) {
-          if (optKey === subQ.answer) {
-            optClass += ' correct-choice';
-            badgeHtml = `<span class="ans-mark-badge correct">✓ 正解</span>`;
-          } else if (chosen === optKey) {
-            optClass += ' wrong-choice';
-            badgeHtml = `<span class="ans-mark-badge wrong">✕ 你的選擇</span>`;
-          }
-        } else {
-          // 未作答但開啟答案顯示
-          if (optKey === subQ.answer) {
-            optClass += ' correct-choice';
-            badgeHtml = `<span class="ans-mark-badge correct-hint">✓ 正解</span>`;
-          }
+      if (currentMode === 'practice' && showAnswerInPractice && chosen) {
+        if (optKey === subQ.answer) {
+          optClass += ' correct-choice';
+          badgeHtml = `<span class="ans-mark-badge correct">✓ 正解</span>`;
+        } else if (chosen === optKey) {
+          optClass += ' wrong-choice';
+          badgeHtml = `<span class="ans-mark-badge wrong">✕ 你的選擇</span>`;
         }
       }
 
@@ -1012,14 +997,8 @@
         `;
       }
     } else {
-      return `
-        <div class="subq-ans-bar hint">
-          <span class="ans-bar-icon">💡</span>
-          <div class="ans-bar-text">
-            <strong>參考正解：</strong><strong>(${subQ.answer}) ${escapeHtml(ansVal)}</strong>
-          </div>
-        </div>
-      `;
+      // 未作答前先遮蓋答案，不提前透露正解
+      return '';
     }
   }
 
@@ -1101,8 +1080,9 @@
       ansBarWrapper.innerHTML = renderSubqAnsBarHtml(subQ);
     }
 
-    // 3. 更新右手側題目解析欄位
-    const showExplain = (currentMode === 'practice' && showExplainInPractice);
+    // 3. 更新右手側題目解析欄位（須先填寫答案後才展開顯示）
+    const isAnsweredSubQ = Boolean(userAnswers[subQ.id]);
+    const showExplain = (currentMode === 'practice' && showExplainInPractice && isAnsweredSubQ);
     const explainPanel = document.getElementById(`subqExplainPanel_${subQ.id}`);
     const layoutRow = document.getElementById(`subqLayoutRow_${subQ.id}`);
 
@@ -1239,7 +1219,8 @@
 
     groupQuestions.forEach(subQ => {
       const isCurrentActive = (subQ.id === currentQ.id);
-      const showExplain = (currentMode === 'practice' && showExplainInPractice);
+      const isAnsweredSubQ = Boolean(userAnswers[subQ.id]);
+      const showExplain = (currentMode === 'practice' && showExplainInPractice && isAnsweredSubQ);
 
       subqHtml += `
         <div class="subquestion-card ${isCurrentActive ? 'active-subq' : ''}" id="subqCard_${subQ.id}">
