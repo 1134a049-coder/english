@@ -759,9 +759,16 @@
         }
       }
 
+      const optZh = (currentMode === 'practice' && showQuestionTrans && q.explanation && q.explanation.options_zh)
+        ? (q.explanation.options_zh[optKey] || '')
+        : '';
+
       btn.innerHTML = `
         <span class="opt-badge">${optKey}</span>
-        <span class="opt-text">${escapeHtml(optVal)}</span>
+        <span class="opt-content-col">
+          <span class="opt-text">${escapeHtml(optVal)}</span>
+          ${optZh ? `<span class="opt-zh-inline">${escapeHtml(optZh)}</span>` : ''}
+        </span>
         ${badgeHtml}
       `;
 
@@ -954,10 +961,17 @@
         }
       }
 
+      const optZh = (currentMode === 'practice' && showQuestionTrans && subQ.explanation && subQ.explanation.options_zh)
+        ? (subQ.explanation.options_zh[optKey] || '')
+        : '';
+
       html += `
         <button class="${optClass}" data-subqid="${subQ.id}" data-opt="${optKey}" type="button">
           <span class="opt-badge">${optKey}</span>
-          <span class="opt-text">${escapeHtml(optVal)}</span>
+          <span class="opt-content-col">
+            <span class="opt-text">${escapeHtml(optVal)}</span>
+            ${optZh ? `<span class="opt-zh-inline">${escapeHtml(optZh)}</span>` : ''}
+          </span>
           ${badgeHtml}
         </button>
       `;
@@ -1670,7 +1684,7 @@
         updateToggleButtonsUI();
         currentRenderedGroupId = null;
         renderQuestion(currentIndex);
-        showToast(showQuestionTrans ? '🌐 已開啟題目中文翻譯' : '🔒 已關閉題目中文翻譯');
+        showToast(showQuestionTrans ? '🌐 已開啟題目與選項中文翻譯' : '🔒 已關閉題目與選項中文翻譯');
       });
     }
 

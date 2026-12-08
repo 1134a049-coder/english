@@ -2970,5 +2970,38 @@ body.lightbox-locked {
   transform: translateX(-50%) translateY(0);
 }
 
+/* 選項內中文翻譯（與「題目翻譯」開關同步顯示） */
+.opt-content-col {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+}
+
+.opt-zh-inline {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #93c5fd;
+  word-break: break-word;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+.opt-btn.selected .opt-zh-inline {
+  color: #bae6fd;
+}
+
+.opt-btn.correct-choice .opt-zh-inline {
+  color: #a7f3d0;
+}
+
+.opt-btn.wrong-choice .opt-zh-inline {
+  color: #fecaca;
+}
+
+
 
 
