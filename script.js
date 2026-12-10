@@ -1202,9 +1202,27 @@
           ` : ''}
         `;
       } else {
-        passageHtml += `
-          <div class="passage-text-content">${escapeHtml(p.content || '')}</div>
-        `;
+        const hasParaZh = (currentMode === 'practice' && showQuestionTrans && Array.isArray(p.paragraphs_zh) && p.paragraphs_zh.length > 0);
+        if (hasParaZh) {
+          const enParas = String(p.content || '')
+            .split(/(?:\r?\n){2,}/)
+            .map(s => s.trim())
+            .filter(Boolean);
+          const blocksHtml = enParas.map((enText, idx) => {
+            const zhText = p.paragraphs_zh[idx] || '';
+            return `
+              <div class="passage-para-block">
+                <div class="passage-para-en">${escapeHtml(enText)}</div>
+                ${zhText ? `<div class="passage-para-zh"><span class="passage-para-zh-tag">譯</span><span>${escapeHtml(zhText)}</span></div>` : ''}
+              </div>
+            `;
+          }).join('');
+          passageHtml += `<div class="passage-text-content passage-bilingual-list">${blocksHtml}</div>`;
+        } else {
+          passageHtml += `
+            <div class="passage-text-content">${escapeHtml(p.content || '')}</div>
+          `;
+        }
       }
 
       passageHtml += `</div>`;

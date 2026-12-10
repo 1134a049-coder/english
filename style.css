@@ -3002,6 +3002,56 @@ body.lightbox-locked {
   color: #fecaca;
 }
 
+/* Part 6 段落填空：分段落英中對照翻譯（隨「題目翻譯」開關同步顯示） */
+.passage-bilingual-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  white-space: normal;
+}
+
+.passage-para-block {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.passage-para-en {
+  color: #f1f5f9;
+  line-height: 1.75;
+  white-space: pre-line;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+.passage-para-zh {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px 11px;
+  border-radius: 8px;
+  background: rgba(14, 165, 233, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-left: 3px solid #38bdf8;
+  color: #bae6fd;
+  font-size: 13.5px;
+  line-height: 1.65;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+.passage-para-zh-tag {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 800;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.18);
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin-top: 2px;
+}
+
+
 
 
 
